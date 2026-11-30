@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/hardware.xml</id>
   <title>TLDR Hardware</title>
-  <updated>2026-11-27T11:00:00+00:00</updated>
+  <updated>2026-11-30T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,126 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.bbc.com/news/articles/cm15ekqvlezeo</id>
+    <title>OpenAI countersues Apple, alleging it took device plans through a rehired ex-employee and pressured suppliers away from OpenAI hardware (2 minute read)</title>
+    <updated>2026-11-30T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI says a former employee sent over 100 confidential files on an unreleased device to personal accounts, then presented its hardware plans to senior Apple staff. It also accuses Apple of discouraging suppliers from working on OpenAI devices. The filing answers Apple's July suit against OpenAI, io Products, and two ex-Apple employees, which Apple says is about deliberate theft.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bbc.com/news/articles/cm15ekqvlezeo"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-11-30T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia</id>
+    <title>Nvidia tells Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia (1 minute read)</title>
+    <updated>2026-11-30T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The pause has no end date and lasts while Nvidia checks whether regional partners meet US export rules. Chinese firms had been renting Nvidia chips remotely from data centers in those countries, a loophole Commerce closed with a November 19 license rule. The Institute for Progress estimates such remote data centers supply about 24% of China's AI computing power.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-11-30T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits</id>
+    <title>Kioxia and Nvidia test 144 SSDs as extended GPU memory in a GB200 NVL72 rack, about 1.1 PB of flash behind the HBM (2 minute read)</title>
+    <updated>2026-11-30T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia's SCADA software lets the GPUs read the 7.68 TB XD8 drives (eight per node, about 60 TB each) in 512-byte units, enough for 2 trillion vectors. That is roughly 80 times the rack's 13.4 TB of HBM3E in capacity, but flash adds capacity, not bandwidth, and no latency or throughput figures were released.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-11-30T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us</id>
+    <title>SpaceX denies report that Iran used Starlink for command and control and drone guidance against US forces (3 minute read)</title>
+    <updated>2026-11-30T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Starshield is the military version of Starlink, built on the same satellite bus and laser inter-satellite links but adding high-assurance encryption for classified payloads and dedicated terminals. The Washington Post, citing four sources and a classified CENTCOM report, says Iranian forces ran command and control and drone operations over Starlink, and US one-way drones flew on Starshield under a cheaper ground-operations plan. SpaceX calls the report "patently false."&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-11-30T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html</id>
+    <title>Two experiments extend a logical qubit's lifetime past break-even without measuring error syndromes (3 minute read)</title>
+    <updated>2026-11-30T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Teams at Tsinghua University and the International Quantum Academy used microwave drives and engineered dissipation, with helper qubits carrying error information away from the protected state, so no real-time feedback is needed. Their logical qubits outlasted the best physical qubit in the same device by about 4% and 18%.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-11-30T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html</id>
+    <title>ETH Zurich and Apple's ROAM system lets the ANYmal D robot dog hike a 10 km Alpine trail (3 minute read)</title>
+    <updated>2026-11-30T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Researchers at ETH Zurich and Apple have taught a four-legged robot to hike a mountain trail largely on its own. The system, called ROAM, uses a vision-language model that scores camera images for terrain danger every ten seconds. Its output feeds two reinforcement-learned controllers trained in simulation, one that picks the path and one that drives the legs. On a 10 km hike near Zermatt that started above 3,000 meters, ANYmal D needed two major safety interventions, and a second hike reached 97.5% autonomy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-11-30T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html</id>
+    <title>Chips overtook oil and gas as the world's top export by value, $1.61 trillion versus $1.53 trillion in Q1 2026 (4 minute read)</title>
+    <updated>2026-11-30T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The AI boom has pushed semiconductors past oil and gas in global export value for the first time, according to a Deutsche Bank analysis of International Trade Centre data. The gap widened in the second quarter, to $1.60 trillion for chips versus $1.47 trillion for oil and gas, helped by Strait of Hormuz disruptions after the Iran war. Deutsche Bank's Jim Reid says the world may increasingly need to think about a "chip dollar" in place of the petrodollar.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-11-30T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tech.yahoo.com/ai/articles/ai-data-centers-moving-downtown-125000821.htm</id>
+    <title>AI data centers move into downtown towers, trading cheap land for harder cooling and grid strain (3 minute read)</title>
+    <updated>2026-11-30T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Proposals include San Jose, downtown Los Angeles, and a 99-year-old Chicago tower, while a 20-story Kansas City plan was rejected. Heat rising to upper floors makes cooling harder, existing floors need heavy retrofits, and power demand strains the grid. Vertical data centers already run in Singapore, Hong Kong, Tokyo, and Taipei.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tech.yahoo.com/ai/articles/ai-data-centers-moving-downtown-125000821.htm"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-11-30T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tribune.com.pk/story/2642962/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot</id>
+    <title>Samsung shows its first humanoid prototype to its board, with a CES 2027 reveal planned (2 minute read)</title>
+    <updated>2026-11-30T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The prototype focuses on full-body control and hand manipulation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tribune.com.pk/story/2642962/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors</id>
+    <title>Cryptographers form a 21-member review group as unconfirmed rumors of an AI-found factoring method circulate (2 minute read)</title>
+    <updated>2026-11-30T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The rumors center on a polynomial-time factoring method that would recover RSA private keys mathematically instead of through quantum hardware.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.digitimes.com/news/a20261127PD213/china-semiconductors-capacity-expansion-component-equipment-smic.html</id>
+    <title>SMIC says chip equipment lead times have stretched to 16 to 24 months (2 minute read)</title>
+    <updated>2026-11-30T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;China's foundries keep adding capacity, but the global equipment supply chain remains tight.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.digitimes.com/news/a20261127PD213/china-semiconductors-capacity-expansion-component-equipment-smic.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sciencedaily.com/releases/2026/11/261126063333.htm</id>
+    <title>Harvard's thin-film lithium niobate chip generates ultraviolet light from red light on-chip (3 minute read)</title>
+    <updated>2026-11-30T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Inside the chip, two red photons merge into one higher-energy UV photon.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-30"&gt;TLDR Hardware · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.sciencedaily.com/releases/2026/11/261126063333.htm"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/semiconductors/tsmcs-a14-1-4nm-class-node-is-ready-for-chip-design-boost-cells-promise-14-percent-performance-uplift-or-23-percent-power-cut-over-n2p</id>
     <title>TSMC's A14 is ready for design-in with PDK 0.9 (3 minute read)</title>

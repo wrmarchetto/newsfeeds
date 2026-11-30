@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-11-27T11:00:00+00:00</updated>
+  <updated>2026-11-30T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,156 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors</id>
+    <title>Cryptographers form review group in the midst of rumors over encryption discoveries (2 minute read)</title>
+    <updated>2026-11-30T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Cryptography Incident Review Group was established by a group of academic and industry cryptographers to review advances in cryptanalysis and help organizations respond to potential breaks in encryption. It has members from universities and research institutions across the US, Europe, and Asia, as well as industry. The group has not said whether its work is connected to current developments in the AI discussion. It has not published how it will choose incidents to review, how it will publish findings, or whether it has formal authority.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-11-30T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjAwNjQ4OCwiZXhwIjoxNzk2NjExMjg4LCJhcnRpY2xlSWQiOiJUUDY4SlhLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.8xeec-ACgxn4dnGxREMKLnc3jjG6TRv-NsO_ah9cqo8&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>OpenAI Says Apple Pressured Suppliers to Shun Its Devices (5 minute read)</title>
+    <updated>2026-11-30T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI has accused Apple of undermining its supplier relationships and using unfair employment agreements to prevent talent from jumping ship. Apple is also accused of stealing OpenAI's trade secrets. The accusations were in response to Apple's lawsuit against OpenAI for allegedly orchestrating a campaign to steal trade secrets via job candidates and hires from Apple. Apple says that OpenAI's counterclaims are a transparent attempt to distract from the extensive evidence in Apple's lawsuit.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjAwNjQ4OCwiZXhwIjoxNzk2NjExMjg4LCJhcnRpY2xlSWQiOiJUUDY4SlhLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.8xeec-ACgxn4dnGxREMKLnc3jjG6TRv-NsO_ah9cqo8&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-11-30T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces</id>
+    <title>Samsung will reportedly reveal its first humanoid robot at CES (1 minute read)</title>
+    <updated>2026-11-30T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Samsung is hoping the better hand manipulation in its humanoid robot will help differentiate the product from its competition. The board recently reviewed a prototype of the robot, which will be revealed at CES 2027. The robot reportedly interacts reliably with objects in factory and manufacturing settings. The company is using the same precision machining and assembly techniques used with its smartphones to achieve 'human-like' dexterity for its robots' hands.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-11-30T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab</id>
+    <title>Can Claude Work in a Lab? (6 minute read)</title>
+    <updated>2026-11-30T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Researchers let Claude run a simulated chemistry lab for two weeks. The model correctly weighed, sealed, and furnaced every program. However, it still delivered the wrong material in the end because one bottle of zinc was not what its label said. The agent knew the chemistry, but it lacked the habits scientists picked up through experience.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-11-30T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations</id>
+    <title>Code-driven AI illustrations are more useful than images from dedicated image models (6 minute read)</title>
+    <updated>2026-11-30T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Frontier LLMs can now produce useful 2D and 3D images that are defined using code. These code-based images can easily be tweaked without any of the weirdness that comes from iterating with a text-input, image-output model. For explanatory diagrams, editable poster designs, UI components, visualizations, and assets for games, code-driven images are better than images generated by dedicated image models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-11-30T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://jonathannen.com/cold-cases</id>
+    <title>How effective are Cold Reads for Agentic Review? (3 minute read)</title>
+    <updated>2026-11-30T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The cold read approach for agents involves passing the diff and the codebase to an empty agent and getting it to describe the change, and having a separate judge compare the original full change with the cold read. The judge gives a grade that measures how well the change (description, diff, and history) agrees with the interpretation of the diff. Anything that isn't an A is not eligible for automerge. The cold read provides a short feedback loop, and for loop engineering, a short loop is worth a lot.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://jonathannen.com/cold-cases/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-11-30T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://danni763618.typeform.com/to/H1tYViME</id>
+    <title>Become a founding member of TLDR's community (2 minute form)</title>
+    <updated>2026-11-30T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. &lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Apply here to join. &lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-11-30T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html</id>
+    <title>Contra Scott on SURA (57 minute read)</title>
+    <updated>2026-11-30T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SURA (Stop Unilaterally, Raise Awareness) is the idea that employees at frontier AI companies should immediately stop working and explain their concerns to the world's media and governments if they believe that they're recklessly building potentially world-ending technology. Some opponents to this say that AI companies should instead accelerate development towards super powerful and dangerous AI with as much lead time as possible before everyone else, then work on improving its safety, and then release the model at the last possible moment before non-aligned companies beat them. This post details why both are bad plans and offers an alternative path to AI safety.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-11-30T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.lisnewsletter.com/p/technology-isnt-destiny</id>
+    <title>Technology Isn't Destiny (22 minute read)</title>
+    <updated>2026-11-30T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Economic growth and technological advancement should ultimately serve human flourishing. We should evaluate technologies by the lives they enable people to live. Extraordinary periods of technological invention should be accompanied by an equally ambitious period of social and institutional invention. The same creativity and intellectual energy we devote to building new technologies should be used and applied to the question of how we want to live.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.lisnewsletter.com/p/technology-isnt-destiny"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-11-30T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.oliviali.me/freebiotics</id>
+    <title>Freebiotics (5 minute read)</title>
+    <updated>2026-11-30T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;ZBiotics' probiotic is patented, but there are ways to manufacture similar products at home.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.oliviali.me/freebiotics"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences</id>
+    <title>Intel faced a choice: Give Trump 10% or face the consequences (13 minute read)</title>
+    <updated>2026-11-30T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Intel's board could choose not to accept the offer, but the rejection would have unpredictable consequences, as the President was expected to announce the deal in the next few days.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://danilafe.com/blog/verifiable_language</id>
+    <title>So You Want to Build a Mainstream Formally Verifiable Language (38 minute read)</title>
+    <updated>2026-11-30T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Large language models have made the construction of formal proofs considerably more accessible.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://danilafe.com/blog/verifiable_language/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking</id>
+    <title>Which Cryptographic Algorithms Survive AI? A Risk Ranking (15 minute read)</title>
+    <updated>2026-11-30T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The algorithms most likely to survive AI-driven cryptanalysis are those with the least mathematical structure to exploit.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.nijho.lt/post/designing-functions-for-ai</id>
+    <title>Designing functions for AI isn't the same as designing them for humans 🔧 (19 minute read)</title>
+    <updated>2026-11-30T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Converting an existing REST API into an MCP server, one tool per endpoint, is probably the least token-efficient way to give an AI tools.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.nijho.lt/post/designing-functions-for-ai/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://lethain.com/independent-reproduction-of-results</id>
+    <title>Shaping the industry through independent reproduction of results within our companies (6 minute read)</title>
+    <updated>2026-11-30T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Companies are losing confidence because they're not sure there's a need for software anymore, given how rapidly a good harness with a frontier model can build.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://lethain.com/independent-reproduction-of-results/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-11-30T10:59:46+00:00</published>
+  </entry>
   <entry>
     <id>https://micjm.com/blog/openai-is-in-cost-control-mode</id>
     <title>OpenAI may be in cost control mode (2 minute read)</title>

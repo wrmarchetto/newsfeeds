@@ -20,6 +20,7 @@
   "ai/2026-11-25": "2026-11-25T19:57:19+00:00",
   "ai/2026-11-26": "2026-11-26T19:38:37+00:00",
   "ai/2026-11-27": "2026-11-27T19:29:25+00:00",
+  "ai/2026-11-30": "2026-11-30T23:25:55+00:00",
   "dev/2026-11-02": "2026-11-02T20:22:32+00:00",
   "dev/2026-11-03": "2026-11-03T17:51:54+00:00",
   "dev/2026-11-04": "2026-11-04T17:59:53+00:00",
@@ -40,6 +41,7 @@
   "dev/2026-11-25": "2026-11-25T19:57:17+00:00",
   "dev/2026-11-26": "2026-11-26T19:38:35+00:00",
   "dev/2026-11-27": "2026-11-27T19:29:23+00:00",
+  "dev/2026-11-30": "2026-11-30T23:25:52+00:00",
   "hardware/2026-11-02": "2026-11-02T20:22:37+00:00",
   "hardware/2026-11-04": "2026-11-04T17:59:58+00:00",
   "hardware/2026-11-06": "2026-11-06T17:31:40+00:00",
@@ -52,6 +54,7 @@
   "hardware/2026-11-23": "2026-11-23T22:03:51+00:00",
   "hardware/2026-11-25": "2026-11-25T19:57:21+00:00",
   "hardware/2026-11-27": "2026-11-27T19:29:27+00:00",
+  "hardware/2026-11-30": "2026-11-30T23:25:58+00:00",
   "tech/2026-11-02": "2026-11-02T20:22:29+00:00",
   "tech/2026-11-03": "2026-11-03T17:51:52+00:00",
   "tech/2026-11-04": "2026-11-04T17:59:51+00:00",
@@ -71,7 +74,8 @@
   "tech/2026-11-24": "2026-11-24T20:40:52+00:00",
   "tech/2026-11-25": "2026-11-25T19:57:14+00:00",
   "tech/2026-11-26": "2026-11-26T19:38:33+00:00",
-  "tech/2026-11-27": "2026-11-27T19:29:20+00:00"
+  "tech/2026-11-27": "2026-11-27T19:29:20+00:00",
+  "tech/2026-11-30": "2026-11-30T23:25:50+00:00"
  },
  "items": [
   {
@@ -5353,6 +5357,566 @@
    "summary_html": "<div class=\"newsletter-html\">Ariane 64 placed all 36 Amazon Leo satellites in orbit on November 24, nine days after a Vulcan failure to deliver its payload destroyed 40 others.</div>",
    "title": "Ariane 6 delivers 36 Amazon Leo satellites on its 10th straight success (2 minute read)",
    "url": "https://www.bloomberg.com/news/articles/2026-11-24/european-rocket-launches-satellites-for-amazon-s-starlink-rival?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTc2NjA2OCwiZXhwIjoxNzk2MzcwODY4LCJhcnRpY2xlSWQiOiJUT1QzNk9LSkg2VkcwMCIsImJjb25uZWN0SWQiOiI2QjRFOEJDNTlCNEM0MjE1OEEzMzEyN0Y4Njg1Nzk4RCJ9.F8BcKu_0e6iEUvu2Im0j4Wj99Ma-1GtKCIkEhyaaOos%3Futm_source%3Dtldrhardware"
+  },
+  {
+   "edition": "tech",
+   "id": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
+   "issue_date": "2026-11-30",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">The Cryptography Incident Review Group was established by a group of academic and industry cryptographers to review advances in cryptanalysis and help organizations respond to potential breaks in encryption. It has members from universities and research institutions across the US, Europe, and Asia, as well as industry. The group has not said whether its work is connected to current developments in the AI discussion. It has not published how it will choose incidents to review, how it will publish findings, or whether it has formal authority.</div>",
+   "title": "Cryptographers form review group in the midst of rumors over encryption discoveries (2 minute read)",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjAwNjQ4OCwiZXhwIjoxNzk2NjExMjg4LCJhcnRpY2xlSWQiOiJUUDY4SlhLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.8xeec-ACgxn4dnGxREMKLnc3jjG6TRv-NsO_ah9cqo8&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-11-30",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI has accused Apple of undermining its supplier relationships and using unfair employment agreements to prevent talent from jumping ship. Apple is also accused of stealing OpenAI's trade secrets. The accusations were in response to Apple's lawsuit against OpenAI for allegedly orchestrating a campaign to steal trade secrets via job candidates and hires from Apple. Apple says that OpenAI's counterclaims are a transparent attempt to distract from the extensive evidence in Apple's lawsuit.</div>",
+   "title": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices (5 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjAwNjQ4OCwiZXhwIjoxNzk2NjExMjg4LCJhcnRpY2xlSWQiOiJUUDY4SlhLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.8xeec-ACgxn4dnGxREMKLnc3jjG6TRv-NsO_ah9cqo8&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces",
+   "issue_date": "2026-11-30",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Samsung is hoping the better hand manipulation in its humanoid robot will help differentiate the product from its competition. The board recently reviewed a prototype of the robot, which will be revealed at CES 2027. The robot reportedly interacts reliably with objects in factory and manufacturing settings. The company is using the same precision machining and assembly techniques used with its smartphones to achieve 'human-like' dexterity for its robots' hands.</div>",
+   "title": "Samsung will reportedly reveal its first humanoid robot at CES (1 minute read)",
+   "url": "https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab",
+   "issue_date": "2026-11-30",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Researchers let Claude run a simulated chemistry lab for two weeks. The model correctly weighed, sealed, and furnaced every program. However, it still delivered the wrong material in the end because one bottle of zinc was not what its label said. The agent knew the chemistry, but it lacked the habits scientists picked up through experience.</div>",
+   "title": "Can Claude Work in a Lab? (6 minute read)",
+   "url": "https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "issue_date": "2026-11-30",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Frontier LLMs can now produce useful 2D and 3D images that are defined using code. These code-based images can easily be tweaked without any of the weirdness that comes from iterating with a text-input, image-output model. For explanatory diagrams, editable poster designs, UI components, visualizations, and assets for games, code-driven images are better than images generated by dedicated image models.</div>",
+   "title": "Code-driven AI illustrations are more useful than images from dedicated image models (6 minute read)",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://jonathannen.com/cold-cases",
+   "issue_date": "2026-11-30",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">The cold read approach for agents involves passing the diff and the codebase to an empty agent and getting it to describe the change, and having a separate judge compare the original full change with the cold read. The judge gives a grade that measures how well the change (description, diff, and history) agrees with the interpretation of the diff. Anything that isn't an A is not eligible for automerge. The cold read provides a short feedback loop, and for loop engineering, a short loop is worth a lot.</div>",
+   "title": "How effective are Cold Reads for Agentic Review? (3 minute read)",
+   "url": "https://jonathannen.com/cold-cases/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://danni763618.typeform.com/to/H1tYViME",
+   "issue_date": "2026-11-30",
+   "position": 6,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. <a href=\"https://danni763618.typeform.com/to/H1tYViME\">Apply here to join. </a></div>",
+   "title": "Become a founding member of TLDR's community (2 minute form)",
+   "url": "https://danni763618.typeform.com/to/H1tYViME"
+  },
+  {
+   "edition": "tech",
+   "id": "https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html",
+   "issue_date": "2026-11-30",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">SURA (Stop Unilaterally, Raise Awareness) is the idea that employees at frontier AI companies should immediately stop working and explain their concerns to the world's media and governments if they believe that they're recklessly building potentially world-ending technology. Some opponents to this say that AI companies should instead accelerate development towards super powerful and dangerous AI with as much lead time as possible before everyone else, then work on improving its safety, and then release the model at the last possible moment before non-aligned companies beat them. This post details why both are bad plans and offers an alternative path to AI safety.</div>",
+   "title": "Contra Scott on SURA (57 minute read)",
+   "url": "https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.lisnewsletter.com/p/technology-isnt-destiny",
+   "issue_date": "2026-11-30",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Economic growth and technological advancement should ultimately serve human flourishing. We should evaluate technologies by the lives they enable people to live. Extraordinary periods of technological invention should be accompanied by an equally ambitious period of social and institutional invention. The same creativity and intellectual energy we devote to building new technologies should be used and applied to the question of how we want to live.</div>",
+   "title": "Technology Isn't Destiny (22 minute read)",
+   "url": "https://www.lisnewsletter.com/p/technology-isnt-destiny"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.oliviali.me/freebiotics",
+   "issue_date": "2026-11-30",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">ZBiotics' probiotic is patented, but there are ways to manufacture similar products at home.</div>",
+   "title": "Freebiotics (5 minute read)",
+   "url": "https://www.oliviali.me/freebiotics"
+  },
+  {
+   "edition": "tech",
+   "id": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences",
+   "issue_date": "2026-11-30",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Intel's board could choose not to accept the offer, but the rejection would have unpredictable consequences, as the President was expected to announce the deal in the next few days.</div>",
+   "title": "Intel faced a choice: Give Trump 10% or face the consequences (13 minute read)",
+   "url": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://danilafe.com/blog/verifiable_language",
+   "issue_date": "2026-11-30",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Large language models have made the construction of formal proofs considerably more accessible.</div>",
+   "title": "So You Want to Build a Mainstream Formally Verifiable Language (38 minute read)",
+   "url": "https://danilafe.com/blog/verifiable_language/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking",
+   "issue_date": "2026-11-30",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The algorithms most likely to survive AI-driven cryptanalysis are those with the least mathematical structure to exploit.</div>",
+   "title": "Which Cryptographic Algorithms Survive AI? A Risk Ranking (15 minute read)",
+   "url": "https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.nijho.lt/post/designing-functions-for-ai",
+   "issue_date": "2026-11-30",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Converting an existing REST API into an MCP server, one tool per endpoint, is probably the least token-efficient way to give an AI tools.</div>",
+   "title": "Designing functions for AI isn't the same as designing them for humans \ud83d\udd27 (19 minute read)",
+   "url": "https://www.nijho.lt/post/designing-functions-for-ai/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://lethain.com/independent-reproduction-of-results",
+   "issue_date": "2026-11-30",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Companies are losing confidence because they're not sure there's a need for software anymore, given how rapidly a good harness with a frontier model can build.</div>",
+   "title": "Shaping the industry through independent reproduction of results within our companies (6 minute read)",
+   "url": "https://lethain.com/independent-reproduction-of-results/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas",
+   "issue_date": "2026-11-30",
+   "position": 0,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">tldraw used a script to sweep the cursor across a 50 by 50 grid and visualize where design tools switch between resizing and rotation. The comparison shows how apps make different choices about corner sizes and whether to give rotation its own handle.</div>",
+   "title": "An exhaustive review of design tool hover areas (7 minute read)",
+   "url": "https://tldraw.dev/blog/a-review-of-design-tool-hover-areas"
+  },
+  {
+   "edition": "dev",
+   "id": "https://the-guild.dev/graphql/hive/blog/hive-console-schema-explorer-binary-snapshots",
+   "issue_date": "2026-11-30",
+   "position": 1,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Hive replaced per-request parsing and schema construction with a binary snapshot the API can query directly. On a roughly 20 MB schema.org supergraph, loading the explorer page and its type filter went from 1.86 seconds to 8.7 milliseconds, while heap use per explorer request fell from 248 MB to 2.4 MB.</div>",
+   "title": "How Hive made its GraphQL schema explorer 200x faster (19 minute read)",
+   "url": "https://the-guild.dev/graphql/hive/blog/hive-console-schema-explorer-binary-snapshots"
+  },
+  {
+   "edition": "dev",
+   "id": "https://bencane.com/posts/2026-11-25-failover-often",
+   "issue_date": "2026-11-30",
+   "position": 2,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Moving production traffic during routine deploys exercises the same credentials, network paths, and dependencies the standby will need in an outage. Teams should also test automatic failure detection and recovery separately, since a planned traffic shift exercises a different part of the system.</div>",
+   "title": "If you want failover to work well, use it often (4 minute read)",
+   "url": "https://bencane.com/posts/2026-11-25-failover-often/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://ishadeed.com/article/web-personality",
+   "issue_date": "2026-11-30",
+   "position": 3,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">One-shot AI designs repeat patterns such as gradient headlines and animated backgrounds even when the subject changes. Start with the content and brand, then use AI for repetitive work such as project setup.</div>",
+   "title": "The web is losing its personality (11 minute read)",
+   "url": "https://ishadeed.com/article/web-personality/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/vercel/eve",
+   "issue_date": "2026-11-30",
+   "position": 4,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Vercel's agent framework now lets evals start from a fixed conversation history and grade the next turn without paying to replay earlier ones. The release also gives clients distinct errors for failed turns and failed sessions.</div>",
+   "title": "Vercel eve 1.6 (GitHub Repo)",
+   "url": "https://github.com/vercel/eve"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/mjmirza/app-store-compliance",
+   "issue_date": "2026-11-30",
+   "position": 5,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">This project documents common App Store and Google Play rejection patterns and includes checks you can run before submitting a build. It covers Apple's privacy manifests and Google Play's Data safety disclosures.</div>",
+   "title": "App Store Compliance (GitHub Repo)",
+   "url": "https://github.com/mjmirza/app-store-compliance"
+  },
+  {
+   "edition": "dev",
+   "id": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "issue_date": "2026-11-30",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Across 295 sessions on two coding tasks, Claude Code took more turns when its prompts changed how the output would be used or reviewed. Every nanoGPT run found the same fix, while the larger GPU kernel rerun left the quality gap inconclusive.</div>",
+   "title": "Does Task Framing Change How Claude Code Works? A Preliminary Study (11 minute read)",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+  },
+  {
+   "edition": "dev",
+   "id": "https://archive95.net/",
+   "issue_date": "2026-11-30",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Archive95 collects early web pages and media that predate or escaped larger web archives. Its searchable index contains more than 268,000 items from 37 sources, and the dataset is available through the Internet Archive.</div>",
+   "title": "Archive95 (Website)",
+   "url": "https://archive95.net/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+   "issue_date": "2026-11-30",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Claude spotted a bug in orbit-fitting code that helped a team match a candidate seen by the Rubin Observatory to 13 older telescope images. The combined observations span 12 years and put the object's estimated width at about 590 km, though its shape still needs to be measured to assess dwarf planet status.</div>",
+   "title": "Claude and I Found a Dwarf Planet Candidate (2 minute read)",
+   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.jsbarretto.com/post/understanding",
+   "issue_date": "2026-11-30",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">An engineering lead uses a dynamic linker bug to show why tracing unexpected behavior builds the experience needed to debug complex systems.</div>",
+   "title": "The importance of understanding what is going on (5 minute read)",
+   "url": "https://blog.jsbarretto.com/post/understanding"
+  },
+  {
+   "edition": "dev",
+   "id": "https://adonisjs.com/blog/making-adonisjs-faster",
+   "issue_date": "2026-11-30",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">AdonisJS' tree-based router handled 3.6 times as many requests per second for the last of 1,000 dynamic routes, while the same benchmark with ten routes ran 8.2% slower.</div>",
+   "title": "Making AdonisJS faster, one bottleneck at a time (12 minute read)",
+   "url": "https://adonisjs.com/blog/making-adonisjs-faster"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox",
+   "issue_date": "2026-11-30",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Magic Pages shelved its \u20ac1-a-month email inbox after concluding that EU cybersecurity rules would require it to register separately in the 25 EU countries it serves.</div>",
+   "title": "Why I can't sell you a \u20ac1 email inbox (11 minute read)",
+   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://unkernel.dev/",
+   "issue_date": "2026-11-30",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Unkernel compiles the Linux kernel to WebAssembly and boots an unmodified ARM64 Linux userspace in a browser tab.</div>",
+   "title": "Unkernel (Website)",
+   "url": "https://unkernel.dev/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://x.com/liquidai/status/2126374995399975380",
+   "issue_date": "2026-11-30",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console.</div>",
+   "title": "d1.3-ultra (2 minute read)",
+   "url": "https://x.com/liquidai/status/2126374995399975380"
+  },
+  {
+   "edition": "ai",
+   "id": "https://flaviocopes.com/google-ai-account-bans",
+   "issue_date": "2026-11-30",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">A user recently posted on X that their Google account was fully disabled and would be considered for deletion after they used their Gemini subscription. However, an update later revealed that the account ban was not caused by Antigravity. The user had not logged into that Google account for a while, and they had activated a gifted trial period on it, and that combination tripped Google's automated fraud signals. While the ban was not caused by normal Antigravity usage, it highlights the risk of tying a coding subscription to a primary Google account.</div>",
+   "title": "Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe) (17 minute read)",
+   "url": "https://flaviocopes.com/google-ai-account-bans/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+   "issue_date": "2026-11-30",
+   "position": 2,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun.</div>",
+   "title": "Does Task Framing Change How Claude Code Works? (9 minute read)",
+   "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+  },
+  {
+   "edition": "ai",
+   "id": "https://pengandy.com/blog/2026/evals",
+   "issue_date": "2026-11-30",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality.</div>",
+   "title": "The State of AI Evaluation: Models, Agents, Products, and Physical AI (27 minute read)",
+   "url": "https://pengandy.com/blog/2026/evals/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy",
+   "issue_date": "2026-11-30",
+   "position": 4,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic's strategy is likely to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, then finish the intelligence explosion to gamble on a pivotal act. The strategy is deeply flawed. Before wielding the sword, you have a responsibility to try in desperation to find a better alternative. There are only a few months left to prevent AI from extinguishing humanity and all of the future value it could create. Anthropic needs to reconsider whether its strategy is optimal.</div>",
+   "title": "Comments on Anthropic's Strategy (67 minute read)",
+   "url": "https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"
+  },
+  {
+   "edition": "ai",
+   "id": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B",
+   "issue_date": "2026-11-30",
+   "position": 5,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Nemotron-Labs-Image generates images one visual token at a time, activating 3 billion of its 30 billion parameters per step. NVIDIA released the model weights, visual tokenizer, and inference code. Its broader framework for creating editable webpages, slides, and figures awaits legal clearance.</div>",
+   "title": "NVIDIA Releases Nemotron's 30B Image Generator (8 minute read)",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"
+  },
+  {
+   "edition": "ai",
+   "id": "https://danni763618.typeform.com/to/H1tYViME",
+   "issue_date": "2026-11-30",
+   "position": 6,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. <a href=\"https://danni763618.typeform.com/to/H1tYViME\">Apply here to join. </a></div>",
+   "title": "Become a founding member of TLDR's community (2 minute form)",
+   "url": "https://danni763618.typeform.com/to/H1tYViME"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.com/adventists-ai/sophon-realtime",
+   "issue_date": "2026-11-30",
+   "position": 7,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Sophon-Realtime v1 is an open full-duplex voice model family. The model listens while users talk, hears how they say things, and answers with a voice that laughs, sighs, and breathes when the moment calls for it. The 4B model runs on one 24 GB GPU or a 16 GB Mac. Sophon-Realtime can switch between English and Chinese at any time. Live demos are available.</div>",
+   "title": "Sophon-Realtime v1 (GitHub Repo)",
+   "url": "https://github.com/adventists-ai/sophon-realtime"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.com/NVIDIA/auto-ontology",
+   "issue_date": "2026-11-30",
+   "position": 8,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API. The context contains what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. Auto Ontology enables developers to discover, ground, validate, expose, and learn context. It leads on the BIRD-Interact and BEAVER benchmarks, which test the accuracy of text-to-SQL analytics question answering in interactive flows with ambiguous user inputs and on large-scale, messy databases.</div>",
+   "title": "Auto Ontology (GitHub Repo)",
+   "url": "https://github.com/NVIDIA/auto-ontology"
+  },
+  {
+   "edition": "ai",
+   "id": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations",
+   "issue_date": "2026-11-30",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Frontier LLMs have become good enough at design that images they write as code, like SVG posters, are often more useful than dedicated image models' output. Code-based images can be edited directly, keep text consistent, and avoid pixel-image glitches. Dedicated image models remain the better fit for photorealism.</div>",
+   "title": "Code-Driven Illustrations Are More Useful Than Image Models (4 minute read)",
+   "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon",
+   "issue_date": "2026-11-30",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Formal methods have been deployed by experts against the most critical software and hardware targets for decades. They have now become easily applicable by non-experts to less important targets. Society runs on all sorts of 'unimportant' targets, and these are now quite easy to hack. The current best defense against this is to fund the proliferation of formal methods and make them easily and effectively usable by complete novices with access to coding agents. Vibecheck was a formal methods hackathon run during the first weekend of November that brought together experts to measure to what degree, if at all, AI uplift has made verification approachable for generic engineers. The short answer is: not enough.</div>",
+   "title": "Reflections from Vibecheck, the formal methods hackathon (29 minute read)",
+   "url": "https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity",
+   "issue_date": "2026-11-30",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Google is building Bundles, curated plugin sets for common roles, plus a screen for creating custom agents in Antigravity.</div>",
+   "title": "Google develops Bundles and Agent creation for Antigravity (1 minute read)",
+   "url": "https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.nijho.lt/post/designing-functions-for-ai",
+   "issue_date": "2026-11-30",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Reworking MindRoom's tool design led to a dramatic reduction in necessary functions and token usage.</div>",
+   "title": "Designing functions for AI isn't the same as designing them for humans (20 minute read)",
+   "url": "https://www.nijho.lt/post/designing-functions-for-ai/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration",
+   "issue_date": "2026-11-30",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic's R&amp;D acceleration comes as much from scaling R&amp;D compute as from AI productivity gains.</div>",
+   "title": "R&D compute explains much of Anthropic's acceleration (1 minute read)",
+   "url": "https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration"
+  },
+  {
+   "edition": "ai",
+   "id": "https://verified-garbage.dev/posts/announcing-verified-garbage",
+   "issue_date": "2026-11-30",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Verified Garbage is an experimental cryptography library written entirely by LLMs.</div>",
+   "title": "Verified Garbage: An Experimental Formally Verified Cryptography Library (4 minute read)",
+   "url": "https://verified-garbage.dev/posts/announcing-verified-garbage/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://saybackend.com/blog/code-mode-explained",
+   "issue_date": "2026-11-30",
+   "position": 15,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.</div>",
+   "title": "Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls (1 minute read)",
+   "url": "https://saybackend.com/blog/code-mode-explained/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.bbc.com/news/articles/cm15ekqvlezeo",
+   "issue_date": "2026-11-30",
+   "position": 0,
+   "section": "Headlines and Launches",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI says a former employee sent over 100 confidential files on an unreleased device to personal accounts, then presented its hardware plans to senior Apple staff. It also accuses Apple of discouraging suppliers from working on OpenAI devices. The filing answers Apple's July suit against OpenAI, io Products, and two ex-Apple employees, which Apple says is about deliberate theft.</div>",
+   "title": "OpenAI countersues Apple, alleging it took device plans through a rehired ex-employee and pressured suppliers away from OpenAI hardware (2 minute read)",
+   "url": "https://www.bbc.com/news/articles/cm15ekqvlezeo"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia",
+   "issue_date": "2026-11-30",
+   "position": 1,
+   "section": "Headlines and Launches",
+   "summary_html": "<div class=\"newsletter-html\">The pause has no end date and lasts while Nvidia checks whether regional partners meet US export rules. Chinese firms had been renting Nvidia chips remotely from data centers in those countries, a loophole Commerce closed with a November 19 license rule. The Institute for Progress estimates such remote data centers supply about 24% of China's AI computing power.</div>",
+   "title": "Nvidia tells Dell and Super Micro to pause server shipments to Malaysia, Singapore, Thailand, and Indonesia (1 minute read)",
+   "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits",
+   "issue_date": "2026-11-30",
+   "position": 2,
+   "section": "Engineering and Applications",
+   "summary_html": "<div class=\"newsletter-html\">Nvidia's SCADA software lets the GPUs read the 7.68 TB XD8 drives (eight per node, about 60 TB each) in 512-byte units, enough for 2 trillion vectors. That is roughly 80 times the rack's 13.4 TB of HBM3E in capacity, but flash adds capacity, not bandwidth, and no latency or throughput figures were released.</div>",
+   "title": "Kioxia and Nvidia test 144 SSDs as extended GPU memory in a GB200 NVL72 rack, about 1.1 PB of flash behind the HBM (2 minute read)",
+   "url": "https://www.trendforce.com/news/2026/11/27/news-kioxia-nvidia-begin-1-1-pb-ssd-based-gpu-memory-expansion-tests-to-address-hbm-capacity-limits"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us",
+   "issue_date": "2026-11-30",
+   "position": 3,
+   "section": "Engineering and Applications",
+   "summary_html": "<div class=\"newsletter-html\">Starshield is the military version of Starlink, built on the same satellite bus and laser inter-satellite links but adding high-assurance encryption for classified payloads and dedicated terminals. The Washington Post, citing four sources and a classified CENTCOM report, says Iranian forces ran command and control and drone operations over Starlink, and US one-way drones flew on Starshield under a cheaper ground-operations plan. SpaceX calls the report \"patently false.\"</div>",
+   "title": "SpaceX denies report that Iran used Starlink for command and control and drone guidance against US forces (3 minute read)",
+   "url": "https://www.washingtonpost.com/national-security/2026/11/28/iran-used-elon-musks-starlink-internet-satellite-system-attack-us/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html",
+   "issue_date": "2026-11-30",
+   "position": 4,
+   "section": "Research and Prototypes",
+   "summary_html": "<div class=\"newsletter-html\">Teams at Tsinghua University and the International Quantum Academy used microwave drives and engineered dissipation, with helper qubits carrying error information away from the protected state, so no real-time feedback is needed. Their logical qubits outlasted the best physical qubit in the same device by about 4% and 18%.</div>",
+   "title": "Two experiments extend a logical qubit's lifetime past break-even without measuring error syndromes (3 minute read)",
+   "url": "https://phys.org/news/2026-11-qubit-lifetime-error-syndrome.html"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html",
+   "issue_date": "2026-11-30",
+   "position": 5,
+   "section": "Research and Prototypes",
+   "summary_html": "<div class=\"newsletter-html\">Researchers at ETH Zurich and Apple have taught a four-legged robot to hike a mountain trail largely on its own. The system, called ROAM, uses a vision-language model that scores camera images for terrain danger every ten seconds. Its output feeds two reinforcement-learned controllers trained in simulation, one that picks the path and one that drives the legs. On a 10 km hike near Zermatt that started above 3,000 meters, ANYmal D needed two major safety interventions, and a second hike reached 97.5% autonomy.</div>",
+   "title": "ETH Zurich and Apple's ROAM system lets the ANYmal D robot dog hike a 10 km Alpine trail (3 minute read)",
+   "url": "https://techxplore.com/news/2026-11-ai-robot-dog-solo-hike.html"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
+   "issue_date": "2026-11-30",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">The AI boom has pushed semiconductors past oil and gas in global export value for the first time, according to a Deutsche Bank analysis of International Trade Centre data. The gap widened in the second quarter, to $1.60 trillion for chips versus $1.47 trillion for oil and gas, helped by Strait of Hormuz disruptions after the Iran war. Deutsche Bank's Jim Reid says the world may increasingly need to think about a \"chip dollar\" in place of the petrodollar.</div>",
+   "title": "Chips overtook oil and gas as the world's top export by value, $1.61 trillion versus $1.53 trillion in Q1 2026 (4 minute read)",
+   "url": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://tech.yahoo.com/ai/articles/ai-data-centers-moving-downtown-125000821.htm",
+   "issue_date": "2026-11-30",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Proposals include San Jose, downtown Los Angeles, and a 99-year-old Chicago tower, while a 20-story Kansas City plan was rejected. Heat rising to upper floors makes cooling harder, existing floors need heavy retrofits, and power demand strains the grid. Vertical data centers already run in Singapore, Hong Kong, Tokyo, and Taipei.</div>",
+   "title": "AI data centers move into downtown towers, trading cheap land for harder cooling and grid strain (3 minute read)",
+   "url": "https://tech.yahoo.com/ai/articles/ai-data-centers-moving-downtown-125000821.htm"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://tribune.com.pk/story/2642962/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot",
+   "issue_date": "2026-11-30",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The prototype focuses on full-body control and hand manipulation.</div>",
+   "title": "Samsung shows its first humanoid prototype to its board, with a CES 2027 reveal planned (2 minute read)",
+   "url": "https://tribune.com.pk/story/2642962/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors",
+   "issue_date": "2026-11-30",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The rumors center on a polynomial-time factoring method that would recover RSA private keys mathematically instead of through quantum hardware.</div>",
+   "title": "Cryptographers form a 21-member review group as unconfirmed rumors of an AI-found factoring method circulate (2 minute read)",
+   "url": "https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.digitimes.com/news/a20261127PD213/china-semiconductors-capacity-expansion-component-equipment-smic.html",
+   "issue_date": "2026-11-30",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">China's foundries keep adding capacity, but the global equipment supply chain remains tight.</div>",
+   "title": "SMIC says chip equipment lead times have stretched to 16 to 24 months (2 minute read)",
+   "url": "https://www.digitimes.com/news/a20261127PD213/china-semiconductors-capacity-expansion-component-equipment-smic.html"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm",
+   "issue_date": "2026-11-30",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Inside the chip, two red photons merge into one higher-energy UV photon.</div>",
+   "title": "Harvard's thin-film lithium niobate chip generates ultraviolet light from red light on-chip (3 minute read)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm"
   }
  ]
 }
