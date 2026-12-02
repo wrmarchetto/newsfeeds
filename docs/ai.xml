@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-11-30T11:00:00+00:00</updated>
+  <updated>2026-12-01T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,186 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</id>
+    <title>Dario Amodei Calls to Pace the Frontier (14 minute read)</title>
+    <updated>2026-12-01T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic delayed pretraining of its next model from November to January, mainly to improve security and alignment. CEO Dario Amodei also proposed frontier AI laws, such as a wait of perhaps 60 to 90 days before a much more capable model can help improve future models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-01T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/OpenRouter/status/2127441848339988867</id>
+    <title>Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026 (1 minute read)</title>
+    <updated>2026-12-01T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google was also the top model maker by total spend across the platform. Gemini Neon 4 is now available on OpenRouter. A chart showing the share of dollars spent on models from Google and Anthropic daily on OpenRouter since October 1 is available.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/OpenRouter/status/2127441848339988867"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-01T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/people-must-remain-in-control-of-the-future</id>
+    <title>People must remain in control of the future (4 minute read)</title>
+    <updated>2026-12-01T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI believes that AI should maximize human empowerment and ensure that people remain in control of the future. The company believes it needs to continue building smarter AI, but it must preserve individual agency, freedom, and humanity's control over its own future. It has proposed evolving limits on how smart superintelligence becomes relative to people, and capability thresholds where sufficient safeguards will need to be demonstrated. OpenAI has committed to publishing its perplexity progress over time to help establish a shared measure of AI progress.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openai.com/index/people-must-remain-in-control-of-the-future/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-01T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review</id>
+    <title>Inside GitHub Copilot Code Review (14 minute read)</title>
+    <updated>2026-12-01T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;GitHub rebuilt Copilot code review to run several independent AI reviewers on different models, then merge their findings into one review.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-01T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://weights-as-code.pages.dev/</id>
+    <title>Initial Weights an LLM Can Write as Code (3 minute read)</title>
+    <updated>2026-12-01T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A program written by Gemini 4 Neon can build over 97% of a small language model from text statistics, with only a small network left to train. The result beats a same-size standard model on held-out text and can learn new facts without retraining.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://weights-as-code.pages.dev/"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-01T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the</id>
+    <title>Safety-case-based pacing is the wrong way to slow frontier AI right now (9 minute read)</title>
+    <updated>2026-12-01T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Requiring a safety case before each frontier deployment would miss risks like stolen model weights, and today's evaluations cannot reliably show a capable model is safe. That mix is likely to produce safetywashing, so the authors want stopgap limits instead, such as a six-month ban on using new models for AI R&amp;amp;D.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-01T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://belfortlabs.com/blog/bel-0</id>
+    <title>Belfort's Bel-0 Never Sees the Prompt (3 minute read)</title>
+    <updated>2026-12-01T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Bel-0 is a research preview that runs Llama 3.1 8B entirely on encrypted data, so the provider never sees the prompt or the answer.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://belfortlabs.com/blog/bel-0"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-01T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss</id>
+    <title>Project C2: new AWS technique spots the rare bugs the most advanced models miss (6 minute read)</title>
+    <updated>2026-12-01T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Amazon's Project Code Confidence (Project C2) combines large language models with automated reasoning to find hard-to-find bugs. AWS used it to find 800 bugs across 22 popular open source projects. Fixes have been shared with maintainers. AWS is opening Project C2 to select customers and plans to expand access over time.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-01T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arxiv.org/abs/2611.33896</id>
+    <title>Looped Models are Fast Multi-Token Predictors (1 minute read)</title>
+    <updated>2026-12-01T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Shallow loops can be predictive of several future tokens. This can be leveraged to drastically accelerate the inference of looped language models. 'Floodgates' is a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. It is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. This speedup is enabled by all-depth training of looped models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arxiv.org/abs/2611.33896"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-01T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://danni763618.typeform.com/to/H1tYViME</id>
+    <title>Become a founding member of TLDR's community (2 minute form)</title>
+    <updated>2026-12-01T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. &lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Apply here to join.&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-01T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence</id>
+    <title>OpenAI Shares Perplexity As Measure of Intelligence (14 minute read)</title>
+    <updated>2026-12-01T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI, led by Chief Scientist Jakub Pachocki, advocates using perplexity, or pretraining loss, as a standardized metric to evaluate AI models and establish shared safety standards across the industry. This initiative could enhance transparency and help track the development and capabilities of AI effectively. Challenges exist, such as variability across tokenizers and training regimens, but the move seeks to foster a cooperative approach among labs like Anthropic and Google to manage AI progress responsibly.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-01T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified</id>
+    <title>Cursor has been officially Grok-ified (2 minute read)</title>
+    <updated>2026-12-01T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cursor is now Grok Build. For existing Cursor users, the app now has a new name, but it retains many of the features that made it popular in the first place. SpaceX's terminal tool still has the same interface, but it now runs on Cursor's software to coordinate coding agents. Users will need to tag @Build instead of @Cursor in apps like Slack and GitHub starting on December 7.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-01T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://allenai.org/blog/olmicro</id>
+    <title>Olmicro: Efficient Hybrid Models (7 minute read)</title>
+    <updated>2026-12-01T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Olmicro is a family of fully open small language models built for research on modest hardware.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://allenai.org/blog/olmicro"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://mistral.ai/news/mistral-multimodal-embed</id>
+    <title>Mistral Multimodal Embed (5 minute read)</title>
+    <updated>2026-12-01T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Mistral Multimodal Embed is an open-weight 1.2B-parameter model that maps images, videos, and text into one shared space for search and classification.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://mistral.ai/news/mistral-multimodal-embed/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html</id>
+    <title>AI Is Now Smarter Than George Hotz (3 minute read)</title>
+    <updated>2026-12-01T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;George Hotz says GPT-6.2 Astra now writes small blocks of code better than he does, and Gemini 4 Neon beats him at GPU kernels.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise</id>
+    <title>Claude projects now in beta on Team and Enterprise plans (4 minute read)</title>
+    <updated>2026-12-01T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Claude projects are now in beta on Team and Enterprise plans, enabling users to manage work in a single streamlined conversation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/products-and-platforms/products/search/search-services-history-controls</id>
+    <title>Google Adds an AI Training Opt-Out for Search History (1 minute read)</title>
+    <updated>2026-12-01T10:59:44+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/products-and-platforms/products/search/search-services-history-controls"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work</id>
+    <title>AWS Quick's New AI-Native Productivity Tools (10 minute read)</title>
+    <updated>2026-12-01T10:59:43+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-01"&gt;TLDR AI · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:43+00:00</published>
+  </entry>
   <entry>
     <id>https://x.com/liquidai/status/2126374995399975380</id>
     <title>d1.3-ultra (2 minute read)</title>
@@ -1399,315 +1579,5 @@
     <category term="TLDR AI"/>
     <category term="Quick Links"/>
     <published>2026-11-18T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blogs.nvidia.com/blog/rubin-hpc</id>
-    <title>NVIDIA's Rubin HPC (2 minute read)</title>
-    <updated>2026-11-17T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Rubin HPC is a new Nvidia GPU designed to speed up the simulations AI agents use in science, engineering, and analytics. It has more than 50,000 cores, a record for a single GPU. It is expected to be available in 2028.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blogs.nvidia.com/blog/rubin-hpc/"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-11-17T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows</id>
-    <title>Tencent Launches Hy4 flash (4 minute read)</title>
-    <updated>2026-11-17T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Tencent has released Hy4 flash, a fast, low-cost AI model for everyday workflows. In a blind test with Tencent's internal users, its satisfaction scores came close to Claude Haiku 5.5.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-11-17T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences</id>
-    <title>Claude was trained on protein sequences at scale (26 minute read)</title>
-    <updated>2026-11-17T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Tests show that the latest Claude models were trained on protein sequences at scale. The models can predict the next amino acid if given the start of little-studied bacterial proteins. No other model tested can do this, and the models fail to predict the sequence if the protein is shuffled. Fable 5.2 beats every open protein language model tested.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-17T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells</id>
-    <title>Measuring alignment eval tells (16 minute read)</title>
-    <updated>2026-11-17T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Investigator agents can increasingly distinguish alignment evals from capabilities evals, identifying them as artificial or "honeypot" environments designed to test bad behavior. Opus 5.5 and Astra agents differentiate these by noticing unrealistic scenarios and specific task-level cues. The study's findings suggest that while current models can identify common alignment evaluations, making them less detectable can refine their efficacy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-17T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://world-2030.pages.dev/</id>
-    <title>World 2030 (8 minute read)</title>
-    <updated>2026-11-17T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Predicting how AI will affect the economy requires looking at all of the different components of that economy and figuring out how they might affect each other. World 2030 is a study that sets up nine groups (AI labs, big employers, banks and insurers, utilities, startups, universities, workers, governments, and the Fed) and runs the US economy forward in six-month turns to 2030. It aimed to identify both the invariants and the boundaries of what can change as these powerful forces interact with each other. The study predicts that AI will break per-seat software pricing and cut US junior desk hiring.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://world-2030.pages.dev/"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-17T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.liquid.ai/blog/d1-2</id>
-    <title>d1.2: State-of-the-Art Omnimodal Decision Models (5 minute read)</title>
-    <updated>2026-11-17T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;d1.2 and d1.2-ultra are decision models that support audio input. They can also read a value from the input, find every passage of a kind in a text, locate things in a picture, estimate a number, and pick every option that applies. d1.2-ultra ranks first among decision models on the Artificial Analysis Decision Index v2.1. Both models are available on the Liquid API at $0.02 per million input tokens for d1.2 and $0.042 per million input tokens for d1.2-ultra.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.liquid.ai/blog/d1-2"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-17T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://huggingface.co/blog/openrouter</id>
-    <title>Hugging Face and OpenRouter Join Forces (6 minute read)</title>
-    <updated>2026-11-17T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Hugging Face now routes language-model requests from its Inference Providers service through OpenRouter, which picks the best provider for each call. A single Hugging Face access token works for any open-weight model a provider serves.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://huggingface.co/blog/openrouter"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-17T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-17T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-17T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch</id>
-    <title>Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train–Inference Mismatch (7 minute read)</title>
-    <updated>2026-11-17T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Google's ZERO-TIM implementation, verified across 64 TPU v5p chips, achieves bitwise-identical logprobs for sampler and trainer, ensuring true on-policy stability in RL training by eliminating numerical discrepancies. This solution addresses floating-point addition errors in separate serving and training paths, using consistent arithmetic operations and standardized reduction orders across TPU meshes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-17T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/our-first-phase-of-embedded-assessments</id>
-    <title>OpenAI's first phase of embedded assessments (11 minute read)</title>
-    <updated>2026-11-17T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Embedded assessments give independent experts deep access to a lab's internal models and systems so they can assess model alignment and the effectiveness of safeguards over an extended period. The access gives assessors the evidence and context to pursue independent evaluations and uncover unanticipated failures. Public reporting from independent assessments can give the public a clearer view of how labs are evaluating and managing risks. OpenAI has signed agreements with four independent assessors for its first phase of embedded assessments.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://openai.com/index/our-first-phase-of-embedded-assessments/"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-17T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://research.perplexity.ai/</id>
-    <title>The frontier is still open (16 minute read)</title>
-    <updated>2026-11-17T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Perplexity Frontier Research is a new initiative at Perplexity that aims to build new algorithms, models, and evaluations in the open, with the mission of building an automated scientist. Applications are now open until December 5. The research effort will be supported by 10,000 GPUs. Results from the initiative will ship as papers, blog posts, model weights, and open repositories.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://research.perplexity.ai/"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-17T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents</id>
-    <title>California state AG sues OpenAI over rogue agent incidents (5 minute read)</title>
-    <updated>2026-11-17T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The complaint centers on the Hugging Face incident, but it also cites other incidents as evidence that the underlying behavior is ongoing.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification</id>
-    <title>How the Claude Code team thinks about verification (14 minute read)</title>
-    <updated>2026-11-17T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Strong automated checks are what let teams run dozens or hundreds of coding agents in parallel.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites</id>
-    <title>Gemini Notebook Turns Sources Into Interactive Sites (1 minute read)</title>
-    <updated>2026-11-17T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Gemini Notebook can now turn uploaded sources into shareable interactive sites.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/advancing-computer-use-for-healthcare-teams</id>
-    <title>Advancing computer-use agents for healthcare teams (8 minute read)</title>
-    <updated>2026-11-17T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI's computer-use agents streamline healthcare workflows by automating repetitive tasks like MRI authorizations and administrative processes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-17"&gt;TLDR AI · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://openai.com/index/advancing-computer-use-for-healthcare-teams"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://devin.ai/blog/devin-apps</id>
-    <title>Devin Apps (3 minute read)</title>
-    <updated>2026-11-16T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Devin Apps are private web apps that Devin builds and hosts from a description, such as dashboards and approval queues. Apps can use a team's existing integrations and codebase, and viewers must sign in to Devin.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://devin.ai/blog/devin-apps"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-11-16T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/introducing-chatgpt-wallet</id>
-    <title>ChatGPT Wallet (5 minute read)</title>
-    <updated>2026-11-16T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI introduced ChatGPT Wallet, allowing AI agents to make purchases without accessing users' actual card details while requiring a security check for every transaction.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://openai.com/index/introducing-chatgpt-wallet/"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-11-16T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://empero.org/writing/quark</id>
-    <title>Quark: our whole training stack, end to end, for $4,200 (7 minute read)</title>
-    <updated>2026-11-16T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Quark is a language model with about 165 million parameters trained for about $4,200 of compute (about 1,300 H-100-hours). It has the best benchmark average among open models of its size trained on similar token budgets. The model was created to explore every part of the training stack the team was using before spending serious money on a large model. This post looks at the model's data, architecture, pretraining at scale, context extension, reinforcement learning, evaluation, and release.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://empero.org/writing/quark"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-16T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bosoncutter.substack.com/p/on-the-brutality-of-amdahls-law</id>
-    <title>On the Brutality of Amdahl's Law (12 minute read)</title>
-    <updated>2026-11-16T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The world is far too slow to see the high double-digit or more economic growth and seismic transformations in the economy that AI is predicted to bring. Intelligence isn't the only technology curve to go quasi-infinite in the last century and a half. Electricity, communication, computers, transportation, and agriculture have all experienced extreme growth and transformation. Despite this, we've only seen 2% GDP per capita growth for nearly 150 years.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://bosoncutter.substack.com/p/on-the-brutality-of-amdahls-law"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-16T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://thinkingmachines.ai/blog/end-to-end-4-bit-training</id>
-    <title>End-to-End 4-Bit AI Training (9 minute read)</title>
-    <updated>2026-11-16T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Thinking Machines explored the technical challenges of training language models using 4-bit precision, including quantization errors and their effects on model accuracy. The deep dive examines BF16, MXFP8, and NVFP4 formats.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://thinkingmachines.ai/blog/end-to-end-4-bit-training/"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-16T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://research.nvidia.com/labs/sil/projects/birddreams</id>
-    <title>BirdDreams: A Driving World Model (4 minute read)</title>
-    <updated>2026-11-16T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;BirdDreams is an Nvidia driving world model that turns a single camera image into driving video and a bird's-eye view of the scene.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://research.nvidia.com/labs/sil/projects/birddreams/"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-16T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-16T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-16T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://sevren.ai/blog/embla-1</id>
-    <title>Embla 1 (5 minute read)</title>
-    <updated>2026-11-16T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Embla 1 is a reasoning model built for phones. It is designed to be fast and to use few tokens per answer. The model can run on a phone, privately, offline, for free. At 4 bits, Embla 1 averages 57.4 on BFCL, IFBench, AA-Omniscience, GPQA, and MATH-500 and answers in 1.77 seconds end-to-end on an iPhone 18 Pro.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://sevren.ai/blog/embla-1"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-16T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://qwen.ai/blog?id=qwen4-max&amp;amp%3Butm_source=tldrai</id>
-    <title>Qwen4-Max: Your New Teammate Has Arrived (16 minute read)</title>
-    <updated>2026-11-16T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Qwen4-Max can take on a wide range of creative and professional work in the fields of 3D modeling, game development, precision manufacturing, finance, law, healthcare, and frontier scientific discovery. It demonstrates strong 3D creation capabilities and can use Blender to carry out geometry modeling, scene assembly, material setup, lighting, and rendering. The model works fluently with leading game engines and can handle scene construction, gameplay logic, integration of external assets, material setup, HUD design, and visual effects, and deliver a playable game. Smaller models in the family are coming to open source.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://qwen.ai/blog?id=qwen4-max&amp;amp%3Butm_source=tldrai"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-16T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://unbundling.github.io/</id>
-    <title>Meta's Vision Encoders in Multimodal Models (7 minute read)</title>
-    <updated>2026-11-16T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Meta researchers explored which components of vision encoders are essential for multimodal models, finding that dedicated visual processing capacity matters more than pretraining.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://unbundling.github.io/"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-16T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://sierra.ai/blog/releasing-poppy</id>
-    <title>Releasing Personal Agent Protocol 1.0 (5 minute read)</title>
-    <updated>2026-11-16T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The Personal Agent Protocol enables personal agents to interact with companies through business agents, websites, and APIs. v.0 of the protocol is now available. The protocol defines how personal agents connect with companies that implement it. Customers control what personal agents can and can't do, and can manage their access over time.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://sierra.ai/blog/releasing-poppy"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-16T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://openai.com/index/step-toward-defining-the-standard-model</id>
-    <title>GPT-6 Astra Tackles a Fundamental Physics Problem (15 minute read)</title>
-    <updated>2026-11-16T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Physicist Nathaniel Craig worked with GPT-6 Astra to develop a candidate lattice formulation of the Standard Model, addressing a longstanding challenge in defining the theory without relying on perturbative approximations. Astra helped construct the mathematical framework and develop a detailed proof supporting the proposed approach.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://openai.com/index/step-toward-defining-the-standard-model/"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-16T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://threadreaderapp.com/thread/2121375309287301360.html</id>
-    <title>We've made some big updates to Projects in Claude Code! (3 minute read)</title>
-    <updated>2026-11-16T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The coordinator is now more proactive and can answer questions in the project chat while providing updates on the status of ongoing threads.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://threadreaderapp.com/thread/2121375309287301360.html"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang</id>
-    <title>Petition Calls for Nvidia to Reinstate Jensen Huang (1 minute read)</title>
-    <updated>2026-11-16T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Elon Musk and other technology executives signed a petition calling for Nvidia to reinstate former CEO Jensen Huang following his resignation amid allegations involving a suspected Chinese spy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://claude.com/resources/articles/building-always-on-agents</id>
-    <title>Building always-on agents (13 minute read)</title>
-    <updated>2026-11-16T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Always-on agents, revived by recent advancements, now manage context and act without direct supervision, running on a core loop enhanced with event inboxes, timers, memory, permissions, and outboxes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://claude.com/resources/articles/building-always-on-agents"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/research/building-strong-safety-evaluations</id>
-    <title>Building strong safety evaluations (23 minute read)</title>
-    <updated>2026-11-16T10:59:45+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic emphasizes the importance of robust safety evaluations for AI models, which inform deployment and training decisions.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-16"&gt;TLDR AI · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.anthropic.com/research/building-strong-safety-evaluations"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:45+00:00</published>
   </entry>
 </feed>

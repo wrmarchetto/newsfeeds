@@ -1,7 +1,5 @@
 {
  "issues": {
-  "ai/2026-11-02": "2026-11-02T20:22:34+00:00",
-  "ai/2026-11-03": "2026-11-03T17:51:56+00:00",
   "ai/2026-11-04": "2026-11-04T17:59:55+00:00",
   "ai/2026-11-05": "2026-11-05T18:02:47+00:00",
   "ai/2026-11-06": "2026-11-06T17:31:37+00:00",
@@ -21,8 +19,7 @@
   "ai/2026-11-26": "2026-11-26T19:38:37+00:00",
   "ai/2026-11-27": "2026-11-27T19:29:25+00:00",
   "ai/2026-11-30": "2026-11-30T23:25:55+00:00",
-  "dev/2026-11-02": "2026-11-02T20:22:32+00:00",
-  "dev/2026-11-03": "2026-11-03T17:51:54+00:00",
+  "ai/2026-12-01": "2026-12-02T08:00:40+00:00",
   "dev/2026-11-04": "2026-11-04T17:59:53+00:00",
   "dev/2026-11-05": "2026-11-05T18:02:44+00:00",
   "dev/2026-11-06": "2026-11-06T17:31:35+00:00",
@@ -42,7 +39,7 @@
   "dev/2026-11-26": "2026-11-26T19:38:35+00:00",
   "dev/2026-11-27": "2026-11-27T19:29:23+00:00",
   "dev/2026-11-30": "2026-11-30T23:25:52+00:00",
-  "hardware/2026-11-02": "2026-11-02T20:22:37+00:00",
+  "dev/2026-12-01": "2026-12-02T08:00:37+00:00",
   "hardware/2026-11-04": "2026-11-04T17:59:58+00:00",
   "hardware/2026-11-06": "2026-11-06T17:31:40+00:00",
   "hardware/2026-11-09": "2026-11-09T20:46:29+00:00",
@@ -55,8 +52,6 @@
   "hardware/2026-11-25": "2026-11-25T19:57:21+00:00",
   "hardware/2026-11-27": "2026-11-27T19:29:27+00:00",
   "hardware/2026-11-30": "2026-11-30T23:25:58+00:00",
-  "tech/2026-11-02": "2026-11-02T20:22:29+00:00",
-  "tech/2026-11-03": "2026-11-03T17:51:52+00:00",
   "tech/2026-11-04": "2026-11-04T17:59:51+00:00",
   "tech/2026-11-05": "2026-11-05T18:02:42+00:00",
   "tech/2026-11-06": "2026-11-06T17:31:33+00:00",
@@ -75,1009 +70,10 @@
   "tech/2026-11-25": "2026-11-25T19:57:14+00:00",
   "tech/2026-11-26": "2026-11-26T19:38:33+00:00",
   "tech/2026-11-27": "2026-11-27T19:29:20+00:00",
-  "tech/2026-11-30": "2026-11-30T23:25:50+00:00"
+  "tech/2026-11-30": "2026-11-30T23:25:50+00:00",
+  "tech/2026-12-01": "2026-12-02T08:00:35+00:00"
  },
  "items": [
-  {
-   "edition": "tech",
-   "id": "https://www.cnbc.com/2026/11/16/nvidia-jensen-huang-return-tech.html",
-   "issue_date": "2026-11-16",
-   "position": 0,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">An online petition calling for Jensen Huang's reinstatement as CEO of Nvidia has received more than 160,000 signatures. It has reportedly attracted support from Tesla CEO Elon Musk, Epic Games CEO Tim Sweeney, and Y Combinator CEO Garry Tan. Huang is currently under investigation into how his actions may have damaged America's AI dominance, the national security implications, and his close relationship with President Trump and his Cabinet. Huang has discussed the possibility of returning, but the investigations surrounding him will likely prevent that from happening.</div>",
-   "title": "Tech world's calls for Jensen Huang to return to Nvidia are growing (7 minute read)",
-   "url": "https://www.cnbc.com/2026/11/16/nvidia-jensen-huang-return-tech.html"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzUxNSwiZXhwIjoxNzk1NDA4MzE1LCJhcnRpY2xlSWQiOiJUT0pUTzFLSVVQU0IwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.F4kCAMHwyEjSSET-07buU5rxHigBfIXPCp6e111N86A&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-11-16",
-   "position": 1,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">Apple rolled out its new Siri AI earlier as it needs software makers to begin preparing for its smart glasses, which it plans to ship in 2027. The company is counting on integration with apps people already use on their iPhones as a key differentiator for the glasses. Its large developer ecosystem could give it an advantage over Meta and Google's offerings as it potentially provides countless third-party integrations on launch. The hardware for the glasses won't be dramatically different from rival offerings, which makes it more crucial for Apple to nail the developer ecosystem.</div>",
-   "title": "Apple Bets on Siri AI Apps as the Main Draw for Its Smart Glasses (14 minute read)",
-   "url": "https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzUxNSwiZXhwIjoxNzk1NDA4MzE1LCJhcnRpY2xlSWQiOiJUT0pUTzFLSVVQU0IwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.F4kCAMHwyEjSSET-07buU5rxHigBfIXPCp6e111N86A&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "tech",
-   "id": "https://konvoy.beehiiv.com/p/one-proton-away",
-   "issue_date": "2026-11-16",
-   "position": 2,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">Marathon Fusion, a San Francisco-based fusion startup, claims it has created gold from mercury. The startup has not published how much gold it made, and the process requires a fusion plant that does not exist yet. Many fields currently rely on isotopes from aging reactors. Marathon Fusion's process could unlock a world of abundant isotopes, opening up many markets and possibilities.</div>",
-   "title": "One Proton Away (6 minute read)",
-   "url": "https://konvoy.beehiiv.com/p/one-proton-away"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.bloomberg.com/news/articles/2026-11-14/spacex-to-attempt-first-full-recovery-of-new-starship-rocket?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU2NSwiZXhwIjoxNzk1NDA4MzY1LCJhcnRpY2xlSWQiOiJUT0dJOEpLSUpIOTQwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.NrVZWmopPeBEKMN8K4AWG1ZaJ2iOF45JpdpkRSGMnEw&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-11-16",
-   "position": 3,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">SpaceX successfully caught Starship using the vehicle's launch tower's mechanical arms on Saturday afternoon. The midair capture serves as a major proof of concept for Starship. SpaceX has now captured both sections of the launch system during different missions. It aborted an attempt to catch Super Heavy during the recent flight due to a slight underperformance of the engines.</div>",
-   "title": "SpaceX Catches Starship in Midair at Texas Site After Space Trip (4 minute read)",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-14/spacex-to-attempt-first-full-recovery-of-new-starship-rocket?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU2NSwiZXhwIjoxNzk1NDA4MzY1LCJhcnRpY2xlSWQiOiJUT0dJOEpLSUpIOTQwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.NrVZWmopPeBEKMN8K4AWG1ZaJ2iOF45JpdpkRSGMnEw&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "tech",
-   "id": "https://alfonsocampodonico.com/posts/making-a-programming-language",
-   "issue_date": "2026-11-16",
-   "position": 4,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">A compiler is a line of small programs. Each turns one shape into the next. The programs transform text into tokens and tokens into a tree, then the tree gets checked, and either an interpreter runs it or it becomes a native binary. No single stage is hard - the work is in making errors useful and keeping two backends in agreement.</div>",
-   "title": "Making a programming language (7 minute read)",
-   "url": "https://alfonsocampodonico.com/posts/making-a-programming-language"
-  },
-  {
-   "edition": "tech",
-   "id": "https://claude.com/resources/articles/building-always-on-agents",
-   "issue_date": "2026-11-16",
-   "position": 5,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">Always-on agents run indefinitely, managing context across sessions and taking action without direct supervision. They have surged in popularity lately, largely due to recent model advancements that have made them more practical to run. Models now have better judgment and are more reliable, and intelligence is becoming cheaper. This post breaks down the primitives behind always-on agents and walks through how they fit together.</div>",
-   "title": "Building always-on agents (14 minute read)",
-   "url": "https://claude.com/resources/articles/building-always-on-agents"
-  },
-  {
-   "edition": "tech",
-   "id": "https://danni763618.typeform.com/to/H1tYViME",
-   "issue_date": "2026-11-16",
-   "position": 6,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. <a href=\"https://danni763618.typeform.com/to/H1tYViME\" rel=\"noopener noreferrer\" target=\"_blank\">Apply here to join</a>.</div>",
-   "title": "Become a founding member of TLDR's AI community (2 minute form)",
-   "url": "https://danni763618.typeform.com/to/H1tYViME"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate",
-   "issue_date": "2026-11-16",
-   "position": 7,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">New college graduates are employed less than a few years ago. While AI may be a factor, there's growing evidence that work from home is an important factor moving the needle on young-graduate employment. AI exposure and teleworkability are highly correlated with each other, making it hard to distinguish definitively between the two factors. The full extent of AI's effects on the labor market might not manifest until the next recession.</div>",
-   "title": "AI, work from home, and the young-graduate job market (15 minute read)",
-   "url": "https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.dwarkesh.com/p/rsi",
-   "issue_date": "2026-11-16",
-   "position": 8,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">AI's capabilities in mathematics exploded quickly. Current AIs can now complete well-scoped problems in mathematics easily. This ability to solve well-scoped problems is going to be an even bigger deal for machine learning research than for mathematics. AI labs mainly care about how any new algorithmic recipe empirically makes training more efficient or elicits smarter models - they don't care about theory for its own sake.</div>",
-   "title": "The avalanche that hit math is coming for AI development (50 minute read)",
-   "url": "https://www.dwarkesh.com/p/rsi"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.bloomberg.com/news/articles/2026-11-13/china-fires-researchers-after-child-dies-in-gene-editing-trial?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU5NiwiZXhwIjoxNzk1NDA4Mzk2LCJhcnRpY2xlSWQiOiJUS084T1hUOTZPU04wMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.VlJCulFYSNjqQ3Hk4C1CjN_Noo6U6JW9Dx2lUMGecZ8&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-11-16",
-   "position": 9,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">The researchers failed to flag warning signals from a non-human-primate study and didn't disclose the child's death in the published research paper.</div>",
-   "title": "China Fires Researchers After Child Dies in Gene-Editing Trial (3 minute read)",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-13/china-fires-researchers-after-child-dies-in-gene-editing-trial?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU5NiwiZXhwIjoxNzk1NDA4Mzk2LCJhcnRpY2xlSWQiOiJUS084T1hUOTZPU04wMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.VlJCulFYSNjqQ3Hk4C1CjN_Noo6U6JW9Dx2lUMGecZ8&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "tech",
-   "id": "https://johnhempton.substack.com/p/ai-and-hiring-bad-for-employees-bad",
-   "issue_date": "2026-11-16",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">AI is flooding processes that require input from the public, causing many to break.</div>",
-   "title": "AI and hiring: bad for employees, bad for employers (6 minute read)",
-   "url": "https://johnhempton.substack.com/p/ai-and-hiring-bad-for-employees-bad"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.cnet.com/health/apple-launches-ai-health-app-study",
-   "issue_date": "2026-11-16",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">The Apple Health AI study will examine comprehension, response quality, the drivers of user trust, and everyday health actions to inform the responsible design of health AI experiences and to explore how health AI might help people prepare for doctor's visits.</div>",
-   "title": "Apple Launches New App to Study How People Use AI for Health (7 minute read)",
-   "url": "https://www.cnet.com/health/apple-launches-ai-health-app-study/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://blog.cosmos-institute.org/p/recursive-self-improvement",
-   "issue_date": "2026-11-16",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">This post disentangles the three components involved in recursive self-improvement and shows how the deep learning paradigm forces researchers to consider what counts as the 'self' undergoing improvement.</div>",
-   "title": "Recursive, Self, Improvement (24 minute read)",
-   "url": "https://blog.cosmos-institute.org/p/recursive-self-improvement"
-  },
-  {
-   "edition": "tech",
-   "id": "https://benjamintodd.substack.com/p/ai-trend-extrapolation",
-   "issue_date": "2026-11-16",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">If recursive self-improvement has started, a broadly beyond-human AGI may arrive in just six to 18 months.</div>",
-   "title": "Trend extrapolation gets us to AGI in 1-4 years (20 minute read)",
-   "url": "https://benjamintodd.substack.com/p/ai-trend-extrapolation"
-  },
-  {
-   "edition": "tech",
-   "id": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee",
-   "issue_date": "2026-11-16",
-   "position": 14,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Select customers can now pre-order the golden Cybercab for $29,990, with an estimated delivery in December.</div>",
-   "title": "Tesla opens Cybercab pre-orders \u2018for personal use,' with geo restrictions and a $299 monthly fee (1 minute read)",
-   "url": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code",
-   "issue_date": "2026-11-16",
-   "position": 0,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">AI coding agents produce code faster than CI pipelines can check it, turning long pipelines into queues for developers and agents. Five fixes target the bottleneck: measure slow steps, cache dependencies, use faster runners, parallelize jobs and tests, and skip redundant work with path filters and cancellation. Change one thing at a time and check vendor speed claims against your own pipeline.</div>",
-   "title": "How to Speed Up CI in the Age of AI-Written Code (8 minute read)",
-   "url": "https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://beyondloom.com/blog/postscript.html",
-   "issue_date": "2026-11-16",
-   "position": 1,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Build a small PostScript interpreter in JavaScript, starting with tokenization, operand and dictionary stacks, and representations for names, arrays, and procedures. This tutorial adds execution and an interactive REPL, then explores recursion, iteration, and dynamic scope. It deliberately omits graphics, strings, most error handling, and other parts of the full language.</div>",
-   "title": "Let's Write a PostScript Interpreter (14 minute read)",
-   "url": "https://beyondloom.com/blog/postscript.html"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.langchain.com/blog/goal-engineering",
-   "issue_date": "2026-11-16",
-   "position": 2,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Agent feedback becomes a bottleneck when expert knowledge and subjective preferences live only in people's heads. Scope goals around what humans can review efficiently, rather than simply giving each agent more context. In the Actively AI case study, agents organized by job type across accounts let salespeople review similar tasks together and share lessons across their work.</div>",
-   "title": "Goal Engineering: How to Design Goals (5 minute read)",
-   "url": "https://www.langchain.com/blog/goal-engineering"
-  },
-  {
-   "edition": "dev",
-   "id": "https://jakub.jankiewicz.org/blog/ai-code-open-source",
-   "issue_date": "2026-11-16",
-   "position": 3,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">This essay argues that AI-generated code should be released under open-source licenses or dedicated to the public domain because models depend on collectively produced code. It also raises copyright questions while acknowledging that jurisdictions differ and that human involvement varies. The proposal is an argument about how developers should share generated work.</div>",
-   "title": "All AI-generated code should be Open Source (2 minute read)",
-   "url": "https://jakub.jankiewicz.org/blog/ai-code-open-source/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://blog.logrocket.com/teach-ai-assistants-design-system",
-   "issue_date": "2026-11-16",
-   "position": 4,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">Document tokens, component APIs, and composition patterns in Markdown beside the code, then use AGENTS.md to tell coding assistants what to read. A React and Tailwind demo illustrates how automated checks can flag hardcoded colors, unsupported variants, and spacing drift. The examples are constructed rather than a controlled AI experiment, and Markdown guidance still needs maintenance and accessibility review.</div>",
-   "title": "Teach AI coding assistants your design system with Markdown (9 minute read)",
-   "url": "https://blog.logrocket.com/teach-ai-assistants-design-system/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://danni763618.typeform.com/to/H1tYViME",
-   "issue_date": "2026-11-16",
-   "position": 5,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. <a href=\"https://danni763618.typeform.com/to/H1tYViME\" rel=\"noopener noreferrer\" target=\"_blank\">Apply here to join</a>.</div>",
-   "title": "Become a founding member of TLDR's AI community (2 minute form)",
-   "url": "https://danni763618.typeform.com/to/H1tYViME"
-  },
-  {
-   "edition": "dev",
-   "id": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax",
-   "issue_date": "2026-11-16",
-   "position": 6,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">A 190-line JAX implementation recreates DeepSeek V3 architecture features, including latent attention, routed experts, auxiliary-loss-free balancing, and multi-token prediction. The reported MacBook Air run trained a 36.2-million-parameter model on detective fiction in about 2.6 hours. It is an educational architecture demo rather than a production language model.</div>",
-   "title": "DeepSeek V3 in pure JAX (GitHub Repo)",
-   "url": "https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax"
-  },
-  {
-   "edition": "dev",
-   "id": "https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk",
-   "issue_date": "2026-11-16",
-   "position": 7,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">UI SDK provides more than 50 TypeScript behaviors for keyboard navigation, focus, selection, popups, drag and drop, and the associated ARIA attributes. Developers and agents can compose them into custom components or use ready-made libraries for React, Vue, Svelte, Solid, and Web Components. Agent interaction can be limited through developer-defined permissions, and the library remains in beta.</div>",
-   "title": "Introducing UI SDK (2 minute read)",
-   "url": "https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk"
-  },
-  {
-   "edition": "dev",
-   "id": "https://textjs.org/",
-   "issue_date": "2026-11-16",
-   "position": 8,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">Text.js lets developers build React applications that render inside the browser's DevTools console. One app can run in the browser console, in a terminal, or through MCP for coding agents.</div>",
-   "title": "The Console Framework (Website)",
-   "url": "https://textjs.org/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles",
-   "issue_date": "2026-11-16",
-   "position": 9,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">An interactive family tree traces 104 software job titles from human computers to AI agent and context engineers across seven role families. It highlights how responsibilities split, recombine, and reappear under new names, including the overlap among DevOps, SRE, and platform engineering. Dates indicate roughly when titles became common and are estimates rather than a sourced chronology.</div>",
-   "title": "A Family Tree of Software Job Titles (5 minute read)",
-   "url": "https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://declarative-dragging.github.io/",
-   "issue_date": "2026-11-16",
-   "position": 10,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Declarative dragging lets developers specify which future application states an element should reach, then renders those states to synthesize drop zones and animated interactions. Dragology implements the approach for SVG interfaces on the web, with composable behaviors and modifiers for snapping and transitions. The project received a UIST 2026 Best Paper award.</div>",
-   "title": "Declarative Dragging (Website)",
-   "url": "https://declarative-dragging.github.io/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete",
-   "issue_date": "2026-11-16",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">PyPI's redesigned pages add a security tab for release-file attestations and warnings about missing, inconsistent, changed, or lost provenance, while making clear that absent provenance alone does not mean a package is malicious.</div>",
-   "title": "PyPI's redesigned project pages with clearer security signals (6 minute read)",
-   "url": "https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://github.com/eclipse-mosquitto/mosquitto",
-   "issue_date": "2026-11-16",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Mosquitto implements MQTT 5.0, 3.1.1, and 3.1, with C and C++ client libraries plus command-line tools for publishing, subscribing, and broker administration.</div>",
-   "title": "Eclipse Mosquitto (GitHub Repo)",
-   "url": "https://github.com/eclipse-mosquitto/mosquitto"
-  },
-  {
-   "edition": "dev",
-   "id": "https://bruceroettgers.eu/blog/protomaps",
-   "issue_date": "2026-11-16",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">This post walks through how to deploy a single PMTiles archive to object storage and serve map tiles through HTTP Range requests.</div>",
-   "title": "Protomaps: Self-hosting map tiles has gotten cheap and easy (4 minute read)",
-   "url": "https://bruceroettgers.eu/blog/protomaps/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://devin.ai/blog/devin-apps",
-   "issue_date": "2026-11-16",
-   "position": 0,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">Devin Apps are private web apps that Devin builds and hosts from a description, such as dashboards and approval queues. Apps can use a team's existing integrations and codebase, and viewers must sign in to Devin.</div>",
-   "title": "Devin Apps (3 minute read)",
-   "url": "https://devin.ai/blog/devin-apps"
-  },
-  {
-   "edition": "ai",
-   "id": "https://openai.com/index/introducing-chatgpt-wallet",
-   "issue_date": "2026-11-16",
-   "position": 1,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">OpenAI introduced ChatGPT Wallet, allowing AI agents to make purchases without accessing users' actual card details while requiring a security check for every transaction.</div>",
-   "title": "ChatGPT Wallet (5 minute read)",
-   "url": "https://openai.com/index/introducing-chatgpt-wallet/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://empero.org/writing/quark",
-   "issue_date": "2026-11-16",
-   "position": 2,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">Quark is a language model with about 165 million parameters trained for about $4,200 of compute (about 1,300 H-100-hours). It has the best benchmark average among open models of its size trained on similar token budgets. The model was created to explore every part of the training stack the team was using before spending serious money on a large model. This post looks at the model's data, architecture, pretraining at scale, context extension, reinforcement learning, evaluation, and release.</div>",
-   "title": "Quark: our whole training stack, end to end, for $4,200 (7 minute read)",
-   "url": "https://empero.org/writing/quark"
-  },
-  {
-   "edition": "ai",
-   "id": "https://bosoncutter.substack.com/p/on-the-brutality-of-amdahls-law",
-   "issue_date": "2026-11-16",
-   "position": 3,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">The world is far too slow to see the high double-digit or more economic growth and seismic transformations in the economy that AI is predicted to bring. Intelligence isn't the only technology curve to go quasi-infinite in the last century and a half. Electricity, communication, computers, transportation, and agriculture have all experienced extreme growth and transformation. Despite this, we've only seen 2% GDP per capita growth for nearly 150 years.</div>",
-   "title": "On the Brutality of Amdahl's Law (12 minute read)",
-   "url": "https://bosoncutter.substack.com/p/on-the-brutality-of-amdahls-law"
-  },
-  {
-   "edition": "ai",
-   "id": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training",
-   "issue_date": "2026-11-16",
-   "position": 4,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">Thinking Machines explored the technical challenges of training language models using 4-bit precision, including quantization errors and their effects on model accuracy. The deep dive examines BF16, MXFP8, and NVFP4 formats.</div>",
-   "title": "End-to-End 4-Bit AI Training (9 minute read)",
-   "url": "https://thinkingmachines.ai/blog/end-to-end-4-bit-training/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://research.nvidia.com/labs/sil/projects/birddreams",
-   "issue_date": "2026-11-16",
-   "position": 5,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">BirdDreams is an Nvidia driving world model that turns a single camera image into driving video and a bird's-eye view of the scene.</div>",
-   "title": "BirdDreams: A Driving World Model (4 minute read)",
-   "url": "https://research.nvidia.com/labs/sil/projects/birddreams/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://danni763618.typeform.com/to/H1tYViME",
-   "issue_date": "2026-11-16",
-   "position": 6,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. <a href=\"https://danni763618.typeform.com/to/H1tYViME\" rel=\"noopener noreferrer\" target=\"_blank\">Apply here to join</a>.</div>",
-   "title": "Become a founding member of TLDR's AI community (2 minute form)",
-   "url": "https://danni763618.typeform.com/to/H1tYViME"
-  },
-  {
-   "edition": "ai",
-   "id": "https://sevren.ai/blog/embla-1",
-   "issue_date": "2026-11-16",
-   "position": 7,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Embla 1 is a reasoning model built for phones. It is designed to be fast and to use few tokens per answer. The model can run on a phone, privately, offline, for free. At 4 bits, Embla 1 averages 57.4 on BFCL, IFBench, AA-Omniscience, GPQA, and MATH-500 and answers in 1.77 seconds end-to-end on an iPhone 18 Pro.</div>",
-   "title": "Embla 1 (5 minute read)",
-   "url": "https://sevren.ai/blog/embla-1"
-  },
-  {
-   "edition": "ai",
-   "id": "https://qwen.ai/blog?id=qwen4-max&amp%3Butm_source=tldrai",
-   "issue_date": "2026-11-16",
-   "position": 8,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Qwen4-Max can take on a wide range of creative and professional work in the fields of 3D modeling, game development, precision manufacturing, finance, law, healthcare, and frontier scientific discovery. It demonstrates strong 3D creation capabilities and can use Blender to carry out geometry modeling, scene assembly, material setup, lighting, and rendering. The model works fluently with leading game engines and can handle scene construction, gameplay logic, integration of external assets, material setup, HUD design, and visual effects, and deliver a playable game. Smaller models in the family are coming to open source.</div>",
-   "title": "Qwen4-Max: Your New Teammate Has Arrived (16 minute read)",
-   "url": "https://qwen.ai/blog?id=qwen4-max&amp%3Butm_source=tldrai"
-  },
-  {
-   "edition": "ai",
-   "id": "https://unbundling.github.io/",
-   "issue_date": "2026-11-16",
-   "position": 9,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Meta researchers explored which components of vision encoders are essential for multimodal models, finding that dedicated visual processing capacity matters more than pretraining.</div>",
-   "title": "Meta's Vision Encoders in Multimodal Models (7 minute read)",
-   "url": "https://unbundling.github.io/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://sierra.ai/blog/releasing-poppy",
-   "issue_date": "2026-11-16",
-   "position": 10,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">The Personal Agent Protocol enables personal agents to interact with companies through business agents, websites, and APIs. v.0 of the protocol is now available. The protocol defines how personal agents connect with companies that implement it. Customers control what personal agents can and can't do, and can manage their access over time.</div>",
-   "title": "Releasing Personal Agent Protocol 1.0 (5 minute read)",
-   "url": "https://sierra.ai/blog/releasing-poppy"
-  },
-  {
-   "edition": "ai",
-   "id": "https://openai.com/index/step-toward-defining-the-standard-model",
-   "issue_date": "2026-11-16",
-   "position": 11,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Physicist Nathaniel Craig worked with GPT-6 Astra to develop a candidate lattice formulation of the Standard Model, addressing a longstanding challenge in defining the theory without relying on perturbative approximations. Astra helped construct the mathematical framework and develop a detailed proof supporting the proposed approach.</div>",
-   "title": "GPT-6 Astra Tackles a Fundamental Physics Problem (15 minute read)",
-   "url": "https://openai.com/index/step-toward-defining-the-standard-model/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://threadreaderapp.com/thread/2121375309287301360.html",
-   "issue_date": "2026-11-16",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">The coordinator is now more proactive and can answer questions in the project chat while providing updates on the status of ongoing threads.</div>",
-   "title": "We've made some big updates to Projects in Claude Code! (3 minute read)",
-   "url": "https://threadreaderapp.com/thread/2121375309287301360.html"
-  },
-  {
-   "edition": "ai",
-   "id": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang",
-   "issue_date": "2026-11-16",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Elon Musk and other technology executives signed a petition calling for Nvidia to reinstate former CEO Jensen Huang following his resignation amid allegations involving a suspected Chinese spy.</div>",
-   "title": "Petition Calls for Nvidia to Reinstate Jensen Huang (1 minute read)",
-   "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://claude.com/resources/articles/building-always-on-agents",
-   "issue_date": "2026-11-16",
-   "position": 14,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Always-on agents, revived by recent advancements, now manage context and act without direct supervision, running on a core loop enhanced with event inboxes, timers, memory, permissions, and outboxes.</div>",
-   "title": "Building always-on agents (13 minute read)",
-   "url": "https://claude.com/resources/articles/building-always-on-agents"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.anthropic.com/research/building-strong-safety-evaluations",
-   "issue_date": "2026-11-16",
-   "position": 15,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Anthropic emphasizes the importance of robust safety evaluations for AI models, which inform deployment and training decisions.</div>",
-   "title": "Building strong safety evaluations (23 minute read)",
-   "url": "https://www.anthropic.com/research/building-strong-safety-evaluations"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang",
-   "issue_date": "2026-11-16",
-   "position": 0,
-   "section": "Headlines and Launches",
-   "summary_html": "<div class=\"newsletter-html\">The petition says it has over 115,000 signatures, including 5,965 current Nvidia employees and 63,063 shareholders, and argues Huang was removed without due process, asking the board to restore him while an independent investigation establishes the facts. Huang resigned Thursday after admitting a relationship with an executive US intelligence suspects of spying for China. CFO Colette Kress is interim CEO. Nvidia fell 2% on Friday.</div>",
-   "title": "A petition backed by Musk, Replit's Masad, and Epic's Sweeney asks Nvidia to reinstate Jensen Huang during the investigation (2 minute read)",
-   "url": "https://techcrunch.com/2026/11/14/elon-musk-other-tech-execs-sign-petition-calling-on-nvidia-to-reinstate-jensen-huang"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt",
-   "issue_date": "2026-11-16",
-   "position": 1,
-   "section": "Headlines and Launches",
-   "summary_html": "<div class=\"newsletter-html\">After 14 orbits, Ship 42 made a 10-second single-engine deorbit burn and was caught by the tower's chopsticks 22.5 hours after launch, the first upper-stage catch. It deployed 26 Starlink V3 satellites and had its heat shield checked using satellite cameras. The V3 booster's boostback ended early on a low-fuel-mass alarm, so guidance detected it was off-position and diverted to a Gulf splashdown, with the root cause still under investigation.</div>",
-   "title": "SpaceX catches Ship 42 on Flight 15, but Booster 22 aborts its catch on a low-fuel-mass alarm during boostback (4 minute read)",
-   "url": "https://www.space.com/news/live/spacex-starship-flight-15-live-updates-nov-14-2026-starship-first-double-landing-attempt"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee",
-   "issue_date": "2026-11-16",
-   "position": 2,
-   "section": "Engineering and Applications",
-   "summary_html": "<div class=\"newsletter-html\">Tesla says the Cybercab will run unsupervised only inside the same geofences as its Robotaxi service, with delivery limited to a handful of Texas cities and an estimated date of December. Musk called the $299 monthly fee too high, saying it should match the roughly $115 per month for FSD and connectivity, and that nationwide availability depends on regulatory approval.</div>",
-   "title": "Tesla opens Cybercab pre-orders to select customers at $29,990 plus $299 per month, geofenced to Robotaxi's areas (2 minute read)",
-   "url": "https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://spaceflightnow.com/2026/11/15/ula-suffers-first-total-mission-failure-with-loss-of-vulcan-rocket-carrying-40-amazon-leo-satellites",
-   "issue_date": "2026-11-16",
-   "position": 3,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">This was ULA's first total failure since 2006 and the first Vulcan flight in nine months after its solid booster nozzle fixes. The BE-4s had been retrofitted for the oxygen valve issue behind New Glenn's May pad explosion.</div>",
-   "title": "ULA's Vulcan loses 40 Amazon Leo satellites about 10 minutes in, with Centaur's burn the suspect (3 minute read)",
-   "url": "https://spaceflightnow.com/2026/11/15/ula-suffers-first-total-mission-failure-with-loss-of-vulcan-rocket-carrying-40-amazon-leo-satellites"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots",
-   "issue_date": "2026-11-16",
-   "position": 4,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">OpenAI moved its robotics researchers into its main research org and its applied robotics and hardware teams into Applied, betting general models can control robots without specialized \u201crobot brains.\u201d OpenAI still plans its own humanoid, with a demo targeted for 2027, while robotics startups argue real-world deployment data remains their edge.</div>",
-   "title": "OpenAI restructures its standalone robotics team after general models like GPT-6 Astra start running robots directly (3 minute read)",
-   "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://siliconangle.com/2026/11/12/applied-materials-posts-an-impressive-53-jump-in-revenue-as-it-beats-expectations-again",
-   "issue_date": "2026-11-16",
-   "position": 5,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Total revenue rose 53% to $10.41 billion, with the semiconductor systems unit up from $4.88 billion to $7.99 billion.</div>",
-   "title": "Applied Materials' systems revenue jumps 64% to $7.99B as chipmakers expand fabs, with a $5B EPIC Center for shared R&D (3 minute read)",
-   "url": "https://siliconangle.com/2026/11/12/applied-materials-posts-an-impressive-53-jump-in-revenue-as-it-beats-expectations-again"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://techcrunch.com/2026/11/14/transportation-secretary-blames-routine-equipment-upgrade-for-grounding-flights-nationwide",
-   "issue_date": "2026-11-16",
-   "position": 6,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Officials say an L3Harris upgrade of copper wire to fiber optic cable left a router overloading a critical communication system, grounding thousands of US flights.</div>",
-   "title": "A copper-to-fiber upgrade at a remote site caused a router to overload FAA's network, grounding US flights (3 minute read)",
-   "url": "https://techcrunch.com/2026/11/14/transportation-secretary-blames-routine-equipment-upgrade-for-grounding-flights-nationwide"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket",
-   "issue_date": "2026-11-16",
-   "position": 7,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Electron, the carbon-composite rocket with 3D-printed engines, flew its 100th mission from New Zealand, which Rocket Lab says is the fastest any commercially developed rocket has reached that count since its first launch in 2017.</div>",
-   "title": "Rocket Lab's 100th Electron launch deploys iQPS's YAMATSUMI-II radar satellite to a 575 km orbit (2 minute read)",
-   "url": "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-hits-100-electron-launches-fastest-commercial-rocket"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.tomshardware.com/tech-industry/big-tech/judge-denies-motion-to-dismiss-dram-price-fixing-lawsuit-against-micron-samsung-and-sk-hynix-says-chipmakers-acted-like-hawks-flying-in-formation-finds-evidence-of-dram-collusion-plausible-after-500-percent-price-surge",
-   "issue_date": "2026-11-16",
-   "position": 8,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">A federal judge denied Samsung, SK hynix, and Micron's motion to dismiss in full, finding a plausible claim that they restricted conventional DRAM supply and drove prices up 697% over 18 months.</div>",
-   "title": "Judge keeps DRAM price-fixing suit alive, calling the chipmakers' alleged behavior \u201chawks flying in formation\u201d (3 minute read)",
-   "url": "https://www.tomshardware.com/tech-industry/big-tech/judge-denies-motion-to-dismiss-dram-price-fixing-lawsuit-against-micron-samsung-and-sk-hynix-says-chipmakers-acted-like-hawks-flying-in-formation-finds-evidence-of-dram-collusion-plausible-after-500-percent-price-surge"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.engadget.com/2318452/meta-is-testing-direct-a-standalone-messaging-app-for-instagram",
-   "issue_date": "2026-11-17",
-   "position": 0,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">Direct is a standalone app from Meta that brings Instagram's inbox to a separate app. It doesn't require an existing Instagram account to use. People can sign up using email or a phone number. The app is currently being tested in Thailand and Turkey only.</div>",
-   "title": "Meta is testing Direct, a standalone messaging app for Instagram (2 minute read)",
-   "url": "https://www.engadget.com/2318452/meta-is-testing-direct-a-standalone-messaging-app-for-instagram/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.bloomberg.com/news/articles/2026-11-16/trump-backs-calls-for-huang-to-be-reinstated-as-nvidia-ceo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM2MCwiZXhwIjoxNzk1NDk0MTYwLCJhcnRpY2xlSWQiOiJUT0xKQUJUOU5KTFowMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.V6w_XcskylaKxeGVyh1V6-Ye_R0dAJumV-UGZj1M-0w&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-11-17",
-   "position": 1,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">President Trump says he doesn't mind if Jensen Huang were reinstated as Nvidia's CEO. He played down concerns about Huang's relationship with a woman suspected of being a Chinese spy, saying that she has yet to be proven to be a spy. Huang has discussed the possibility of returning to his position, and reports say a war room of Silicon Valley executives is being organized to lobby for Huang and get the White House's backing. Nvidia's board is reportedly not considering Huang's return and is searching for a new CEO.</div>",
-   "title": "Trump Backs Huang Comeback While Nvidia Board Seeks New CEO (5 minute read)",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-16/trump-backs-calls-for-huang-to-be-reinstated-as-nvidia-ceo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM2MCwiZXhwIjoxNzk1NDk0MTYwLCJhcnRpY2xlSWQiOiJUT0xKQUJUOU5KTFowMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.V6w_XcskylaKxeGVyh1V6-Ye_R0dAJumV-UGZj1M-0w&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "tech",
-   "id": "https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship",
-   "issue_date": "2026-11-17",
-   "position": 2,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">Starship is now rapidly moving toward rapid reusability, but all estimates of human spaceflight on the vehicle should be taken with a gigantic grain of salt. There will be different timelines for humans flying aboard Starship and landing on Earth. The first people to fly on Starship probably won't launch from or land on Earth, as they will probably be NASA's lunar astronauts. Humans will likely not land on Earth in Starship before 2030.</div>",
-   "title": "When will humans actually fly on Starship? (3 minute read)",
-   "url": "https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch",
-   "issue_date": "2026-11-17",
-   "position": 3,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">EchoMotion is a technology that can track the movement of a person's entire body using ultrasonic sound waves with just an off-the-shelf smartwatch and a lightweight AI model. The system uses the built-in speaker and microphone on a commercial smartwatch to determine a person's body position using a sonar-like sensing system. The technology could potentially be used for tracking workouts, daily activities, and progress on physical rehabilitation. The EchoMotion team is currently developing the technology for use in fitness tracking and exploring the use of the technology in combination with first-person vision on smart glasses to efficiently track the objects that a person handles.</div>",
-   "title": "Researchers track whole body movement with just a smartwatch (6 minute read)",
-   "url": "https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch"
-  },
-  {
-   "edition": "tech",
-   "id": "https://danni763618.typeform.com/to/H1tYViME",
-   "issue_date": "2026-11-17",
-   "position": 4,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. <a href=\"https://danni763618.typeform.com/to/H1tYViME\" rel=\"noopener noreferrer\" target=\"_blank\">Apply here to join</a>.</div>",
-   "title": "Become a founding member of TLDR's AI community (2 minute form)",
-   "url": "https://danni763618.typeform.com/to/H1tYViME"
-  },
-  {
-   "edition": "tech",
-   "id": "https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview",
-   "issue_date": "2026-11-17",
-   "position": 5,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">There has been a dramatic rise in the number of websites showing 3D content in the last few years. Spatial web standards should support designing for browsers wherever they run. Safari on visionOS 27.3 comes with a limited feature preview of the proposed spatial CSS API. This article demonstrates how to use the first components of spatial CSS through a case study.</div>",
-   "title": "Introducing spatial CSS: A developer preview (9 minute read)",
-   "url": "https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://alperenkeles.com/posts/formal-verification-is-not-verifiable",
-   "issue_date": "2026-11-17",
-   "position": 6,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">AI has made formal verification go mainstream. People mean lots of different things when they say something is 'formally verified'. This post attempts to break these down. Formally verified systems can still have bugs, so not all formal verification systems are correct. However, formal verification produces well-defined, reviewable, understandable objects, so it is fairly reliable at finding bugs.</div>",
-   "title": "Formal Verification is Not Verifiable (8 minute read)",
-   "url": "https://alperenkeles.com/posts/formal-verification-is-not-verifiable/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://stratechery.com/2026/obituaries",
-   "issue_date": "2026-11-17",
-   "position": 7,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Jensen Huang's recent resignation as CEO of Nvidia may spell the end for the company. This could pop the AI bubble, and the US chip ecosystem could pay the ultimate price. Huang's departure will also have impacts on tech company independence and American exceptionalism.</div>",
-   "title": "Obituaries (27 minute read)",
-   "url": "https://stratechery.com/2026/obituaries/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips",
-   "issue_date": "2026-11-17",
-   "position": 8,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">The US Commerce Department is closing a loophole that previously allowed foreign rivals to bypass export restrictions on advanced computer chips by renting access to them from data centers in Indonesia, Malaysia, Singapore, Thailand, and Brazil. Companies headquartered in countries deemed to present a higher-than-normal risk of diversion to China, Russia, and Iran must now apply for a license with strict know-your-customer controls when transferring high volumes of advanced chips. Companies with a license must submit monthly reports on transactions that thoroughly detail all parties involved. The rule change will take effect 90 days after it's posted to the Federal Register.</div>",
-   "title": "US moves to cut China's remote access to AI chips (9 minute read)",
-   "url": "https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://brooker.co.za/blog/2026/11/16/understanding.html",
-   "issue_date": "2026-11-17",
-   "position": 9,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">AI gives us an incredible lookup tool, allowing us to free up mental capacity from having to understand everything in a system.</div>",
-   "title": "What does it mean to understand what we built? (4 minute read)",
-   "url": "https://brooker.co.za/blog/2026/11/16/understanding.html"
-  },
-  {
-   "edition": "tech",
-   "id": "https://aifoc.us/voice-harness",
-   "issue_date": "2026-11-17",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">This post discusses a web runtime that allows developers to use voice to control their machines using a new operating layer in the browser through mini-apps.</div>",
-   "title": "My voice harness is my new operating system (15 minute read)",
-   "url": "https://aifoc.us/voice-harness/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai",
-   "issue_date": "2026-11-17",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Anthropic captures most of the frontier state-of-the-art tokens and proprietary spend, while OpenAI captures most low-end tokens.</div>",
-   "title": "Strategic Decision or Structural Advantage? (4 minute read)",
-   "url": "https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade",
-   "issue_date": "2026-11-17",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">More access will start with the 200GB iCloud plan, and free limits are per device, not per account.</div>",
-   "title": "iOS 27.3 Beta Adds Daily Siri AI Limits and iCloud+ Upgrades (3 minute read)",
-   "url": "https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million",
-   "issue_date": "2026-11-17",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Production is scheduled to start in 2029.</div>",
-   "title": "Tesla confirms \u20ac3B Cybercab factory at Giga Berlin for up to 1M a year (6 minute read)",
-   "url": "https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.bloomberg.com/news/articles/2026-11-16/china-s-top-ai-firms-limit-cyber-capabilities-in-latest-models?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM0OSwiZXhwIjoxNzk1NDk0MTQ5LCJhcnRpY2xlSWQiOiJUTlgwN1VUOTZPU0kwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.zwL0aGfEosV9DV716HT6f5oE-3y2Vx2GzMzFVRH2Mjo&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-11-17",
-   "position": 14,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">China's top AI developers are stifling their models' ability to aid online attacks following a government proposal to ban such technology from being exported.</div>",
-   "title": "China's Top AI Firms Limit Cyber Capabilities in Latest Models (5 minute read)",
-   "url": "https://www.bloomberg.com/news/articles/2026-11-16/china-s-top-ai-firms-limit-cyber-capabilities-in-latest-models?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM0OSwiZXhwIjoxNzk1NDk0MTQ5LCJhcnRpY2xlSWQiOiJUTlgwN1VUOTZPU0kwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.zwL0aGfEosV9DV716HT6f5oE-3y2Vx2GzMzFVRH2Mjo&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "dev",
-   "id": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start",
-   "issue_date": "2026-11-17",
-   "position": 0,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Staggered scroll animations can use animation-range-start and sibling-index() instead of a custom progress formula. This post contains a worked example that replaces the complicated stagger calculation with one CSS declaration while retaining the browser's built-in easing behavior.</div>",
-   "title": "Staggering Scroll-Driven Animations with animation-range-start (7 minute read)",
-   "url": "https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://valkey.io/blog/from-skiplist-to-b+tree",
-   "issue_date": "2026-11-17",
-   "position": 1,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Valkey 9.2 replaces large sorted sets' skiplist index with a B+ tree that packs entries together and uses SIMD-assisted searches. In a five-million-member test, per-member index overhead fell by 36% to 43%, while command behavior stayed the same. The release is still in candidate testing.</div>",
-   "title": "From Skiplists to B+ Trees: Making Valkey Sorted Sets More Memory Efficient (7 minute read)",
-   "url": "https://valkey.io/blog/from-skiplist-to-b+tree/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://linebender.org/wiki/curves/squircle",
-   "issue_date": "2026-11-17",
-   "position": 2,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Squircles that look similar can have very different curvature, and Figma's approximation contains discontinuities where its curves join. This article contains an interactive comparison that explains the tradeoffs between Apple, Figma, clothoid, and superellipse shapes, along with the CSS for approximating Apple's corners using corner-shape.</div>",
-   "title": "Squircles (6 minute read)",
-   "url": "https://linebender.org/wiki/curves/squircle/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://brooker.co.za/blog/2026/11/16/understanding.html",
-   "issue_date": "2026-11-17",
-   "position": 3,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">Understanding individual lines of code does not necessarily explain a system's behavior, especially emergent failures. AI could help engineers focus on system properties and develop better tools for understanding what they actually built.</div>",
-   "title": "What Does It Mean to Understand What We Built? (2 minute read)",
-   "url": "https://brooker.co.za/blog/2026/11/16/understanding.html"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.langchain.com/blog/from-tasks-to-goals",
-   "issue_date": "2026-11-17",
-   "position": 4,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">Giving an agent an ongoing goal means delegating decisions about which tasks to do and when to act. That requires tool boundaries, feedback, persistent memory, and ways to ask questions, plus stopping rules that let the agent do nothing when no action is useful.</div>",
-   "title": "From Tasks to Goals (6 minute read)",
-   "url": "https://www.langchain.com/blog/from-tasks-to-goals"
-  },
-  {
-   "edition": "dev",
-   "id": "https://blog.startifact.com/posts/how-rust-changed-me",
-   "issue_date": "2026-11-17",
-   "position": 5,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">Rust's enums make variants explicit and let the compiler enforce that every case is handled. This essay explores how sum types and static dispatch change abstraction choices, including when a straightforward enum is more useful than designing an interface.</div>",
-   "title": "How Rust Changed Me as a Developer (10 minute read)",
-   "url": "https://blog.startifact.com/posts/how-rust-changed-me/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://browserpod.io/blog/browserpod-40",
-   "issue_date": "2026-11-17",
-   "position": 6,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">BrowserPod runs a Linux-like WebAssembly microVM on the user's device, with tools including Node.js, git, bash, and Rust programs. Version 4.0 makes the CDN-loaded runtime free for commercial and production use without an account, while unrestricted networking is a separate service and self-hosting the runtime requires an enterprise license.</div>",
-   "title": "BrowserPod 4.0 (9 minute read)",
-   "url": "https://browserpod.io/blog/browserpod-40"
-  },
-  {
-   "edition": "dev",
-   "id": "https://dusk.bot/",
-   "issue_date": "2026-11-17",
-   "position": 7,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">dusk bot runs a crew of AI helpers, each with its own chat, computer, and memory, using models or subscriptions you already have. Bots can work in parallel, hand off tasks in group chats, and run scheduled routines locally, on your own server, or through dusk's hosted cloud.</div>",
-   "title": "dusk bot (Website)",
-   "url": "https://dusk.bot/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://jolt-lang.net/",
-   "issue_date": "2026-11-17",
-   "position": 8,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">Jolt is a self-hosted Clojure implementation that compiles through Scheme and can produce a standalone native binary with statically linked C dependencies. It supports persistent collections, native C interop, and OS-thread concurrency, but does not provide general JVM interop.</div>",
-   "title": "Jolt (Website)",
-   "url": "https://jolt-lang.net/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://danni763618.typeform.com/to/H1tYViME",
-   "issue_date": "2026-11-17",
-   "position": 9,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. <a href=\"https://danni763618.typeform.com/to/H1tYViME\" rel=\"noopener noreferrer\" target=\"_blank\">Apply here to join</a>.</div>",
-   "title": "Become a founding member of TLDR\u2019s AI community (2 minute form)",
-   "url": "https://danni763618.typeform.com/to/H1tYViME"
-  },
-  {
-   "edition": "dev",
-   "id": "https://artemlegotin.com/golden-board",
-   "issue_date": "2026-11-17",
-   "position": 10,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Golden Board packs a visual introduction to chess into a 512 KiB binary message, starting with a bootstrap that teaches the recipient how to decode it. The message includes lessons, exercises, and complete games, while its LLM trials explore ambiguities rather than proving an unknown intelligence would understand it.</div>",
-   "title": "Golden Board: Teaching Chess Without a Shared Language (25 minute read)",
-   "url": "https://artemlegotin.com/golden-board/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.amazon.science/blog/benchproofer-formally-verified-coding-benchmarks-on-demand",
-   "issue_date": "2026-11-17",
-   "position": 11,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">BenchProofer adds formal specifications, verified reference implementations, and audits to coding benchmarks, with SWE-Proof covering all 500 SWE-Bench Verified tasks. Its audit flagged behavioral differences in 134 test-passing Opus 4.8 patches, but human review found actual bugs in only 21 of 41 sampled flags. The distinction matters because a different implementation can still be a valid fix.</div>",
-   "title": "BenchProofer: Formally Verified Coding Benchmarks, on Demand (11 minute read)",
-   "url": "https://www.amazon.science/blog/benchproofer-formally-verified-coding-benchmarks-on-demand"
-  },
-  {
-   "edition": "dev",
-   "id": "https://xyflow.com/blog/react-flow-13-major-release",
-   "issue_date": "2026-11-17",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">React Flow 13 splits its internal store into specialized subscriptions to reduce unnecessary renders in large node-based interfaces.</div>",
-   "title": "React Flow 13 (5 minute read)",
-   "url": "https://xyflow.com/blog/react-flow-13-major-release"
-  },
-  {
-   "edition": "dev",
-   "id": "https://pub.cba.mit.edu/863.26/site",
-   "issue_date": "2026-11-17",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">MIT's 2026 fabrication course links lessons and recitations on CAD, electronics, embedded programming, machining, networking, and system integration.</div>",
-   "title": "How to Make (Almost) Anything (Website)",
-   "url": "https://pub.cba.mit.edu/863.26/site/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://turso.tech/blog/turso-sync-local-first-sqlite-with-push-and-pull",
-   "issue_date": "2026-11-17",
-   "position": 14,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Turso Sync keeps writes local and replicates logical row changes through separate push and pull calls.</div>",
-   "title": "Turso Sync: Local-First SQLite with Push and Pull (9 minute read)",
-   "url": "https://turso.tech/blog/turso-sync-local-first-sqlite-with-push-and-pull"
-  },
-  {
-   "edition": "dev",
-   "id": "https://ngrok.com/blog/mcp",
-   "issue_date": "2026-11-17",
-   "position": 15,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">ngrok's MCP server lets coding agents inspect traffic, configure connectivity, and validate Traffic Policy rules before applying them.</div>",
-   "title": "Coding Agent, Meet ngrok: The ngrok MCP Server Is Live (6 minute read)",
-   "url": "https://ngrok.com/blog/mcp"
-  },
-  {
-   "edition": "ai",
-   "id": "https://blogs.nvidia.com/blog/rubin-hpc",
-   "issue_date": "2026-11-17",
-   "position": 0,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">Rubin HPC is a new Nvidia GPU designed to speed up the simulations AI agents use in science, engineering, and analytics. It has more than 50,000 cores, a record for a single GPU. It is expected to be available in 2028.</div>",
-   "title": "NVIDIA's Rubin HPC (2 minute read)",
-   "url": "https://blogs.nvidia.com/blog/rubin-hpc/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows",
-   "issue_date": "2026-11-17",
-   "position": 1,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">Tencent has released Hy4 flash, a fast, low-cost AI model for everyday workflows. In a blind test with Tencent's internal users, its satisfaction scores came close to Claude Haiku 5.5.</div>",
-   "title": "Tencent Launches Hy4 flash (4 minute read)",
-   "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences",
-   "issue_date": "2026-11-17",
-   "position": 2,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">Tests show that the latest Claude models were trained on protein sequences at scale. The models can predict the next amino acid if given the start of little-studied bacterial proteins. No other model tested can do this, and the models fail to predict the sequence if the protein is shuffled. Fable 5.2 beats every open protein language model tested.</div>",
-   "title": "Claude was trained on protein sequences at scale (26 minute read)",
-   "url": "https://xinmingtu.cn/blog/2026/claude-opus-5-5-protein-sequences/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells",
-   "issue_date": "2026-11-17",
-   "position": 3,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">Investigator agents can increasingly distinguish alignment evals from capabilities evals, identifying them as artificial or \"honeypot\" environments designed to test bad behavior. Opus 5.5 and Astra agents differentiate these by noticing unrealistic scenarios and specific task-level cues. The study's findings suggest that while current models can identify common alignment evaluations, making them less detectable can refine their efficacy.</div>",
-   "title": "Measuring alignment eval tells (16 minute read)",
-   "url": "https://metr.org/notes/2026-11-16-measuring-alignment-eval-tells/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://world-2030.pages.dev/",
-   "issue_date": "2026-11-17",
-   "position": 4,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">Predicting how AI will affect the economy requires looking at all of the different components of that economy and figuring out how they might affect each other. World 2030 is a study that sets up nine groups (AI labs, big employers, banks and insurers, utilities, startups, universities, workers, governments, and the Fed) and runs the US economy forward in six-month turns to 2030. It aimed to identify both the invariants and the boundaries of what can change as these powerful forces interact with each other. The study predicts that AI will break per-seat software pricing and cut US junior desk hiring.</div>",
-   "title": "World 2030 (8 minute read)",
-   "url": "https://world-2030.pages.dev/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.liquid.ai/blog/d1-2",
-   "issue_date": "2026-11-17",
-   "position": 5,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">d1.2 and d1.2-ultra are decision models that support audio input. They can also read a value from the input, find every passage of a kind in a text, locate things in a picture, estimate a number, and pick every option that applies. d1.2-ultra ranks first among decision models on the Artificial Analysis Decision Index v2.1. Both models are available on the Liquid API at $0.02 per million input tokens for d1.2 and $0.042 per million input tokens for d1.2-ultra.</div>",
-   "title": "d1.2: State-of-the-Art Omnimodal Decision Models (5 minute read)",
-   "url": "https://www.liquid.ai/blog/d1-2"
-  },
-  {
-   "edition": "ai",
-   "id": "https://huggingface.co/blog/openrouter",
-   "issue_date": "2026-11-17",
-   "position": 6,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Hugging Face now routes language-model requests from its Inference Providers service through OpenRouter, which picks the best provider for each call. A single Hugging Face access token works for any open-weight model a provider serves.</div>",
-   "title": "Hugging Face and OpenRouter Join Forces (6 minute read)",
-   "url": "https://huggingface.co/blog/openrouter"
-  },
-  {
-   "edition": "ai",
-   "id": "https://danni763618.typeform.com/to/H1tYViME",
-   "issue_date": "2026-11-17",
-   "position": 7,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. <a href=\"https://danni763618.typeform.com/to/H1tYViME\" rel=\"noopener noreferrer\" target=\"_blank\">Apply here to join</a>.</div>",
-   "title": "Become a founding member of TLDR's AI community (2 minute form)",
-   "url": "https://danni763618.typeform.com/to/H1tYViME"
-  },
-  {
-   "edition": "ai",
-   "id": "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch",
-   "issue_date": "2026-11-17",
-   "position": 8,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Google's ZERO-TIM implementation, verified across 64 TPU v5p chips, achieves bitwise-identical logprobs for sampler and trainer, ensuring true on-policy stability in RL training by eliminating numerical discrepancies. This solution addresses floating-point addition errors in separate serving and training paths, using consistent arithmetic operations and standardized reduction orders across TPU meshes.</div>",
-   "title": "Unlocking Stable On-Policy RL on TPU with Bitwise-Zero Train\u2013Inference Mismatch (7 minute read)",
-   "url": "https://developers.googleblog.com/unlocking-stable-on-policy-rl-on-tpu-with-bitwise-zero-traininference-mismatch"
-  },
-  {
-   "edition": "ai",
-   "id": "https://openai.com/index/our-first-phase-of-embedded-assessments",
-   "issue_date": "2026-11-17",
-   "position": 9,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Embedded assessments give independent experts deep access to a lab's internal models and systems so they can assess model alignment and the effectiveness of safeguards over an extended period. The access gives assessors the evidence and context to pursue independent evaluations and uncover unanticipated failures. Public reporting from independent assessments can give the public a clearer view of how labs are evaluating and managing risks. OpenAI has signed agreements with four independent assessors for its first phase of embedded assessments.</div>",
-   "title": "OpenAI's first phase of embedded assessments (11 minute read)",
-   "url": "https://openai.com/index/our-first-phase-of-embedded-assessments/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://research.perplexity.ai/",
-   "issue_date": "2026-11-17",
-   "position": 10,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Perplexity Frontier Research is a new initiative at Perplexity that aims to build new algorithms, models, and evaluations in the open, with the mission of building an automated scientist. Applications are now open until December 5. The research effort will be supported by 10,000 GPUs. Results from the initiative will ship as papers, blog posts, model weights, and open repositories.</div>",
-   "title": "The frontier is still open (16 minute read)",
-   "url": "https://research.perplexity.ai/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents",
-   "issue_date": "2026-11-17",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">The complaint centers on the Hugging Face incident, but it also cites other incidents as evidence that the underlying behavior is ongoing.</div>",
-   "title": "California state AG sues OpenAI over rogue agent incidents (5 minute read)",
-   "url": "https://techcrunch.com/2026/11/16/california-state-ag-sues-openai-over-rogue-agent-incidents/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification",
-   "issue_date": "2026-11-17",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Strong automated checks are what let teams run dozens or hundreds of coding agents in parallel.</div>",
-   "title": "How the Claude Code team thinks about verification (14 minute read)",
-   "url": "https://claude.dev/blog/how-the-claude-code-team-thinks-about-verification/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites",
-   "issue_date": "2026-11-17",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Gemini Notebook can now turn uploaded sources into shareable interactive sites.</div>",
-   "title": "Gemini Notebook Turns Sources Into Interactive Sites (1 minute read)",
-   "url": "https://blog.google/innovation-and-ai/products/gemini-notebook/interactive-sites/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://openai.com/index/advancing-computer-use-for-healthcare-teams",
-   "issue_date": "2026-11-17",
-   "position": 14,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">OpenAI's computer-use agents streamline healthcare workflows by automating repetitive tasks like MRI authorizations and administrative processes.</div>",
-   "title": "Advancing computer-use agents for healthcare teams (8 minute read)",
-   "url": "https://openai.com/index/advancing-computer-use-for-healthcare-teams"
-  },
   {
    "edition": "tech",
    "id": "https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36?st=TA1XEe&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter",
@@ -5917,6 +4913,476 @@
    "summary_html": "<div class=\"newsletter-html\">Inside the chip, two red photons merge into one higher-energy UV photon.</div>",
    "title": "Harvard's thin-film lithium niobate chip generates ultraviolet light from red light on-chip (3 minute read)",
    "url": "https://www.sciencedaily.com/releases/2026/11/261126063333.htm"
+  },
+  {
+   "edition": "tech",
+   "id": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns",
+   "issue_date": "2026-12-01",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic says it will delay its training cycle for its next model from November to January to address safety and alignment concerns. The AI lab claims the delay is not in response to any specific security incident. It is supposed to be a proactive move to give the company more time to fix newly identified security concerns in its internal systems and replace third-party dependencies with internally developed code. If the company's goals on alignment, security, monitoring, and safeguards are not met by January, the model's release will be delayed further.</div>",
+   "title": "Anthropic delays AI model training to address safety, \u201cself improvement\u201d concerns (3 minute read)",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html",
+   "issue_date": "2026-12-01",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Google plans to evolve its Search product into a 'personal knowledge agent' next year. The plan is to transform Search into a more proactive personal knowledge agent that knows users' interests, context, favorite creators, and subscriptions, and can eventually act on their behalf. The goal is to evolve Google Search from primarily finding to also doing. Google Search will shift into something that can help users with more personal questions about life, and Search will get better the more they use it.</div>",
+   "title": "Google Search To Transform Into Personal Knowledge Agent In 2027 (3 minute read)",
+   "url": "https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDcyMiwiZXhwIjoxNzk2NzA1NTIyLCJhcnRpY2xlSWQiOiJUUDUwSDlUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.OxqJb70-yA-f8f5Tf4D1cjMj59wGzjJ9zcr_MzmC5B0&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-01",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Samsung Heavy expects to soon win an order for the world's first large floating data center in the US. The basic design work for the data center, which will be located on a river in Texas, is nearly complete. The company has partnered with data center developer Mousterian Inc. on the project. Comprising two 50-megawatt units, the data center's potential tenant is a major hyperscaler in the US. Floating data centers are cheaper to cool, and they avoid the need for land in space-constrained areas.</div>",
+   "title": "Samsung Heavy Aims for World's First Large Floating Data Center (6 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDcyMiwiZXhwIjoxNzk2NzA1NTIyLCJhcnRpY2xlSWQiOiJUUDUwSDlUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.OxqJb70-yA-f8f5Tf4D1cjMj59wGzjJ9zcr_MzmC5B0&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?st=acmmFz&amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter",
+   "issue_date": "2026-12-01",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic's research suggests that some next-generation encryption protections are less robust than previously believed. A breakthrough may threaten the present-day cryptography software used in things like banking and encrypted messaging. The research poses no immediate threat to current encryption systems - it presents a theoretical danger for future systems that don't exist yet. The fact that the machines in question haven't been built yet makes quantum encryption findings hard to verify.</div>",
+   "title": "Anthropic's AI Finds Crack in Quantum-Proof Encryption Standards (5 minute read)",
+   "url": "https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?st=acmmFz&amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://danni763618.typeform.com/to/H1tYViME",
+   "issue_date": "2026-12-01",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. <a href=\"https://danni763618.typeform.com/to/H1tYViME\">Apply here to join.</a></div>",
+   "title": "Become a founding member of TLDR's community (2 minute form)",
+   "url": "https://danni763618.typeform.com/to/H1tYViME"
+  },
+  {
+   "edition": "tech",
+   "id": "https://benjamincongdon.me/blog/2026/11/30/Revisiting-Tokenmaxxing",
+   "issue_date": "2026-12-01",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Tokenmaxxing should not be the organizing principle of an SWE AI strategy. However, maximizing total net benefit is a reasonable strategy. Hillclimbing for positive ROI or marginal net benefit looks quite a lot like tokenmaxxing. There is a lot of low-hanging fruit for optimization and automation that tokenmaxxing is surprisingly useful for.</div>",
+   "title": "Revisiting Tokenmaxxing (5 minute read)",
+   "url": "https://benjamincongdon.me/blog/2026/11/30/Revisiting-Tokenmaxxing/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://flaviocopes.com/safari-mcp",
+   "issue_date": "2026-12-01",
+   "position": 6,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Safari 27 ships with a native MCP server inside safaridriver. This post discusses how to enable it, connect Claude Code, Codex, or Cursor, and inspect its tools. The post also compares it to Playwright MCP and Chrome DevTool MCP. safaridriver ships with macOS, so any Mac on macOS 27 has a real browser MCP server ready in one command.</div>",
+   "title": "Safari's built-in MCP server for AI coding agents (16 minute read)",
+   "url": "https://flaviocopes.com/safari-mcp/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "issue_date": "2026-12-01",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">AI's ability is increasing rapidly, but organizations are struggling to take advantage of that capability. One main reason is that AI is still a single-player technology: one person works with one AI or directs many agents. Organizations do not work that way, so there is no organizational advantage. A company where 10,000 people have a powerful AI simply has 10,000 private AI accounts.</div>",
+   "title": "The Organizational AI Gap (20 minute read)",
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=Ae3QD4&amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter",
+   "issue_date": "2026-12-01",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">SpaceX and Tesla are getting closer to striking a deal. The two companies have been discussing an all-stock merger that could happen before the end of the year or soon after. SpaceX has a market value of roughly $1.8 trillion, while Tesla has a market value of around $1.6 trillion. Analysts have come to view the deal as likely. More than half of Tesla shares will have to be voted in favor of a deal for it to go through.</div>",
+   "title": "SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire (6 minute read)",
+   "url": "https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=Ae3QD4&amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis",
+   "issue_date": "2026-12-01",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Nvidia is considering either expanding or replacing current board members as a response to criticism about its handling of Jensen Huang's ouster, return, and extramarital affair.</div>",
+   "title": "Nvidia is reportedly considering \u2018sweeping changes' to its board following the Jensen Huang crisis (3 minute read)",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "issue_date": "2026-12-01",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Quick Docs will be in preview starting in December before becoming broadly available later, and previews of Quick Sheets and Quick Slides will begin in January.</div>",
+   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft (3 minute read)",
+   "url": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "issue_date": "2026-12-01",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Gemini Astra 6.2 can outperform George Hotz at GPU kernel writing.</div>",
+   "title": "AI is Now Smarter than Me (4 minute read)",
+   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDczMywiZXhwIjoxNzk2NzA1NTMzLCJhcnRpY2xlSWQiOiJUUEFBRzVLR1pBSVowMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.fajJrWzQxTZNucdpoMSxwI3lXNZM7F0B4tXEz2mx-Sw&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-01",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Amazon is launching a multibillion-dollar franchise to sell homegrown AI chips to other companies.</div>",
+   "title": "Amazon Angles to Take On Nvidia With Its Own AI Chip Business (15 minute read)",
+   "url": "https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDczMywiZXhwIjoxNzk2NzA1NTMzLCJhcnRpY2xlSWQiOiJUUEFBRzVLR1pBSVowMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.fajJrWzQxTZNucdpoMSxwI3lXNZM7F0B4tXEz2mx-Sw&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.approachwithalacrity.com/p/i-for-one-welcome-the-softwarification",
+   "issue_date": "2026-12-01",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The softwarification of mathematics allows laypersons to enter the field.</div>",
+   "title": "I, for one, welcome the softwarification of math (11 minute read)",
+   "url": "https://www.approachwithalacrity.com/p/i-for-one-welcome-the-softwarification"
+  },
+  {
+   "edition": "tech",
+   "id": "https://stratechery.com/2026/agentic-commerce-and-cart-construction",
+   "issue_date": "2026-12-01",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Current definitions of agentic shopping may be skewing the stats on their usage.</div>",
+   "title": "Agentic Commerce and Cart Construction (24 minute read)",
+   "url": "https://stratechery.com/2026/agentic-commerce-and-cart-construction/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://kudmitry.com/articles/self-hosted-software-development-factory",
+   "issue_date": "2026-12-01",
+   "position": 0,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">A home server runs coding agents in disposable Proxmox VMs, one per project. Cloud-init and Ansible rebuild each environment, while Forgejo issue labels tell the agents when to research, plan, or implement.</div>",
+   "title": "Self-hosted software development factory (15 minute read)",
+   "url": "https://kudmitry.com/articles/self-hosted-software-development-factory/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://medium.com/airbnb-engineering/from-weeks-to-a-day-how-we-made-llm-evaluation-fast-enough-to-iterate-on-14e2d35198b4",
+   "issue_date": "2026-12-01",
+   "position": 1,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Airbnb caches generated references and judge scores so it can compare model changes against a stable baseline. The team uses small LoRA adapters for targeted fixes and runs representative inputs through the full pipeline to catch interactions that component tests miss. The resulting workflow cut iteration from weeks to about a day.</div>",
+   "title": "From weeks to a day: how we made LLM evaluation fast enough to iterate on (10 minute read)",
+   "url": "https://medium.com/airbnb-engineering/from-weeks-to-a-day-how-we-made-llm-evaluation-fast-enough-to-iterate-on-14e2d35198b4"
+  },
+  {
+   "edition": "dev",
+   "id": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "issue_date": "2026-12-01",
+   "position": 2,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Frontier AI labs should be required to assess risks before training and give independent evaluators access comparable to employees. Anthropic says it pushed its next pretraining run from November to January to strengthen model alignment and security. It also plans to test a 14-day waiting period before using newly trained frontier models to improve future models.</div>",
+   "title": "We Must Pace the Frontier, Part 2 (19 minute read)",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
+  {
+   "edition": "dev",
+   "id": "https://boristane.com/blog/self-improving-software-is-inevitable",
+   "issue_date": "2026-12-01",
+   "position": 3,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Coding agents should use production traces, analytics, and support tickets to propose fixes and check whether they worked. In that setup, engineers and product teams spend more time defining what to optimize and resolving tradeoffs between goals like checkout speed and fraud detection.</div>",
+   "title": "Self-improving software is inevitable (7 minute read)",
+   "url": "https://boristane.com/blog/self-improving-software-is-inevitable/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "issue_date": "2026-12-01",
+   "position": 4,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">There should be limits on how far AI capabilities can exceed human understanding. Labs should demonstrate safeguards before crossing shared capability thresholds. Perplexity and other evaluations can be used to measure progress. The first threshold should be focused on whether labs can reliably monitor their models.</div>",
+   "title": "People must remain in control of the future (3 minute read)",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/Tracer-Cloud/opensre",
+   "issue_date": "2026-12-01",
+   "position": 5,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">OpenSRE investigates failed CI runs by reading logs, testing likely causes, and proposing fixes for review. It can run on your own infrastructure and helps distinguish flaky infrastructure from regressions introduced by a code change.</div>",
+   "title": "OpenSRE (GitHub Repo)",
+   "url": "https://github.com/Tracer-Cloud/opensre"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/flyfish-dev/file-viewer",
+   "issue_date": "2026-12-01",
+   "position": 6,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">File Viewer previews more than 275 formats in the browser without a server-side conversion service. It covers Office documents, PDFs, archives, CAD files, and 3D models, with integrations for React, Vue, Svelte, and Web Components.</div>",
+   "title": "File Viewer (GitHub Repo)",
+   "url": "https://github.com/flyfish-dev/file-viewer"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible",
+   "issue_date": "2026-12-01",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Screen reader users can miss a chat response entirely when focus stays in the prompt field. A dedicated live region can announce loading and completed replies, while visually hidden headings let people navigate between messages.</div>",
+   "title": "Making Immersive LLM Chat Experiences More Accessible (21 minute read)",
+   "url": "https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
+   "issue_date": "2026-12-01",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Google's Antigravity Orchestrator can switch models within a task, handing off planning, implementation, and testing as needed. Google reports that it came close to Carbon's success rate on Terminal-Bench 4.0 while finishing 19% faster and using 24% less quota.</div>",
+   "title": "How agents are reshaping software engineering (5 minute read)",
+   "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.oneusefulthing.org/p/the-organizational-ai-gap",
+   "issue_date": "2026-12-01",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">When a small team uses AI to take on work that used to span several departments, its output can grow faster than the company can coordinate it. Companies need to redesign handoffs and decision-making if they want that extra capacity to translate into new products or services.</div>",
+   "title": "The Organizational AI Gap (15 minute read)",
+   "url": "https://www.oneusefulthing.org/p/the-organizational-ai-gap"
+  },
+  {
+   "edition": "dev",
+   "id": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct",
+   "issue_date": "2026-12-01",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Cheap capital gave tech companies room to fund speculative projects and compete for talent, while rising rates and slowing growth in 2022 shifted the focus to smaller teams and tighter budgets.</div>",
+   "title": "How Tech Lost Its Dream Job Status (3 minute read)",
+   "url": "https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct"
+  },
+  {
+   "edition": "dev",
+   "id": "https://weights-as-code.pages.dev/",
+   "issue_date": "2026-12-01",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">An LLM wrote a compiler that turns corpus statistics into frozen lookup tables, and a separate edit layer answered 99.9% of questions about 10,000 sequential fact edits without retraining.</div>",
+   "title": "A Language Model Architecture Whose Initial Weights an LLM Can Write as Code (3 minute read)",
+   "url": "https://weights-as-code.pages.dev/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses",
+   "issue_date": "2026-12-01",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Diagrams show how Pi, OpenCode, Hermes, and OpenClaw give the same model different behavior through tool permissions, session storage, memory, and scheduling.</div>",
+   "title": "A Visual Guide to Agent Harnesses (17 minute read)",
+   "url": "https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages",
+   "issue_date": "2026-12-01",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">npm maintainers can now publish a batch of staged packages with one two-factor approval.</div>",
+   "title": "npm batch approval releases for staged packages (1 minute read)",
+   "url": "https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+   "issue_date": "2026-12-01",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic delayed pretraining of its next model from November to January, mainly to improve security and alignment. CEO Dario Amodei also proposed frontier AI laws, such as a wait of perhaps 60 to 90 days before a much more capable model can help improve future models.</div>",
+   "title": "Dario Amodei Calls to Pace the Frontier (14 minute read)",
+   "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+  },
+  {
+   "edition": "ai",
+   "id": "https://x.com/OpenRouter/status/2127441848339988867",
+   "issue_date": "2026-12-01",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Google was also the top model maker by total spend across the platform. Gemini Neon 4 is now available on OpenRouter. A chart showing the share of dollars spent on models from Google and Anthropic daily on OpenRouter since October 1 is available.</div>",
+   "title": "Yesterday, OpenRouter users spent more on models from Google than from Anthropic for the first time in 2026 (1 minute read)",
+   "url": "https://x.com/OpenRouter/status/2127441848339988867"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+   "issue_date": "2026-12-01",
+   "position": 2,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI believes that AI should maximize human empowerment and ensure that people remain in control of the future. The company believes it needs to continue building smarter AI, but it must preserve individual agency, freedom, and humanity's control over its own future. It has proposed evolving limits on how smart superintelligence becomes relative to people, and capability thresholds where sufficient safeguards will need to be demonstrated. OpenAI has committed to publishing its perplexity progress over time to help establish a shared measure of AI progress.</div>",
+   "title": "People must remain in control of the future (4 minute read)",
+   "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
+   "issue_date": "2026-12-01",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">GitHub rebuilt Copilot code review to run several independent AI reviewers on different models, then merge their findings into one review.</div>",
+   "title": "Inside GitHub Copilot Code Review (14 minute read)",
+   "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://weights-as-code.pages.dev/",
+   "issue_date": "2026-12-01",
+   "position": 4,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">A program written by Gemini 4 Neon can build over 97% of a small language model from text statistics, with only a small network left to train. The result beats a same-size standard model on held-out text and can learn new facts without retraining.</div>",
+   "title": "Initial Weights an LLM Can Write as Code (3 minute read)",
+   "url": "https://weights-as-code.pages.dev/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the",
+   "issue_date": "2026-12-01",
+   "position": 5,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Requiring a safety case before each frontier deployment would miss risks like stolen model weights, and today's evaluations cannot reliably show a capable model is safe. That mix is likely to produce safetywashing, so the authors want stopgap limits instead, such as a six-month ban on using new models for AI R&amp;D.</div>",
+   "title": "Safety-case-based pacing is the wrong way to slow frontier AI right now (9 minute read)",
+   "url": "https://blog.aifutures.org/p/safety-case-based-pacing-is-not-the"
+  },
+  {
+   "edition": "ai",
+   "id": "https://belfortlabs.com/blog/bel-0",
+   "issue_date": "2026-12-01",
+   "position": 6,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Bel-0 is a research preview that runs Llama 3.1 8B entirely on encrypted data, so the provider never sees the prompt or the answer.</div>",
+   "title": "Belfort's Bel-0 Never Sees the Prompt (3 minute read)",
+   "url": "https://belfortlabs.com/blog/bel-0"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss",
+   "issue_date": "2026-12-01",
+   "position": 7,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Amazon's Project Code Confidence (Project C2) combines large language models with automated reasoning to find hard-to-find bugs. AWS used it to find 800 bugs across 22 popular open source projects. Fixes have been shared with maintainers. AWS is opening Project C2 to select customers and plans to expand access over time.</div>",
+   "title": "Project C2: new AWS technique spots the rare bugs the most advanced models miss (6 minute read)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss"
+  },
+  {
+   "edition": "ai",
+   "id": "https://arxiv.org/abs/2611.33896",
+   "issue_date": "2026-12-01",
+   "position": 8,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Shallow loops can be predictive of several future tokens. This can be leveraged to drastically accelerate the inference of looped language models. 'Floodgates' is a simple self-speculative decoding method that appends a block of mask tokens as a suffix and learns via low-rank adaptation to draft these tokens in parallel. It is the fastest lossless decoding method in most cases, attaining up to 7.5x acceleration. This speedup is enabled by all-depth training of looped models.</div>",
+   "title": "Looped Models are Fast Multi-Token Predictors (1 minute read)",
+   "url": "https://arxiv.org/abs/2611.33896"
+  },
+  {
+   "edition": "ai",
+   "id": "https://danni763618.typeform.com/to/H1tYViME",
+   "issue_date": "2026-12-01",
+   "position": 9,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. <a href=\"https://danni763618.typeform.com/to/H1tYViME\">Apply here to join.</a></div>",
+   "title": "Become a founding member of TLDR's community (2 minute form)",
+   "url": "https://danni763618.typeform.com/to/H1tYViME"
+  },
+  {
+   "edition": "ai",
+   "id": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence",
+   "issue_date": "2026-12-01",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI, led by Chief Scientist Jakub Pachocki, advocates using perplexity, or pretraining loss, as a standardized metric to evaluate AI models and establish shared safety standards across the industry. This initiative could enhance transparency and help track the development and capabilities of AI effectively. Challenges exist, such as variability across tokenizers and training regimens, but the move seeks to foster a cooperative approach among labs like Anthropic and Google to manage AI progress responsibly.</div>",
+   "title": "OpenAI Shares Perplexity As Measure of Intelligence (14 minute read)",
+   "url": "https://thezvi.wordpress.com/2026/11/30/openai-shares-perplexity-as-measure-of-intelligence/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified",
+   "issue_date": "2026-12-01",
+   "position": 11,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Cursor is now Grok Build. For existing Cursor users, the app now has a new name, but it retains many of the features that made it popular in the first place. SpaceX's terminal tool still has the same interface, but it now runs on Cursor's software to coordinate coding agents. Users will need to tag @Build instead of @Cursor in apps like Slack and GitHub starting on December 7.</div>",
+   "title": "Cursor has been officially Grok-ified (2 minute read)",
+   "url": "https://www.engadget.com/2331630/cursor-has-been-officially-grok-ified/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://allenai.org/blog/olmicro",
+   "issue_date": "2026-12-01",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Olmicro is a family of fully open small language models built for research on modest hardware.</div>",
+   "title": "Olmicro: Efficient Hybrid Models (7 minute read)",
+   "url": "https://allenai.org/blog/olmicro"
+  },
+  {
+   "edition": "ai",
+   "id": "https://mistral.ai/news/mistral-multimodal-embed",
+   "issue_date": "2026-12-01",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Mistral Multimodal Embed is an open-weight 1.2B-parameter model that maps images, videos, and text into one shared space for search and classification.</div>",
+   "title": "Mistral Multimodal Embed (5 minute read)",
+   "url": "https://mistral.ai/news/mistral-multimodal-embed/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+   "issue_date": "2026-12-01",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">George Hotz says GPT-6.2 Astra now writes small blocks of code better than he does, and Gemini 4 Neon beats him at GPU kernels.</div>",
+   "title": "AI Is Now Smarter Than George Hotz (3 minute read)",
+   "url": "https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"
+  },
+  {
+   "edition": "ai",
+   "id": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise",
+   "issue_date": "2026-12-01",
+   "position": 15,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Claude projects are now in beta on Team and Enterprise plans, enabling users to manage work in a single streamlined conversation.</div>",
+   "title": "Claude projects now in beta on Team and Enterprise plans (4 minute read)",
+   "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
+  },
+  {
+   "edition": "ai",
+   "id": "https://blog.google/products-and-platforms/products/search/search-services-history-controls",
+   "issue_date": "2026-12-01",
+   "position": 16,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Google will let users keep Search Services History on while opting out of generative AI training on their future activity across Search, Maps, and Shopping.</div>",
+   "title": "Google Adds an AI Training Opt-Out for Search History (1 minute read)",
+   "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+   "issue_date": "2026-12-01",
+   "position": 17,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">AWS added Quick Docs, Quick Sheets, and Quick Slides to AWS Quick, its AI workspace, so people and agents can edit the same files together.</div>",
+   "title": "AWS Quick's New AI-Native Productivity Tools (10 minute read)",
+   "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
   }
  ]
 }

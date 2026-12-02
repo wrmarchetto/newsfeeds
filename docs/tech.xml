@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-11-30T11:00:00+00:00</updated>
+  <updated>2026-12-01T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,156 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns</id>
+    <title>Anthropic delays AI model training to address safety, “self improvement” concerns (3 minute read)</title>
+    <updated>2026-12-01T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic says it will delay its training cycle for its next model from November to January to address safety and alignment concerns. The AI lab claims the delay is not in response to any specific security incident. It is supposed to be a proactive move to give the company more time to fix newly identified security concerns in its internal systems and replace third-party dependencies with internally developed code. If the company's goals on alignment, security, monitoring, and safeguards are not met by January, the model's release will be delayed further.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-01T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html</id>
+    <title>Google Search To Transform Into Personal Knowledge Agent In 2027 (3 minute read)</title>
+    <updated>2026-12-01T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google plans to evolve its Search product into a 'personal knowledge agent' next year. The plan is to transform Search into a more proactive personal knowledge agent that knows users' interests, context, favorite creators, and subscriptions, and can eventually act on their behalf. The goal is to evolve Google Search from primarily finding to also doing. Google Search will shift into something that can help users with more personal questions about life, and Search will get better the more they use it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.seroundtable.com/google-search-personal-knowledge-agent-42644.html"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-01T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDcyMiwiZXhwIjoxNzk2NzA1NTIyLCJhcnRpY2xlSWQiOiJUUDUwSDlUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.OxqJb70-yA-f8f5Tf4D1cjMj59wGzjJ9zcr_MzmC5B0&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Samsung Heavy Aims for World's First Large Floating Data Center (6 minute read)</title>
+    <updated>2026-12-01T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Samsung Heavy expects to soon win an order for the world's first large floating data center in the US. The basic design work for the data center, which will be located on a river in Texas, is nearly complete. The company has partnered with data center developer Mousterian Inc. on the project. Comprising two 50-megawatt units, the data center's potential tenant is a major hyperscaler in the US. Floating data centers are cheaper to cool, and they avoid the need for land in space-constrained areas.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-11-30/samsung-heavy-hopes-to-build-world-s-first-large-floating-data-center-in-texas?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDcyMiwiZXhwIjoxNzk2NzA1NTIyLCJhcnRpY2xlSWQiOiJUUDUwSDlUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.OxqJb70-yA-f8f5Tf4D1cjMj59wGzjJ9zcr_MzmC5B0&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-01T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?st=acmmFz&amp;amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter</id>
+    <title>Anthropic's AI Finds Crack in Quantum-Proof Encryption Standards (5 minute read)</title>
+    <updated>2026-12-01T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's research suggests that some next-generation encryption protections are less robust than previously believed. A breakthrough may threaten the present-day cryptography software used in things like banking and encrypted messaging. The research poses no immediate threat to current encryption systems - it presents a theoretical danger for future systems that don't exist yet. The fact that the machines in question haven't been built yet makes quantum encryption findings hard to verify.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/cybersecurity/anthropics-ai-finds-crack-in-quantum-proof-encryption-standards-2089f97e?st=acmmFz&amp;amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-01T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://danni763618.typeform.com/to/H1tYViME</id>
+    <title>Become a founding member of TLDR's community (2 minute form)</title>
+    <updated>2026-12-01T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. &lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Apply here to join.&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-01T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://benjamincongdon.me/blog/2026/11/30/Revisiting-Tokenmaxxing</id>
+    <title>Revisiting Tokenmaxxing (5 minute read)</title>
+    <updated>2026-12-01T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Tokenmaxxing should not be the organizing principle of an SWE AI strategy. However, maximizing total net benefit is a reasonable strategy. Hillclimbing for positive ROI or marginal net benefit looks quite a lot like tokenmaxxing. There is a lot of low-hanging fruit for optimization and automation that tokenmaxxing is surprisingly useful for.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://benjamincongdon.me/blog/2026/11/30/Revisiting-Tokenmaxxing/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-01T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://flaviocopes.com/safari-mcp</id>
+    <title>Safari's built-in MCP server for AI coding agents (16 minute read)</title>
+    <updated>2026-12-01T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Safari 27 ships with a native MCP server inside safaridriver. This post discusses how to enable it, connect Claude Code, Codex, or Cursor, and inspect its tools. The post also compares it to Playwright MCP and Chrome DevTool MCP. safaridriver ships with macOS, so any Mac on macOS 27 has a real browser MCP server ready in one command.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://flaviocopes.com/safari-mcp/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-01T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.oneusefulthing.org/p/the-organizational-ai-gap</id>
+    <title>The Organizational AI Gap (20 minute read)</title>
+    <updated>2026-12-01T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI's ability is increasing rapidly, but organizations are struggling to take advantage of that capability. One main reason is that AI is still a single-player technology: one person works with one AI or directs many agents. Organizations do not work that way, so there is no organizational advantage. A company where 10,000 people have a powerful AI simply has 10,000 private AI accounts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.oneusefulthing.org/p/the-organizational-ai-gap"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-01T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=Ae3QD4&amp;amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter</id>
+    <title>SpaceX and Tesla Close In on Merger to Consolidate Musk's Empire (6 minute read)</title>
+    <updated>2026-12-01T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SpaceX and Tesla are getting closer to striking a deal. The two companies have been discussing an all-stock merger that could happen before the end of the year or soon after. SpaceX has a market value of roughly $1.8 trillion, while Tesla has a market value of around $1.6 trillion. Analysts have come to view the deal as likely. More than half of Tesla shares will have to be voted in favor of a deal for it to go through.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/business/deals/spacex-and-tesla-close-in-on-merger-to-consolidate-musks-empire-3c294f3e?st=Ae3QD4&amp;amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-01T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis</id>
+    <title>Nvidia is reportedly considering ‘sweeping changes' to its board following the Jensen Huang crisis (3 minute read)</title>
+    <updated>2026-12-01T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia is considering either expanding or replacing current board members as a response to criticism about its handling of Jensen Huang's ouster, return, and extramarital affair.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html</id>
+    <title>Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft (3 minute read)</title>
+    <updated>2026-12-01T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Quick Docs will be in preview starting in December before becoming broadly available later, and previews of Quick Sheets and Quick Slides will begin in January.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html</id>
+    <title>AI is Now Smarter than Me (4 minute read)</title>
+    <updated>2026-12-01T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Gemini Astra 6.2 can outperform George Hotz at GPU kernel writing.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://geohot.github.io/blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDczMywiZXhwIjoxNzk2NzA1NTMzLCJhcnRpY2xlSWQiOiJUUEFBRzVLR1pBSVowMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.fajJrWzQxTZNucdpoMSxwI3lXNZM7F0B4tXEz2mx-Sw&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Amazon Angles to Take On Nvidia With Its Own AI Chip Business (15 minute read)</title>
+    <updated>2026-12-01T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Amazon is launching a multibillion-dollar franchise to sell homegrown AI chips to other companies.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/features/2026-11-29/amazon-s-ai-chip-ambitions-set-it-on-a-course-to-compete-with-nvidia?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjEwMDczMywiZXhwIjoxNzk2NzA1NTMzLCJhcnRpY2xlSWQiOiJUUEFBRzVLR1pBSVowMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.fajJrWzQxTZNucdpoMSxwI3lXNZM7F0B4tXEz2mx-Sw&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.approachwithalacrity.com/p/i-for-one-welcome-the-softwarification</id>
+    <title>I, for one, welcome the softwarification of math (11 minute read)</title>
+    <updated>2026-12-01T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The softwarification of mathematics allows laypersons to enter the field.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.approachwithalacrity.com/p/i-for-one-welcome-the-softwarification"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://stratechery.com/2026/agentic-commerce-and-cart-construction</id>
+    <title>Agentic Commerce and Cart Construction (24 minute read)</title>
+    <updated>2026-12-01T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Current definitions of agentic shopping may be skewing the stats on their usage.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-01"&gt;TLDR · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://stratechery.com/2026/agentic-commerce-and-cart-construction/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:46+00:00</published>
+  </entry>
   <entry>
     <id>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors</id>
     <title>Cryptographers form review group in the midst of rumors over encryption discoveries (2 minute read)</title>
@@ -1339,305 +1489,5 @@
     <category term="TLDR"/>
     <category term="Quick Links"/>
     <published>2026-11-18T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.engadget.com/2318452/meta-is-testing-direct-a-standalone-messaging-app-for-instagram</id>
-    <title>Meta is testing Direct, a standalone messaging app for Instagram (2 minute read)</title>
-    <updated>2026-11-17T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Direct is a standalone app from Meta that brings Instagram's inbox to a separate app. It doesn't require an existing Instagram account to use. People can sign up using email or a phone number. The app is currently being tested in Thailand and Turkey only.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.engadget.com/2318452/meta-is-testing-direct-a-standalone-messaging-app-for-instagram/"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-17T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-16/trump-backs-calls-for-huang-to-be-reinstated-as-nvidia-ceo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM2MCwiZXhwIjoxNzk1NDk0MTYwLCJhcnRpY2xlSWQiOiJUT0xKQUJUOU5KTFowMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.V6w_XcskylaKxeGVyh1V6-Ye_R0dAJumV-UGZj1M-0w&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>Trump Backs Huang Comeback While Nvidia Board Seeks New CEO (5 minute read)</title>
-    <updated>2026-11-17T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;President Trump says he doesn't mind if Jensen Huang were reinstated as Nvidia's CEO. He played down concerns about Huang's relationship with a woman suspected of being a Chinese spy, saying that she has yet to be proven to be a spy. Huang has discussed the possibility of returning to his position, and reports say a war room of Silicon Valley executives is being organized to lobby for Huang and get the White House's backing. Nvidia's board is reportedly not considering Huang's return and is searching for a new CEO.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-16/trump-backs-calls-for-huang-to-be-reinstated-as-nvidia-ceo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM2MCwiZXhwIjoxNzk1NDk0MTYwLCJhcnRpY2xlSWQiOiJUT0xKQUJUOU5KTFowMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.V6w_XcskylaKxeGVyh1V6-Ye_R0dAJumV-UGZj1M-0w&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-17T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship</id>
-    <title>When will humans actually fly on Starship? (3 minute read)</title>
-    <updated>2026-11-17T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Starship is now rapidly moving toward rapid reusability, but all estimates of human spaceflight on the vehicle should be taken with a gigantic grain of salt. There will be different timelines for humans flying aboard Starship and landing on Earth. The first people to fly on Starship probably won't launch from or land on Earth, as they will probably be NASA's lunar astronauts. Humans will likely not land on Earth in Starship before 2030.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://arstechnica.com/space/2026/11/when-will-humans-actually-fly-on-starship/"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-17T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch</id>
-    <title>Researchers track whole body movement with just a smartwatch (6 minute read)</title>
-    <updated>2026-11-17T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;EchoMotion is a technology that can track the movement of a person's entire body using ultrasonic sound waves with just an off-the-shelf smartwatch and a lightweight AI model. The system uses the built-in speaker and microphone on a commercial smartwatch to determine a person's body position using a sonar-like sensing system. The technology could potentially be used for tracking workouts, daily activities, and progress on physical rehabilitation. The EchoMotion team is currently developing the technology for use in fitness tracking and exploring the use of the technology in combination with first-person vision on smart glasses to efficiently track the objects that a person handles.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://news.cornell.edu/stories/2026/11/researchers-track-whole-body-movement-just-smartwatch"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-17T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-17T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-17T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview</id>
-    <title>Introducing spatial CSS: A developer preview (9 minute read)</title>
-    <updated>2026-11-17T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;There has been a dramatic rise in the number of websites showing 3D content in the last few years. Spatial web standards should support designing for browsers wherever they run. Safari on visionOS 27.3 comes with a limited feature preview of the proposed spatial CSS API. This article demonstrates how to use the first components of spatial CSS through a case study.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://webkit.org/blog/18621/introducing-spatial-css-a-developer-preview/"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-17T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://alperenkeles.com/posts/formal-verification-is-not-verifiable</id>
-    <title>Formal Verification is Not Verifiable (8 minute read)</title>
-    <updated>2026-11-17T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI has made formal verification go mainstream. People mean lots of different things when they say something is 'formally verified'. This post attempts to break these down. Formally verified systems can still have bugs, so not all formal verification systems are correct. However, formal verification produces well-defined, reviewable, understandable objects, so it is fairly reliable at finding bugs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://alperenkeles.com/posts/formal-verification-is-not-verifiable/"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-17T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://stratechery.com/2026/obituaries</id>
-    <title>Obituaries (27 minute read)</title>
-    <updated>2026-11-17T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Jensen Huang's recent resignation as CEO of Nvidia may spell the end for the company. This could pop the AI bubble, and the US chip ecosystem could pay the ultimate price. Huang's departure will also have impacts on tech company independence and American exceptionalism.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://stratechery.com/2026/obituaries/"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-17T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips</id>
-    <title>US moves to cut China's remote access to AI chips (9 minute read)</title>
-    <updated>2026-11-17T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The US Commerce Department is closing a loophole that previously allowed foreign rivals to bypass export restrictions on advanced computer chips by renting access to them from data centers in Indonesia, Malaysia, Singapore, Thailand, and Brazil. Companies headquartered in countries deemed to present a higher-than-normal risk of diversion to China, Russia, and Iran must now apply for a license with strict know-your-customer controls when transferring high volumes of advanced chips. Companies with a license must submit monthly reports on transactions that thoroughly detail all parties involved. The rule change will take effect 90 days after it's posted to the Federal Register.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://arstechnica.com/tech-policy/2026/11/us-moves-to-cut-chinas-remote-access-to-ai-chips/"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-17T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://brooker.co.za/blog/2026/11/16/understanding.html</id>
-    <title>What does it mean to understand what we built? (4 minute read)</title>
-    <updated>2026-11-17T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI gives us an incredible lookup tool, allowing us to free up mental capacity from having to understand everything in a system.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://brooker.co.za/blog/2026/11/16/understanding.html"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://aifoc.us/voice-harness</id>
-    <title>My voice harness is my new operating system (15 minute read)</title>
-    <updated>2026-11-17T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This post discusses a web runtime that allows developers to use voice to control their machines using a new operating layer in the browser through mini-apps.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://aifoc.us/voice-harness/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai</id>
-    <title>Strategic Decision or Structural Advantage? (4 minute read)</title>
-    <updated>2026-11-17T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic captures most of the frontier state-of-the-art tokens and proprietary spend, while OpenAI captures most low-end tokens.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://tomtunguz.com/two-pricing-strategies-in-enterprise-ai"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade</id>
-    <title>iOS 27.3 Beta Adds Daily Siri AI Limits and iCloud+ Upgrades (3 minute read)</title>
-    <updated>2026-11-17T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;More access will start with the 200GB iCloud plan, and free limits are per device, not per account.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.macrumors.com/2026/11/16/apple-icloud-paid-siri-ai-upgrade/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million</id>
-    <title>Tesla confirms €3B Cybercab factory at Giga Berlin for up to 1M a year (6 minute read)</title>
-    <updated>2026-11-17T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Production is scheduled to start in 2029.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://electrek.co/2026/11/16/tesla-cybercab-giga-berlin-3-billion-1-million/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-16/china-s-top-ai-firms-limit-cyber-capabilities-in-latest-models?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM0OSwiZXhwIjoxNzk1NDk0MTQ5LCJhcnRpY2xlSWQiOiJUTlgwN1VUOTZPU0kwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.zwL0aGfEosV9DV716HT6f5oE-3y2Vx2GzMzFVRH2Mjo&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>China's Top AI Firms Limit Cyber Capabilities in Latest Models (5 minute read)</title>
-    <updated>2026-11-17T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;China's top AI developers are stifling their models' ability to aid online attacks following a government proposal to ban such technology from being exported.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-17"&gt;TLDR · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-16/china-s-top-ai-firms-limit-cyber-capabilities-in-latest-models?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDg4OTM0OSwiZXhwIjoxNzk1NDk0MTQ5LCJhcnRpY2xlSWQiOiJUTlgwN1VUOTZPU0kwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.zwL0aGfEosV9DV716HT6f5oE-3y2Vx2GzMzFVRH2Mjo&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/11/16/nvidia-jensen-huang-return-tech.html</id>
-    <title>Tech world's calls for Jensen Huang to return to Nvidia are growing (7 minute read)</title>
-    <updated>2026-11-16T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;An online petition calling for Jensen Huang's reinstatement as CEO of Nvidia has received more than 160,000 signatures. It has reportedly attracted support from Tesla CEO Elon Musk, Epic Games CEO Tim Sweeney, and Y Combinator CEO Garry Tan. Huang is currently under investigation into how his actions may have damaged America's AI dominance, the national security implications, and his close relationship with President Trump and his Cabinet. Huang has discussed the possibility of returning, but the investigations surrounding him will likely prevent that from happening.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.cnbc.com/2026/11/16/nvidia-jensen-huang-return-tech.html"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-16T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzUxNSwiZXhwIjoxNzk1NDA4MzE1LCJhcnRpY2xlSWQiOiJUT0pUTzFLSVVQU0IwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.F4kCAMHwyEjSSET-07buU5rxHigBfIXPCp6e111N86A&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>Apple Bets on Siri AI Apps as the Main Draw for Its Smart Glasses (14 minute read)</title>
-    <updated>2026-11-16T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Apple rolled out its new Siri AI earlier as it needs software makers to begin preparing for its smart glasses, which it plans to ship in 2027. The company is counting on integration with apps people already use on their iPhones as a key differentiator for the glasses. Its large developer ecosystem could give it an advantage over Meta and Google's offerings as it potentially provides countless third-party integrations on launch. The hardware for the glasses won't be dramatically different from rival offerings, which makes it more crucial for Apple to nail the developer ecosystem.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/newsletters/2026-11-15/apple-siri-ai-app-integrations-power-smart-glasses-iphone-duo-2-face-id-plan?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzUxNSwiZXhwIjoxNzk1NDA4MzE1LCJhcnRpY2xlSWQiOiJUT0pUTzFLSVVQU0IwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.F4kCAMHwyEjSSET-07buU5rxHigBfIXPCp6e111N86A&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-16T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://konvoy.beehiiv.com/p/one-proton-away</id>
-    <title>One Proton Away (6 minute read)</title>
-    <updated>2026-11-16T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Marathon Fusion, a San Francisco-based fusion startup, claims it has created gold from mercury. The startup has not published how much gold it made, and the process requires a fusion plant that does not exist yet. Many fields currently rely on isotopes from aging reactors. Marathon Fusion's process could unlock a world of abundant isotopes, opening up many markets and possibilities.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://konvoy.beehiiv.com/p/one-proton-away"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-16T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-14/spacex-to-attempt-first-full-recovery-of-new-starship-rocket?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU2NSwiZXhwIjoxNzk1NDA4MzY1LCJhcnRpY2xlSWQiOiJUT0dJOEpLSUpIOTQwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.NrVZWmopPeBEKMN8K4AWG1ZaJ2iOF45JpdpkRSGMnEw&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>SpaceX Catches Starship in Midair at Texas Site After Space Trip (4 minute read)</title>
-    <updated>2026-11-16T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;SpaceX successfully caught Starship using the vehicle's launch tower's mechanical arms on Saturday afternoon. The midair capture serves as a major proof of concept for Starship. SpaceX has now captured both sections of the launch system during different missions. It aborted an attempt to catch Super Heavy during the recent flight due to a slight underperformance of the engines.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-14/spacex-to-attempt-first-full-recovery-of-new-starship-rocket?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU2NSwiZXhwIjoxNzk1NDA4MzY1LCJhcnRpY2xlSWQiOiJUT0dJOEpLSUpIOTQwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.NrVZWmopPeBEKMN8K4AWG1ZaJ2iOF45JpdpkRSGMnEw&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-16T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://alfonsocampodonico.com/posts/making-a-programming-language</id>
-    <title>Making a programming language (7 minute read)</title>
-    <updated>2026-11-16T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A compiler is a line of small programs. Each turns one shape into the next. The programs transform text into tokens and tokens into a tree, then the tree gets checked, and either an interpreter runs it or it becomes a native binary. No single stage is hard - the work is in making errors useful and keeping two backends in agreement.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://alfonsocampodonico.com/posts/making-a-programming-language"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-16T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://claude.com/resources/articles/building-always-on-agents</id>
-    <title>Building always-on agents (14 minute read)</title>
-    <updated>2026-11-16T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Always-on agents run indefinitely, managing context across sessions and taking action without direct supervision. They have surged in popularity lately, largely due to recent model advancements that have made them more practical to run. Models now have better judgment and are more reliable, and intelligence is becoming cheaper. This post breaks down the primitives behind always-on agents and walks through how they fit together.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://claude.com/resources/articles/building-always-on-agents"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-16T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-16T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-16T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate</id>
-    <title>AI, work from home, and the young-graduate job market (15 minute read)</title>
-    <updated>2026-11-16T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;New college graduates are employed less than a few years ago. While AI may be a factor, there's growing evidence that work from home is an important factor moving the needle on young-graduate employment. AI exposure and teleworkability are highly correlated with each other, making it hard to distinguish definitively between the two factors. The full extent of AI's effects on the labor market might not manifest until the next recession.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.stripeeconomics.com/p/ai-work-from-home-and-the-young-graduate"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-16T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.dwarkesh.com/p/rsi</id>
-    <title>The avalanche that hit math is coming for AI development (50 minute read)</title>
-    <updated>2026-11-16T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI's capabilities in mathematics exploded quickly. Current AIs can now complete well-scoped problems in mathematics easily. This ability to solve well-scoped problems is going to be an even bigger deal for machine learning research than for mathematics. AI labs mainly care about how any new algorithmic recipe empirically makes training more efficient or elicits smarter models - they don't care about theory for its own sake.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.dwarkesh.com/p/rsi"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-16T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-13/china-fires-researchers-after-child-dies-in-gene-editing-trial?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU5NiwiZXhwIjoxNzk1NDA4Mzk2LCJhcnRpY2xlSWQiOiJUS084T1hUOTZPU04wMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.VlJCulFYSNjqQ3Hk4C1CjN_Noo6U6JW9Dx2lUMGecZ8&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>China Fires Researchers After Child Dies in Gene-Editing Trial (3 minute read)</title>
-    <updated>2026-11-16T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The researchers failed to flag warning signals from a non-human-primate study and didn't disclose the child's death in the published research paper.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-13/china-fires-researchers-after-child-dies-in-gene-editing-trial?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDgwMzU5NiwiZXhwIjoxNzk1NDA4Mzk2LCJhcnRpY2xlSWQiOiJUS084T1hUOTZPU04wMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.VlJCulFYSNjqQ3Hk4C1CjN_Noo6U6JW9Dx2lUMGecZ8&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://johnhempton.substack.com/p/ai-and-hiring-bad-for-employees-bad</id>
-    <title>AI and hiring: bad for employees, bad for employers (6 minute read)</title>
-    <updated>2026-11-16T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI is flooding processes that require input from the public, causing many to break.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://johnhempton.substack.com/p/ai-and-hiring-bad-for-employees-bad"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnet.com/health/apple-launches-ai-health-app-study</id>
-    <title>Apple Launches New App to Study How People Use AI for Health (7 minute read)</title>
-    <updated>2026-11-16T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The Apple Health AI study will examine comprehension, response quality, the drivers of user trust, and everyday health actions to inform the responsible design of health AI experiences and to explore how health AI might help people prepare for doctor's visits.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.cnet.com/health/apple-launches-ai-health-app-study/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.cosmos-institute.org/p/recursive-self-improvement</id>
-    <title>Recursive, Self, Improvement (24 minute read)</title>
-    <updated>2026-11-16T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This post disentangles the three components involved in recursive self-improvement and shows how the deep learning paradigm forces researchers to consider what counts as the 'self' undergoing improvement.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.cosmos-institute.org/p/recursive-self-improvement"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://benjamintodd.substack.com/p/ai-trend-extrapolation</id>
-    <title>Trend extrapolation gets us to AGI in 1-4 years (20 minute read)</title>
-    <updated>2026-11-16T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;If recursive self-improvement has started, a broadly beyond-human AGI may arrive in just six to 18 months.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://benjamintodd.substack.com/p/ai-trend-extrapolation"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee</id>
-    <title>Tesla opens Cybercab pre-orders ‘for personal use,' with geo restrictions and a $299 monthly fee (1 minute read)</title>
-    <updated>2026-11-16T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Select customers can now pre-order the golden Cybercab for $29,990, with an estimated delivery in December.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-16"&gt;TLDR · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://techcrunch.com/2026/11/14/tesla-opens-cybercab-pre-orders-for-personal-use-with-geo-restrictions-and-a-299-monthly-fee/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:46+00:00</published>
   </entry>
 </feed>

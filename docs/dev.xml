@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-11-30T11:00:00+00:00</updated>
+  <updated>2026-12-01T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://kudmitry.com/articles/self-hosted-software-development-factory</id>
+    <title>Self-hosted software development factory (15 minute read)</title>
+    <updated>2026-12-01T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A home server runs coding agents in disposable Proxmox VMs, one per project. Cloud-init and Ansible rebuild each environment, while Forgejo issue labels tell the agents when to research, plan, or implement.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://kudmitry.com/articles/self-hosted-software-development-factory/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-01T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://medium.com/airbnb-engineering/from-weeks-to-a-day-how-we-made-llm-evaluation-fast-enough-to-iterate-on-14e2d35198b4</id>
+    <title>From weeks to a day: how we made LLM evaluation fast enough to iterate on (10 minute read)</title>
+    <updated>2026-12-01T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Airbnb caches generated references and judge scores so it can compare model changes against a stable baseline. The team uses small LoRA adapters for targeted fixes and runs representative inputs through the full pipeline to catch interactions that component tests miss. The resulting workflow cut iteration from weeks to about a day.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://medium.com/airbnb-engineering/from-weeks-to-a-day-how-we-made-llm-evaluation-fast-enough-to-iterate-on-14e2d35198b4"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-01T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://darioamodei.com/post/we-must-pace-the-frontier-part-2</id>
+    <title>We Must Pace the Frontier, Part 2 (19 minute read)</title>
+    <updated>2026-12-01T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Frontier AI labs should be required to assess risks before training and give independent evaluators access comparable to employees. Anthropic says it pushed its next pretraining run from November to January to strengthen model alignment and security. It also plans to test a 14-day waiting period before using newly trained frontier models to improve future models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://darioamodei.com/post/we-must-pace-the-frontier-part-2"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-01T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://boristane.com/blog/self-improving-software-is-inevitable</id>
+    <title>Self-improving software is inevitable (7 minute read)</title>
+    <updated>2026-12-01T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Coding agents should use production traces, analytics, and support tickets to propose fixes and check whether they worked. In that setup, engineers and product teams spend more time defining what to optimize and resolving tradeoffs between goals like checkout speed and fraud detection.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://boristane.com/blog/self-improving-software-is-inevitable/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-01T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/people-must-remain-in-control-of-the-future</id>
+    <title>People must remain in control of the future (3 minute read)</title>
+    <updated>2026-12-01T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;There should be limits on how far AI capabilities can exceed human understanding. Labs should demonstrate safeguards before crossing shared capability thresholds. Perplexity and other evaluations can be used to measure progress. The first threshold should be focused on whether labs can reliably monitor their models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openai.com/index/people-must-remain-in-control-of-the-future/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-01T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/Tracer-Cloud/opensre</id>
+    <title>OpenSRE (GitHub Repo)</title>
+    <updated>2026-12-01T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenSRE investigates failed CI runs by reading logs, testing likely causes, and proposing fixes for review. It can run on your own infrastructure and helps distinguish flaky infrastructure from regressions introduced by a code change.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/Tracer-Cloud/opensre"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-01T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/flyfish-dev/file-viewer</id>
+    <title>File Viewer (GitHub Repo)</title>
+    <updated>2026-12-01T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;File Viewer previews more than 275 formats in the browser without a server-side conversion service. It covers Office documents, PDFs, archives, CAD files, and 3D models, with integrations for React, Vue, Svelte, and Web Components.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/flyfish-dev/file-viewer"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-01T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible</id>
+    <title>Making Immersive LLM Chat Experiences More Accessible (21 minute read)</title>
+    <updated>2026-12-01T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Screen reader users can miss a chat response entirely when focus stays in the prompt field. A dedicated live region can announce loading and completed replies, while visually hidden headings let people navigate between messages.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.smashingmagazine.com/2026/11/making-immersive-llm-chat-experiences-more-accessible/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-01T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan</id>
+    <title>How agents are reshaping software engineering (5 minute read)</title>
+    <updated>2026-12-01T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google's Antigravity Orchestrator can switch models within a task, handing off planning, implementation, and testing as needed. Google reports that it came close to Carbon's success rate on Terminal-Bench 4.0 while finishing 19% faster and using 24% less quota.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-01T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.oneusefulthing.org/p/the-organizational-ai-gap</id>
+    <title>The Organizational AI Gap (15 minute read)</title>
+    <updated>2026-12-01T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;When a small team uses AI to take on work that used to span several departments, its output can grow faster than the company can coordinate it. Companies need to redesign handoffs and decision-making if they want that extra capacity to translate into new products or services.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.oneusefulthing.org/p/the-organizational-ai-gap"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-01T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct</id>
+    <title>How Tech Lost Its Dream Job Status (3 minute read)</title>
+    <updated>2026-12-01T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cheap capital gave tech companies room to fund speculative projects and compete for talent, while rising rates and slowing growth in 2022 shifted the focus to smaller teams and tighter budgets.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://exaltitude.substack.com/p/why-fun-tech-jobs-went-extinct"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://weights-as-code.pages.dev/</id>
+    <title>A Language Model Architecture Whose Initial Weights an LLM Can Write as Code (3 minute read)</title>
+    <updated>2026-12-01T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An LLM wrote a compiler that turns corpus statistics into frozen lookup tables, and a separate edit layer answered 99.9% of questions about 10,000 sequential fact edits without retraining.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://weights-as-code.pages.dev/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses</id>
+    <title>A Visual Guide to Agent Harnesses (17 minute read)</title>
+    <updated>2026-12-01T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Diagrams show how Pi, OpenCode, Hermes, and OpenClaw give the same model different behavior through tool permissions, session storage, memory, and scheduling.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages</id>
+    <title>npm batch approval releases for staged packages (1 minute read)</title>
+    <updated>2026-12-01T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;npm maintainers can now publish a batch of staged packages with one two-factor approval.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-01"&gt;TLDR Dev · 2026-12-01 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.blog/changelog/2026-11-30-npm-batch-approval-releases-for-staged-packages/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-01T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://tldraw.dev/blog/a-review-of-design-tool-hover-areas</id>
     <title>An exhaustive review of design tool hover areas (7 minute read)</title>
@@ -1409,305 +1549,5 @@
     <category term="TLDR Dev"/>
     <category term="Quick Links"/>
     <published>2026-11-18T10:59:44+00:00</published>
-  </entry>
-  <entry>
-    <id>https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start</id>
-    <title>Staggering Scroll-Driven Animations with animation-range-start (7 minute read)</title>
-    <updated>2026-11-17T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Staggered scroll animations can use animation-range-start and sibling-index() instead of a custom progress formula. This post contains a worked example that replaces the complicated stagger calculation with one CSS declaration while retaining the browser's built-in easing behavior.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://css-tricks.com/staggering-scroll-driven-animations-with-animation-range-start/"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-17T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://valkey.io/blog/from-skiplist-to-b+tree</id>
-    <title>From Skiplists to B+ Trees: Making Valkey Sorted Sets More Memory Efficient (7 minute read)</title>
-    <updated>2026-11-17T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Valkey 9.2 replaces large sorted sets' skiplist index with a B+ tree that packs entries together and uses SIMD-assisted searches. In a five-million-member test, per-member index overhead fell by 36% to 43%, while command behavior stayed the same. The release is still in candidate testing.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://valkey.io/blog/from-skiplist-to-b+tree/"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-17T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://linebender.org/wiki/curves/squircle</id>
-    <title>Squircles (6 minute read)</title>
-    <updated>2026-11-17T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Squircles that look similar can have very different curvature, and Figma's approximation contains discontinuities where its curves join. This article contains an interactive comparison that explains the tradeoffs between Apple, Figma, clothoid, and superellipse shapes, along with the CSS for approximating Apple's corners using corner-shape.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://linebender.org/wiki/curves/squircle/"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-17T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://brooker.co.za/blog/2026/11/16/understanding.html</id>
-    <title>What Does It Mean to Understand What We Built? (2 minute read)</title>
-    <updated>2026-11-17T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Understanding individual lines of code does not necessarily explain a system's behavior, especially emergent failures. AI could help engineers focus on system properties and develop better tools for understanding what they actually built.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://brooker.co.za/blog/2026/11/16/understanding.html"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-17T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.langchain.com/blog/from-tasks-to-goals</id>
-    <title>From Tasks to Goals (6 minute read)</title>
-    <updated>2026-11-17T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Giving an agent an ongoing goal means delegating decisions about which tasks to do and when to act. That requires tool boundaries, feedback, persistent memory, and ways to ask questions, plus stopping rules that let the agent do nothing when no action is useful.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.langchain.com/blog/from-tasks-to-goals"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-17T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.startifact.com/posts/how-rust-changed-me</id>
-    <title>How Rust Changed Me as a Developer (10 minute read)</title>
-    <updated>2026-11-17T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Rust's enums make variants explicit and let the compiler enforce that every case is handled. This essay explores how sum types and static dispatch change abstraction choices, including when a straightforward enum is more useful than designing an interface.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.startifact.com/posts/how-rust-changed-me/"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-17T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://browserpod.io/blog/browserpod-40</id>
-    <title>BrowserPod 4.0 (9 minute read)</title>
-    <updated>2026-11-17T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;BrowserPod runs a Linux-like WebAssembly microVM on the user's device, with tools including Node.js, git, bash, and Rust programs. Version 4.0 makes the CDN-loaded runtime free for commercial and production use without an account, while unrestricted networking is a separate service and self-hosting the runtime requires an enterprise license.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://browserpod.io/blog/browserpod-40"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-17T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://dusk.bot/</id>
-    <title>dusk bot (Website)</title>
-    <updated>2026-11-17T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;dusk bot runs a crew of AI helpers, each with its own chat, computer, and memory, using models or subscriptions you already have. Bots can work in parallel, hand off tasks in group chats, and run scheduled routines locally, on your own server, or through dusk's hosted cloud.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://dusk.bot/"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-17T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://jolt-lang.net/</id>
-    <title>Jolt (Website)</title>
-    <updated>2026-11-17T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Jolt is a self-hosted Clojure implementation that compiles through Scheme and can produce a standalone native binary with statically linked C dependencies. It supports persistent collections, native C interop, and OS-thread concurrency, but does not provide general JVM interop.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://jolt-lang.net/"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-17T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR’s AI community (2 minute form)</title>
-    <updated>2026-11-17T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-17T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://artemlegotin.com/golden-board</id>
-    <title>Golden Board: Teaching Chess Without a Shared Language (25 minute read)</title>
-    <updated>2026-11-17T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Golden Board packs a visual introduction to chess into a 512 KiB binary message, starting with a bootstrap that teaches the recipient how to decode it. The message includes lessons, exercises, and complete games, while its LLM trials explore ambiguities rather than proving an unknown intelligence would understand it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://artemlegotin.com/golden-board/"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-17T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.amazon.science/blog/benchproofer-formally-verified-coding-benchmarks-on-demand</id>
-    <title>BenchProofer: Formally Verified Coding Benchmarks, on Demand (11 minute read)</title>
-    <updated>2026-11-17T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;BenchProofer adds formal specifications, verified reference implementations, and audits to coding benchmarks, with SWE-Proof covering all 500 SWE-Bench Verified tasks. Its audit flagged behavioral differences in 134 test-passing Opus 4.8 patches, but human review found actual bugs in only 21 of 41 sampled flags. The distinction matters because a different implementation can still be a valid fix.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.amazon.science/blog/benchproofer-formally-verified-coding-benchmarks-on-demand"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-17T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://xyflow.com/blog/react-flow-13-major-release</id>
-    <title>React Flow 13 (5 minute read)</title>
-    <updated>2026-11-17T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;React Flow 13 splits its internal store into specialized subscriptions to reduce unnecessary renders in large node-based interfaces.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://xyflow.com/blog/react-flow-13-major-release"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://pub.cba.mit.edu/863.26/site</id>
-    <title>How to Make (Almost) Anything (Website)</title>
-    <updated>2026-11-17T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;MIT's 2026 fabrication course links lessons and recitations on CAD, electronics, embedded programming, machining, networking, and system integration.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://pub.cba.mit.edu/863.26/site/"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://turso.tech/blog/turso-sync-local-first-sqlite-with-push-and-pull</id>
-    <title>Turso Sync: Local-First SQLite with Push and Pull (9 minute read)</title>
-    <updated>2026-11-17T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Turso Sync keeps writes local and replicates logical row changes through separate push and pull calls.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://turso.tech/blog/turso-sync-local-first-sqlite-with-push-and-pull"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://ngrok.com/blog/mcp</id>
-    <title>Coding Agent, Meet ngrok: The ngrok MCP Server Is Live (6 minute read)</title>
-    <updated>2026-11-17T10:59:45+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;ngrok's MCP server lets coding agents inspect traffic, configure connectivity, and validate Traffic Policy rules before applying them.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-17"&gt;TLDR Dev · 2026-11-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://ngrok.com/blog/mcp"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-17T10:59:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code</id>
-    <title>How to Speed Up CI in the Age of AI-Written Code (8 minute read)</title>
-    <updated>2026-11-16T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI coding agents produce code faster than CI pipelines can check it, turning long pipelines into queues for developers and agents. Five fixes target the bottleneck: measure slow steps, cache dependencies, use faster runners, parallelize jobs and tests, and skip redundant work with path filters and cancellation. Change one thing at a time and check vendor speed claims against your own pipeline.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.freecodecamp.org/news/speed-up-ci-in-the-age-of-ai-written-code/"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-16T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://beyondloom.com/blog/postscript.html</id>
-    <title>Let's Write a PostScript Interpreter (14 minute read)</title>
-    <updated>2026-11-16T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Build a small PostScript interpreter in JavaScript, starting with tokenization, operand and dictionary stacks, and representations for names, arrays, and procedures. This tutorial adds execution and an interactive REPL, then explores recursion, iteration, and dynamic scope. It deliberately omits graphics, strings, most error handling, and other parts of the full language.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://beyondloom.com/blog/postscript.html"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-16T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.langchain.com/blog/goal-engineering</id>
-    <title>Goal Engineering: How to Design Goals (5 minute read)</title>
-    <updated>2026-11-16T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Agent feedback becomes a bottleneck when expert knowledge and subjective preferences live only in people's heads. Scope goals around what humans can review efficiently, rather than simply giving each agent more context. In the Actively AI case study, agents organized by job type across accounts let salespeople review similar tasks together and share lessons across their work.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.langchain.com/blog/goal-engineering"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-16T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://jakub.jankiewicz.org/blog/ai-code-open-source</id>
-    <title>All AI-generated code should be Open Source (2 minute read)</title>
-    <updated>2026-11-16T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This essay argues that AI-generated code should be released under open-source licenses or dedicated to the public domain because models depend on collectively produced code. It also raises copyright questions while acknowledging that jurisdictions differ and that human involvement varies. The proposal is an argument about how developers should share generated work.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://jakub.jankiewicz.org/blog/ai-code-open-source/"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-16T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.logrocket.com/teach-ai-assistants-design-system</id>
-    <title>Teach AI coding assistants your design system with Markdown (9 minute read)</title>
-    <updated>2026-11-16T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Document tokens, component APIs, and composition patterns in Markdown beside the code, then use AGENTS.md to tell coding assistants what to read. A React and Tailwind demo illustrates how automated checks can flag hardcoded colors, unsupported variants, and spacing drift. The examples are constructed rather than a controlled AI experiment, and Markdown guidance still needs maintenance and accessibility review.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.logrocket.com/teach-ai-assistants-design-system/"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-16T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-16T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-16T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax</id>
-    <title>DeepSeek V3 in pure JAX (GitHub Repo)</title>
-    <updated>2026-11-16T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A 190-line JAX implementation recreates DeepSeek V3 architecture features, including latent attention, routed experts, auxiliary-loss-free balancing, and multi-token prediction. The reported MacBook Air run trained a 36.2-million-parameter model on detective fiction in about 2.6 hours. It is an educational architecture demo rather than a production language model.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/Vaibhaav-Tiwari/deepseek-v3-jax"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-16T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk</id>
-    <title>Introducing UI SDK (2 minute read)</title>
-    <updated>2026-11-16T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;UI SDK provides more than 50 TypeScript behaviors for keyboard navigation, focus, selection, popups, drag and drop, and the associated ARIA attributes. Developers and agents can compose them into custom components or use ready-made libraries for React, Vue, Svelte, Solid, and Web Components. Agent interaction can be limited through developer-defined permissions, and the library remains in beta.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://ui-sdk.dev/docs/core/changelog/introducing-ui-sdk"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-16T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://textjs.org/</id>
-    <title>The Console Framework (Website)</title>
-    <updated>2026-11-16T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Text.js lets developers build React applications that render inside the browser's DevTools console. One app can run in the browser console, in a terminal, or through MCP for coding agents.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://textjs.org/"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-16T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles</id>
-    <title>A Family Tree of Software Job Titles (5 minute read)</title>
-    <updated>2026-11-16T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;An interactive family tree traces 104 software job titles from human computers to AI agent and context engineers across seven role families. It highlights how responsibilities split, recombine, and reappear under new names, including the overlap among DevOps, SRE, and platform engineering. Dates indicate roughly when titles became common and are estimates rather than a sourced chronology.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://zwischenzugs.com/2026/11/03/a-family-tree-of-software-job-titles/"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-16T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://declarative-dragging.github.io/</id>
-    <title>Declarative Dragging (Website)</title>
-    <updated>2026-11-16T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Declarative dragging lets developers specify which future application states an element should reach, then renders those states to synthesize drop zones and animated interactions. Dragology implements the approach for SVG interfaces on the web, with composable behaviors and modifiers for snapping and transitions. The project received a UIST 2026 Best Paper award.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://declarative-dragging.github.io/"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-16T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.pypi.org/posts/2026-11-06-ui-updates-complete</id>
-    <title>PyPI's redesigned project pages with clearer security signals (6 minute read)</title>
-    <updated>2026-11-16T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;PyPI's redesigned pages add a security tab for release-file attestations and warnings about missing, inconsistent, changed, or lost provenance, while making clear that absent provenance alone does not mean a package is malicious.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.pypi.org/posts/2026-11-06-ui-updates-complete/"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/eclipse-mosquitto/mosquitto</id>
-    <title>Eclipse Mosquitto (GitHub Repo)</title>
-    <updated>2026-11-16T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Mosquitto implements MQTT 5.0, 3.1.1, and 3.1, with C and C++ client libraries plus command-line tools for publishing, subscribing, and broker administration.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/eclipse-mosquitto/mosquitto"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bruceroettgers.eu/blog/protomaps</id>
-    <title>Protomaps: Self-hosting map tiles has gotten cheap and easy (4 minute read)</title>
-    <updated>2026-11-16T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This post walks through how to deploy a single PMTiles archive to object storage and serve map tiles through HTTP Range requests.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-16"&gt;TLDR Dev · 2026-11-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://bruceroettgers.eu/blog/protomaps/"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-16T10:59:47+00:00</published>
   </entry>
 </feed>
