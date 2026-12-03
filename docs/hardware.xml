@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/hardware.xml</id>
   <title>TLDR Hardware</title>
-  <updated>2026-11-30T11:00:00+00:00</updated>
+  <updated>2026-12-02T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,126 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip</id>
+    <title>Amazon's Trainium3SR pairs Trainium3 with an SRAM-based decode chip, hitting up to 2,200 tokens per second on its Ergo model (6 minute read)</title>
+    <updated>2026-12-02T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Trainium3 handles compute-heavy prefill, while the SRAM chip takes over decode, which is memory-bound because every token requires reading all of the model's weights. Amazon says Ergo reaches nearly 5x its Trainium3-only speed, and Trainium3SR is in limited preview. Trainium4 is now tracking 10x Trainium3's compute and 5x its memory bandwidth. It will arrive in the second half of 2027.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.aboutamazon.com/news/aws/aws-trainium3sr-ai-inference-chip"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-02T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex</id>
+    <title>Nvidia and SpaceX unveil Kyber Galaxy, a space-qualified Vera Rubin NVL72 for orbital data centers (3 minute read)</title>
+    <updated>2026-12-02T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The rack links 72 Rubin GPUs and 36 Vera CPUs over NVLink, adding radiation tolerance, single-event upset recovery, and low-outgassing materials in a cableless design. Nvidia says it delivers terrestrial compute density in one-third the size. It will fly primarily on solar-powered SpaceX Starmind satellites, with liquid cooling loops and deployable radiators dumping heat into vacuum.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-02T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://truffle.net/</id>
+    <title>Truffle¹ is a $1,999 on-device AI computer with dual T1 accelerators running a 180B-parameter model (2 minute read)</title>
+    <updated>2026-12-02T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Truffle's two linked T1 NPUs deliver 320 INT8 TOPS and come from a fabless compute-in-memory partner that tapes out at TSMC. It pairs with an 8-core Arm host, 128 GB of memory (96 GB LPDDR5 for the accelerators), a 512 GB SSD, and 60 W average draw, and runs a 180B-parameter Qwen model locally at full context.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://truffle.net/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-02T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference</id>
+    <title>Nvidia and Cerebras pair GB300 NVL72 racks for prefill with CS-3 wafer-scale systems for decode (3 minute read)</title>
+    <updated>2026-12-02T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia Dynamo orchestrates the two stages, and Cerebras KVPortal moves KV cache between them using RDMA over RoCE. The 2027 roadmap extends to Vera Rubin NVL72 with CS-4 and CS-5 systems, and the companies are exploring NVLink Fusion and MGX. The first configuration arrives in Cerebras Cloud this year.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-02T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html</id>
+    <title>Tohoku University and AISIN's 16 nm AI SoC with 32 MB of embedded STT-MRAM starts up in 65.7 ms (2 minute read)</title>
+    <updated>2026-12-02T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The chip pairs a dual-core Arm Cortex-A53, a Mali-G31 GPU, and an AI accelerator with non-volatile memory on die. It runs tiny YOLOv3 object detection at 50.7 mJ per frame, using hybrid 8-bit and 16-bit multiplication and weight sharing to fit the limited memory.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techxplore.com/news/2026-12-world-ai-chip-startup-milliseconds.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-02T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://spectrum.ieee.org/smartwatch-touchpad-wearable-radar-array</id>
+    <title>NC State's EpiPad turns the forearm into a smartwatch trackpad using a wrist-worn millimeter-wave radar (3 minute read)</title>
+    <updated>2026-12-02T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A 4 by 5 mm radar array on a wristband reads the tiny dents fingertips make in the skin, giving a roughly 60 cm² multi-finger, pressure-sensitive trackpad with over 92% gesture accuracy at about half the power of a smartwatch screen.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://spectrum.ieee.org/smartwatch-touchpad-wearable-radar-array"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-02T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://teslanorth.com/2026/12/01/starlink-deorbit-1000-satellites-safety-rule</id>
+    <title>Starlink will deorbit about 1,000 satellites under a new rule requiring continuous ground contact (2 minute read)</title>
+    <updated>2026-12-02T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The satellites keep collision avoidance active during a controlled descent, with reentries targeted over open ocean and coordinated with other operators and US Space Command. SpaceX earlier retired about 100 early satellites flagged for an elevated risk of losing maneuverability. It hasn't said which models are affected, how long it will take, or whether service changes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://teslanorth.com/2026/12/01/starlink-deorbit-1000-satellites-safety-rule/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-02T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls</id>
+    <title>How China gets banned Nvidia chips: smuggling, leased remote access, and stockpiling (5 minute read)</title>
+    <updated>2026-12-02T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This post lays out three routes around US export controls. Remote leasing is the loophole Commerce closed in November. The Institute for Progress estimates remote data centers supply about 24% of China's AI computing power. Nvidia has paused server shipments to four Southeast Asian countries over compliance.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.theguardian.com/world/2026/dec/02/how-china-smuggles-in-banned-ai-chips-nvidia-us-export-controls"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-02T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://getconnectedmedia.com/omakase-robotics-d1-hospital-factory-robot</id>
+    <title>Omakase Robotics' D1 is a wheeled humanoid built for hospitals and factories (3 minute read)</title>
+    <updated>2026-12-02T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;It puts a head and two arms on a 48 cm wide base, with 5 kg per arm, torque sensors in every arm joint, and about eight hours of operation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://getconnectedmedia.com/omakase-robotics-d1-hospital-factory-robot/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://phys.org/news/2026-12-robots-reactors-madsci-powering-tomorrow.html</id>
+    <title>Argonne's MADSci is an open-source framework for building and running autonomous labs, from robots to reactors (3 minute read)</title>
+    <updated>2026-12-02T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Built at Argonne's Rapid Prototyping Laboratory and described in the Journal of Open Source Software, the modular framework lets labs wire AI into their instruments and robots for hands-off experiments.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://phys.org/news/2026-12-robots-reactors-madsci-powering-tomorrow.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thenextweb.com/news/newtwen-7-5m-twin-fabrica-physical-ai</id>
+    <title>Newtwen raises €7.5 million to run physics models on microcontrollers (2 minute read)</title>
+    <updated>2026-12-02T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Its Twin Fabrica platform turns engineering simulations into compact physics, AI, or hybrid models that let motors, converters, and batteries estimate internal temperatures that sensors can't measure.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thenextweb.com/news/newtwen-7-5m-twin-fabrica-physical-ai"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center</id>
+    <title>OpenAI in talks to put about 300 MW of its Jalapeño chips in an SB Energy data center (2 minute read)</title>
+    <updated>2026-12-02T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI would lease the facility from SoftBank-backed SB Energy, which is discussing borrowing billions to build it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-02"&gt;TLDR Hardware · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.theinformation.com/articles/openai-talks-put-jalapeno-ai-chips-sb-energy-data-center"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bbc.com/news/articles/cm15ekqvlezeo</id>
     <title>OpenAI countersues Apple, alleging it took device plans through a rehired ex-employee and pressured suppliers away from OpenAI hardware (2 minute read)</title>
@@ -619,115 +739,5 @@
     <category term="TLDR Hardware"/>
     <category term="Quick Links"/>
     <published>2026-11-20T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo</id>
-    <title>Jensen Huang says he would be “honored” to return as Nvidia CEO if the board decides it is in the company's best interest (2 minute read)</title>
-    <updated>2026-11-18T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;In his first statement since resigning, Jensen Huang said he made serious mistakes, will cooperate with the board's independent investigation, and would return if the board decides it serves shareholders and the company. Nvidia has formed an executive committee to oversee export control compliance, and Huang will testify before Congress on December 1. A source on Nvidia's board told the Washington Post that there are no plans to reinstate him, and one senator called the idea among the worst he'd heard.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://techcrunch.com/2026/11/17/jensen-huang-says-he-would-be-honored-if-allowed-to-return-as-nvidia-ceo"/>
-    <category term="TLDR Hardware"/>
-    <category term="Headlines and Launches"/>
-    <published>2026-11-18T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027</id>
-    <title>Nvidia guides Q4 to $130B with no China data center revenue as Vera Rubin ramps, and the board rules out Huang's return (3 minute read)</title>
-    <updated>2026-11-18T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia's Q3 revenue hit $115.8 billion, with data center up 110% to $107.6 billion and Vera Rubin NVL72 racks shipping to CoreWeave, Google Cloud, Azure, Oracle, and Nebius. Q4 guidance of $130 billion, plus or minus 3%, assumes no China data center compute revenue, and gross margin dips to 71% to 72%. On the call, board chair Harvey Jones said the board does not intend to reinstate Jensen Huang, and a search firm is leading the CEO hunt.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027"/>
-    <category term="TLDR Hardware"/>
-    <category term="Headlines and Launches"/>
-    <published>2026-11-18T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://backplane.works/</id>
-    <title>Backplane is an alpha, open-source KiCad fork where AI agents design boards through KiCad's IPC and CLI (1 minute read)</title>
-    <updated>2026-11-18T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Agents drive KiCad directly through kicad_ipc and kicad-cli instead of rewriting files, so every board stays human-editable. Persistent bots run in threads with memory, routines, and webhooks. The built-in KiStack adds 11 auto-updating skills for schematics, placement, layout, panelization, BOMs, and fab outputs, with the export skill running ERC and DRC and generating gerbers, drill, pick-and-place, STEP, and renders. The demo is an STM32N657 SoM, and it ships with a 199-footprint library.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://backplane.works/"/>
-    <category term="TLDR Hardware"/>
-    <category term="Engineering and Applications"/>
-    <published>2026-11-18T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link</id>
-    <title>Tesla's Powercore packs transformer, inverter, and breaker into one 7.4 MW solid-state unit, taking on Heron Link (3 minute read)</title>
-    <updated>2026-11-18T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Powercore uses silicon carbide power electronics to replace the low-voltage inverters and oil-filled iron-core transformer in a solar or battery site. It's rated 7.4 MW (9 MVA) continuous at 34.5 kV with grid-forming support up to 10 MVA peak, made in the US, operating in 2027. That's about 50% more than the 5 MW Heron Link from ex-Tesla exec Drew Baglino's startup, which claims 98.6% efficiency, a Morgan Hill factory, and customers like Vantage and Intersect. Tesla hasn't shared efficiency or pricing.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://electrek.co/2026/11/17/tesla-powercore-solid-state-transformer-heron-link/"/>
-    <category term="TLDR Hardware"/>
-    <category term="Engineering and Applications"/>
-    <published>2026-11-18T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-17/sequoia-greenoaks-lead-isomorphic-lab-s-5-billion-funding-round?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDk3MjM4MiwiZXhwIjoxNzk1NTc3MTgyLCJhcnRpY2xlSWQiOiJUT05BN0ZLR1pBSVowMCIsImJjb25uZWN0SWQiOiI0NUZGMzc2RThENDg0NzYxQTkwQ0JEMzc4OTMzQjg2RiJ9.nqsCLKSsAax3Gumj8Z-XHnAeTYquyxTCH0cSllfp66s%3Futm_source%3Dtldrhardware</id>
-    <title>Isomorphic Labs raises $5B to scale its IsoDDE drug-design engine and foundational biology models toward clinical trials (2 minute read)</title>
-    <updated>2026-11-18T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The Alphabet-backed company raised a Series C co-led by Greenoaks and Sequoia, six months after a $2.1 billion Series B, and Bloomberg earlier reported a roughly $50 billion valuation. The money funds IsoDDE, its proprietary design engine, plus new foundational biology models and its first therapeutic programs moving toward clinical trials. Isomorphic reports positive preclinical results in oncology and immunology, with partners including Eli Lilly, Novartis, and Johnson &amp;amp; Johnson.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-17/sequoia-greenoaks-lead-isomorphic-lab-s-5-billion-funding-round?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NDk3MjM4MiwiZXhwIjoxNzk1NTc3MTgyLCJhcnRpY2xlSWQiOiJUT05BN0ZLR1pBSVowMCIsImJjb25uZWN0SWQiOiI0NUZGMzc2RThENDg0NzYxQTkwQ0JEMzc4OTMzQjg2RiJ9.nqsCLKSsAax3Gumj8Z-XHnAeTYquyxTCH0cSllfp66s%3Futm_source%3Dtldrhardware"/>
-    <category term="TLDR Hardware"/>
-    <category term="Research and Prototypes"/>
-    <published>2026-11-18T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://phys.org/news/2026-11-quantum-teleportation-method-weaker-entanglement.html</id>
-    <title>A 125-qubit chip teleports an error-corrected qubit using weaker entanglement than expected (3 minute read)</title>
-    <updated>2026-11-18T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Teleporting a protected qubit between quantum processors needs a good-enough entanglement link, and below a certain quality it fails. By balancing the two kinds of errors in the code, researchers made their 125-qubit chip tolerate a much weaker link, raising the threshold from 0.122π to 0.175π. Theory suggests even very weak entanglement could eventually work, which would make linking error-corrected quantum computers easier.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://phys.org/news/2026-11-quantum-teleportation-method-weaker-entanglement.html"/>
-    <category term="TLDR Hardware"/>
-    <category term="Research and Prototypes"/>
-    <published>2026-11-18T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.theregister.com/systems/2026/11/16/marvell-and-penguin-solutions-aim-to-end-the-rampocalypse-with-photonic-memory-fabric/5309921</id>
-    <title>Marvell and Penguin's photonic memory appliance pools 16 TB of DDR5 and 1 TB of HBM across 16 servers over optical links (3 minute read)</title>
-    <updated>2026-11-18T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Marvell's module, from its $3.5B Celestial AI acquisition, stacks 72 GB of HBM3e and eight DDR5 channels on a silicon photonic interposer with 900 GB/s bidirectional bandwidth. Penguin's box holds 16 modules behind a 57.6 Tbps optical shuffle, serving up to 16 servers over NICs or CPO and NPO optics, bypassing CXL for the optical modes. An HBM cache-through mode gives HBM speed with DDR5 capacity, aimed at KV cache offload, with systems due in the second half of next year.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.theregister.com/systems/2026/11/16/marvell-and-penguin-solutions-aim-to-end-the-rampocalypse-with-photonic-memory-fabric/5309921"/>
-    <category term="TLDR Hardware"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-18T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/11/17/waymo-suspends-freeway-rides-nationwide-after-california-dmv-order</id>
-    <title>Waymo halts freeway rides in all 15 cities after California DMV cites recurring construction-zone incursions (3 minute read)</title>
-    <updated>2026-11-18T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;California's DMV restricted Waymo's freeway operations on November 11 after three robotaxis entered an active construction closure on US-101 near Burlingame and a separate incident involved CHP vehicles on Highway 280. The DMV calls it an imminent hazard, since similar incidents on May 18 led to a prior restriction and fixes. Waymo has halted freeway service in every market while it evaluates performance, and surface-street rides, over half a million trips a week, continue. The restriction will stay until the DMV sees effective corrective action.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://techcrunch.com/2026/11/17/waymo-suspends-freeway-rides-nationwide-after-california-dmv-order/"/>
-    <category term="TLDR Hardware"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-18T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://arstechnica.com/features/2026/11/sources-vulcan-launch-anomaly-investigation-is-complex</id>
-    <title>ULA says Vulcan's first-stage booster lost performance, and Centaur couldn't recover, as investigators weigh the BE-4 (3 minute read)</title>
-    <updated>2026-11-18T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;ULA says the solid boosters were nominal and the problem began in the first stage, while Centaur's RL-10C engines did their job but couldn't make up the loss.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://arstechnica.com/features/2026/11/sources-vulcan-launch-anomaly-investigation-is-complex/"/>
-    <category term="TLDR Hardware"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.reuters.com/business/finance/french-robot-maker-genesis-raises-500-million-35-billion-valuation-2026-11-17</id>
-    <title>Genesis AI raises $500M at $3.5B to build Eno, a headless wheeled robot with in-house actuators, gearboxes, and hands (3 minute read)</title>
-    <updated>2026-11-18T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Eno skips the humanoid form for three card-like body segments on a rotating wheeled base, and Genesis designs its own actuators, motors, gearboxes, and hands while running on Nvidia chips.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.reuters.com/business/finance/french-robot-maker-genesis-raises-500-million-35-billion-valuation-2026-11-17/"/>
-    <category term="TLDR Hardware"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.theverge.com/tech/1034590/apple-iphone-duo-face-unlock-ios-27-3-beta</id>
-    <title>iPhone Duo's thin foldable body has no room for a TrueDepth array, so Apple adds front-camera face unlock in iOS 27.3 beta 2 (2 minute read)</title>
-    <updated>2026-11-18T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The feature uses the outer display's ordinary camera instead of Face ID hardware, so it only unlocks the closed phone and still needs Touch ID after about 45 minutes or for Apple Pay.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-11-18"&gt;TLDR Hardware · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.theverge.com/tech/1034590/apple-iphone-duo-face-unlock-ios-27-3-beta"/>
-    <category term="TLDR Hardware"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:50+00:00</published>
   </entry>
 </feed>

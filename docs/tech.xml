@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-01T11:00:00+00:00</updated>
+  <updated>2026-12-03T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,286 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers</id>
+    <title>Xbox announces raft of dev features including faster approvals, AI-ready workflows, and easier distribution to playtesters and reviewers (5 minute read)</title>
+    <updated>2026-12-03T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Microsoft has implemented a series of developer-focused updates for the Xbox platform. Many of the changes are long-standing feature requests, which have been prioritized under the new Xbox management regime. The company is aiming to improve the console as a development platform for both indie and AAA developers. An overview of the new features is available in the article.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.gamesindustry.biz/xbox-announces-raft-of-dev-features-including-faster-approvals-ai-ready-workflows-and-easier-distribution-to-playtesters-and-reviewers"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-03T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Meta Nears Deal to Lease AI Chips From Google-Blackstone Venture (4 minute read)</title>
+    <updated>2026-12-03T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Meta is nearing a deal to rent AI chips from Crux AI, a computing company backed by Blackstone and Alphabet. The transaction is expected to be valued at tens of billions of dollars. Meta is also trying to close a deal with Google Cloud for capacity that could also be worth tens of billions of dollars. Terms of both deals are still being negotiated and could change.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-02/meta-nears-deal-to-lease-ai-chips-from-google-blackstone-venture?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjI3NjU1NCwiZXhwIjoxNzk2ODgxMzU0LCJhcnRpY2xlSWQiOiJUUEY5T01LSzNOWTgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.tUkjFtXax7_fCxh2uEaeo1lWXomIrMMj3TK3a8Zwlj4&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-03T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://words.filippo.io/nsa-advisory</id>
+    <title>What to Make of the NSA Advisory (7 minute read)</title>
+    <updated>2026-12-03T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The NSA has published an advisory that recommends an immediate transition to quantum cryptography. 256-bit elliptic curves (P-256 and Curve25519/X25519/Ed25519) are likely broken or significantly weaker than previously thought. RSA and P-384 might be fine as an interim solution, but they can only be a stopgap. Everyone needs to move to ML-DSA and ML-KEM as soon as possible.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://words.filippo.io/nsa-advisory/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-03T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://new.life.com/stories-details/michael-levin-consciousness</id>
+    <title>Does a Worm Have Thoughts? (42 minute read)</title>
+    <updated>2026-12-03T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Intelligence doesn't only belong to whole brains and individual people. The parts that make us up have abilities of their own. Nature may be more capable than we give it credit for.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://new.life.com/stories-details/michael-levin-consciousness"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-03T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html</id>
+    <title>Software is dead, personalized software is not (9 minute read)</title>
+    <updated>2026-12-03T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Selling boxed software is dead as anyone can just generate their own personalized apps. The future will see us all have software that is personalized specifically to the things we want out of our computers. However, there are still a few things preventing this from happening. Most users are not product engineers, and AI still isn't able to solve this part of the problem yet.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.staycaffeinated.com/2026/12/02/software-is-dead-personalized-software-is-not.html"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-03T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://ryanmccue.ca/writing/coding-agents-formal-proofs</id>
+    <title>I had my coding agents write formal proofs, and they actually found bugs (8 minute read)</title>
+    <updated>2026-12-03T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Formal proofs can be really useful and make releases safer, assuming you keep up with them. While models will likely get good enough that formal proofs are needed less for everyday code, there will always be a place for them on gnarly state machines, concurrency, auth flows, and money math. Giving agents a way to prove their changes is a step toward letting them work more autonomously.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://ryanmccue.ca/writing/coding-agents-formal-proofs/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-03T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html</id>
+    <title>Silicon Valley Embraces the Franchise Player (5 minute read)</title>
+    <updated>2026-12-03T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A new type of employee is emerging in Silicon Valley. These non-marketing employees act as a brand, support channel, and media property of their companies. These franchise players are an effective marketing channel that gives a face to companies. Companies that invest in franchise players risk hard transitions.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.dbreunig.com/2026/12/02/silicon-valley-embraces-the-franchise-player.html"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-03T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dwarkesh.com/p/no-internal-external-gap</id>
+    <title>Anthropic &amp; OpenAI should release their secret internal models (23 minute read)</title>
+    <updated>2026-12-03T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic CEO Dario Amodei recently released a new essay about pacing, where he suggested legislation that could help the industry limit the speed at which recursive self-improvement is developed. He proposed imposing a waiting period during which an AI lab isn't allowed to use a model it has just trained to help develop an even more capable one. Making the model available to the public during this period would help the industry iterate on alignment. It would also help wake up the public and governments and prevent some of the concentration of power inside the leading AI companies.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/anthropic-openai-should-release-their-secret-internal-models" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.dwarkesh.com/p/no-internal-external-gap"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-03T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/addyosmani/status/2128026328871952420</id>
+    <title>Your Ambition is your Agent's Bottleneck (16 minute read)</title>
+    <updated>2026-12-03T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Scarcity did a lot of the decision-making when it was expensive to build.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/addyosmani/status/2128026328871952420"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://drmaciver.com/2026/12/some-thoughts-on-ai-and-mathematics</id>
+    <title>Some thoughts on AI and mathematics (18 minute read)</title>
+    <updated>2026-12-03T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;LLMs make it easier to formalize findings, unlocking a world in which mathematicians get to have substantially more confidence in their work.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://drmaciver.com/2026/12/some-thoughts-on-ai-and-mathematics/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thebeach.dev/posts/agent-human-team-topology-roles</id>
+    <title>Your agent team is not an org chart (12 minute read)</title>
+    <updated>2026-12-03T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Most activities don't inherently require separate agents as a general-purpose coding agent can do many things already.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thebeach.dev/posts/agent-human-team-topology-roles/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://udara.io/company-loop</id>
+    <title>Every company is the same loop (6 minute read)</title>
+    <updated>2026-12-03T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI is making work cheap, which makes experience and judgment more valuable.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://udara.io/company-loop/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://joost.blog/share-of-new</id>
+    <title>Only 22% of new sites run WordPress (10 minute read)</title>
+    <updated>2026-12-03T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The number of new sites that run WordPress is falling fast.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://joost.blog/share-of-new/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex</id>
+    <title>OpenAI reverses Cursor cutoff after new deal with SpaceX (2 minute read)</title>
+    <updated>2026-12-03T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI has reached an agreement with SpaceX that keeps OpenAI models available in Grok Build and will expand access to Astra models to more developers and businesses.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-03"&gt;TLDR · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?st=5GCmhG&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Amazon's New AI Recipe: Open-Weight Models and Chips Made to Run Them (6 minute read)</title>
+    <updated>2026-12-02T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Ergo is a new open-weight model for coding and professional work. It is the first major AI release by Amazon since Peter DeSantis took over the company's AI business nearly a year ago. Amazon has also rolled out a specialized version of its Trainium AI chip designed to speed up how quickly AI models generate answers. Designing both the chips and models will allow Amazon to improve efficiency and reduce the cost of inference.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/ai/amazons-new-ai-recipe-open-weight-models-and-chips-made-to-run-them-26cef69f?st=5GCmhG&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-02T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html</id>
+    <title>Nvidia develops GPU system for space that will launch next year with SpaceX (3 minute read)</title>
+    <updated>2026-12-02T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia's Kyber Galaxy AI system, which has 72 Rubin GPUs and 32 Vera CPUs, is a compact box designed to be launched into space. About one-third the size of an Earth-bound Kyber rack, the system will launch into orbit next year with SpaceX. Orbital data centers will have unlimited access to solar power and lots of room to scale. The new orbital data centers will add inference capacity to help meet the demand on Earth.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-02T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://read.corematter.com/p/state-of-physical-ai-2026</id>
+    <title>State of Physical AI 2026: Shovels become miners, miners become shovels (11 minute read)</title>
+    <updated>2026-12-02T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The 56-page State of Physical AI report covers intelligence, deployment, hardware, data, and capital, with a page on each of 11 verticals. The report draws on research papers, company filings and disclosures, and private trackers. The two top findings are that robot data suppliers started to operate robots in 2026, and capital is backing operators who train in their own plants. The report closes with 9 predictions for 2027.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://read.corematter.com/p/state-of-physical-ai-2026"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-02T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?st=ZuPiEy&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>This Biotech Used AI to Make a New Pain Drug—and Its CEO Decided to Try It (7 minute read)</title>
+    <updated>2026-12-02T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Insilico Medicine designed a novel pain pill using AI. The company's CEO decided to test out the drug personally to speed up development. During testing, the CEO was shocked with electric jolts, had a chili-pepper patch applied to his skin, and had his hand repeatedly dunked into ice water. He also had his blood drawn 32 times in less than a week to test levels of the drug in his bloodstream and check for other markers that could signal side effects. AI has accelerated some of the earlier stages of research, but drug testing still requires hundreds of human volunteers and thousands of hours to clear regulatory hurdles.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/biotech/this-biotech-used-ai-to-make-a-new-pain-drugand-its-ceo-decided-to-try-it-e0517088?st=ZuPiEy&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-02T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://githubnext.com/projects/projections</id>
+    <title>Projections (4 minute read)</title>
+    <updated>2026-12-02T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Projections is a tool for reviewing code changes without reviewing code. It allows developers to comprehend the ever-changing systems in their repositories without reading every line of code. Each projection extracts a structured representation of a codebase, compares it against another state, and renders the result into a rich, interactive visualization. Projections is currently available as a research prototype that can be run locally.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://githubnext.com/projects/projections/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-02T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly</id>
+    <title>How to tokenmaxx correctly (6 minute read)</title>
+    <updated>2026-12-02T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Spend tokens on execution and exploration while keeping decisions to yourself. Tokens should not be used for decision-making. Humans need to be making decisions themselves. Agents lack context and taste. Handing off decisions could result in a lack of understanding of the system.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-02T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://review.firstround.com/dane-knecht-cloudflare</id>
+    <title>The man who keeps over 20% of the Internet running (29 minute read)</title>
+    <updated>2026-12-02T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Dane Knecht was Cloudflare's first PM when he joined 15 years ago. He's now the company's CTO. Knecht is known for being frustrating to work with, but his input has helped teams achieve things they never thought possible before. This article looks at Knecht's career and the lessons he learned along the way.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://review.firstround.com/dane-knecht-cloudflare/"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-02T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE4NjMwMiwiZXhwIjoxNzk2NzkxMTAyLCJhcnRpY2xlSWQiOiJUUERFNTRSS1YyVUgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.0Ibe6E6QFoTxa9Jmu4cRURlTArE6XVbQJO-FAQ43iGA&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Read Jensen Huang's Full Statement to Congress on Nvidia and Alice Huang (8 minute read)</title>
+    <updated>2026-12-02T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia CEO Jensen Huang recently prepared remarks for a private meeting with US lawmakers. The statement covers his views on Nvidia's role in the global AI competition, restrictions on chip supplies to China, open vs closed models, and other matters of US government policy. He also acknowledges the impact of his extramarital affairs, but says that he did not provide sensitive or confidential information about Nvidia or anything else to Alice Huang. He did not believe that she was a Chinese intelligence asset or a spy during his interactions with her, and he never received a defensive intelligence briefing about her from the US government.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-01/nvidia-ceo-jensen-huang-addresses-alice-huang-relationship-read-his-statement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE4NjMwMiwiZXhwIjoxNzk2NzkxMTAyLCJhcnRpY2xlSWQiOiJUUERFNTRSS1YyVUgwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.0Ibe6E6QFoTxa9Jmu4cRURlTArE6XVbQJO-FAQ43iGA&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-02T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well</id>
+    <title>You have to be disagreeable to use AI well (8 minute read)</title>
+    <updated>2026-12-02T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Trusting AI models blindly is a recipe for disaster.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://astral.sh/blog/ty-1.0</id>
+    <title>ty 1.0 (13 minute read)</title>
+    <updated>2026-12-02T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;ty is an extremely fast Python type checker and language server.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://astral.sh/blog/ty-1.0"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tomtunguz.com/2027-predictions</id>
+    <title>2027 Predictions (5 minute read)</title>
+    <updated>2026-12-02T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;2027 will be defined by enterprises that own their own models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tomtunguz.com/2027-predictions"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://laravel.com/blog/introducing-laravel-for-rust</id>
+    <title>Introducing Laravel Rust (14 minute read)</title>
+    <updated>2026-12-02T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Laravel Rust brings the full-stack philosophy and feature set of Laravel to Rust, including routing, middleware, sessions, authentication, database models, queues, mail, workflows, and testing helpers.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/laravel-rust-expects-less-human-coding-and-more-compiler-guardrails" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://laravel.com/blog/introducing-laravel-for-rust"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE4NjY0OSwiZXhwIjoxNzk2NzkxNDQ5LCJhcnRpY2xlSWQiOiJUUEQyUkpLSzNOWUQwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.-CwoLFT49EH2ebXg-JwXmk_O85qK-x8rZsQapMRd4t0&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Trump Administration Weighs Taking Nvidia Stake (2 minute read)</title>
+    <updated>2026-12-02T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;President Trump raised the idea privately and has yet to raise the idea directly with Nvidia.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-01/trump-administration-weighs-taking-nvidia-stake?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjE4NjY0OSwiZXhwIjoxNzk2NzkxNDQ5LCJhcnRpY2xlSWQiOiJUUEQyUkpLSzNOWUQwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.-CwoLFT49EH2ebXg-JwXmk_O85qK-x8rZsQapMRd4t0&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://niyikiza.com/posts/zero-trust-economy</id>
+    <title>The Zero-Trust Economy (14 minute read)</title>
+    <updated>2026-12-02T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The economy forming around autonomous agents is an economy of sharing, and its size depends on how finely authority can be divided.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-02"&gt;TLDR · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://niyikiza.com/posts/zero-trust-economy/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns</id>
     <title>Anthropic delays AI model training to address safety, “self improvement” concerns (3 minute read)</title>
@@ -1339,155 +1619,5 @@
     <category term="TLDR"/>
     <category term="Quick Links"/>
     <published>2026-11-19T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36?st=TA1XEe&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>Jensen Huang Breaks Silence, Signals Willingness to Return as Nvidia CEO (6 minute read)</title>
-    <updated>2026-11-18T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Jensen Huang says he is willing to return as Nvidia CEO if asked by the directors to do so. Huang has seen an outpouring of calls from Nvidia's employees, investors, business partners, and customers for him to return as CEO. He resigned from the company after admitting to extramarital affairs, including one with a suspected Chinese spy. President Trump said he would support Huang being reinstated and that he believed Huang had learned a big lesson.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.wsj.com/tech/jensen-huang-statement-nvidia-ceo-9dedca36?st=TA1XEe&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-18T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.testingcatalog.com/openai-launches-gpt-6-2-astra-and-sol-on-chatgpt-and-apis</id>
-    <title>OpenAI launches GPT-6.2 Astra and Sol on ChatGPT and APIs (4 minute read)</title>
-    <updated>2026-11-18T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI has launched a new model pair built for professional work. GPT-6.2 Astra is a frontier model designed to handle the hardest projects, and GPT-6.2 Sol is an efficient, versatile model for everyday tasks. Both models are now rolling out to Plus, Pro, Enterprise, and Edu users in ChatGPT Work and Codex, and to developers through the API. Both models produce better results with fewer output tokens compared to previous releases, so users will be able to get more done with the same usage limits.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.testingcatalog.com/openai-launches-gpt-6-2-astra-and-sol-on-chatgpt-and-apis/"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-18T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/11/17/uber-and-ziplines-drone-delivery-service-takes-off-in-texas-with-dozens-of-cities-to-follow</id>
-    <title>Uber and Zipline's drone delivery service takes off in Texas, with dozens of cities to follow (3 minute read)</title>
-    <updated>2026-11-18T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Zipline and Uber Eats have launched a commercial drone food delivery service in Spring, Texas. Drone delivery will be limited to participating restaurants at launch. The drones can carry orders that weigh up to eight pounds. They can fly at about 300 feet above the ground at speeds of up to 70 miles per hour. The companies plan to expand drone delivery to dozens of additional cities in the US by the end of 2029.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://techcrunch.com/2026/11/17/uber-and-ziplines-drone-delivery-service-takes-off-in-texas-with-dozens-of-cities-to-follow/"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-18T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wsj.com/business/energy-oil/google-embraces-geothermal-technology-to-vaporize-rock-for-clean-power-dbd66d05?st=pcDNHv&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>Google Embraces Geothermal Technology to Vaporize Rock for Clean Power (3 minute read)</title>
-    <updated>2026-11-18T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Houston-based geothermal startup Quaise Energy plans to use its technology to vaporize stone, drill at superhot depths, and produce clean power. The company has signed a deal with Google valued at more than $500 million for 50 megawatts of power. Quaise is building a site in central Oregon. The electricity produced at the site will support Google's existing data center operations in the state.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.wsj.com/business/energy-oil/google-embraces-geothermal-technology-to-vaporize-rock-for-clean-power-dbd66d05?st=pcDNHv&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-18T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.approachwithalacrity.com/p/how-do-you-become-known-as-a-good</id>
-    <title>How do you become known as a good engineer? (11 minute read)</title>
-    <updated>2026-11-18T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Being a good engineer requires more than just writing code all day. The best engineers are part of a network of experts who they can work together with or ask advice from. Larger networks enable them to do better work. Being well known has other benefits too, like not having to apply for jobs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.approachwithalacrity.com/p/how-do-you-become-known-as-a-good"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-18T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://claude.dev/blog/chaos-loop-claude-docs-launch</id>
-    <title>Using a "chaos loop" to harden the Claude Docs launch: 60 server errors across billions of requests (9 minute read)</title>
-    <updated>2026-11-18T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Claude Docs was used to create over 4.6 million docs just 6 days after launch. Anthropic only saw 60 server errors across 2 billion requests, and it never had to roll back. The whole Docs service ran on about 50 memory-optimized pods. This article discusses how Anthropic used a chaos loop to harden Claude Docs at launch.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://claude.dev/blog/chaos-loop-claude-docs-launch/"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-18T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-18T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-18T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://invertedpassion.substack.com/p/making-sense-of-recursive-self-improvement</id>
-    <title>Making sense of Recursive Self Improvement (17 minute read)</title>
-    <updated>2026-11-18T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The rate of progress in AI R&amp;amp;D has roughly doubled at Anthropic since October 2025. Most of the acceleration is attributed to Anthropic's own use of AI in R&amp;amp;D. Recursive improvement in AI models is already happening. ASI will likely have unfathomably large improvements over the best human in verifiable domains and only fathomably large improvements in hard-to-verify domains.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://invertedpassion.substack.com/p/making-sense-of-recursive-self-improvement"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-18T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html</id>
-    <title>Widespread outages hit banks, air travel, the NSA and Apple, disrupting seemingly everything (4 minute read)</title>
-    <updated>2026-11-18T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Outages disrupted Microsoft services, the FAA, JPMorgan Chase transactions, and Apple over four days. The Director of National Intelligence has dismissed suspicions that the outages were caused by malicious activity. Security researchers say that AI is accelerating vulnerability discovery. In response, businesses are patching more software vulnerabilities than ever before and updating systems, and the industry appears to be struggling to implement these updates without disrupting services.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.cnbc.com/2026/11/17/apple-microsoft-faa-jpmorgan-outages.html"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-18T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote</id>
-    <title>Copilot is “the new OS for work,” and now Office runs inside of it (3 minute read)</title>
-    <updated>2026-11-18T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Microsoft CEO Satya Nadella announced the general availability of Word, Excel, and PowerPoint inside Copilot on Tuesday.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://arstechnica.com/gadgets/2026/11/microsoft-calls-copilot-the-new-os-for-work-at-ignite-keynote/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://geohot.github.io//blog/jekyll/update/2026/11/18/my-empire-of-sunshine-and-roses.html</id>
-    <title>My Empire of Sunshine and Roses (3 minute read)</title>
-    <updated>2026-11-18T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Nobody knows what a future with AI will look like, and the best we can hope for is fair markets.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://geohot.github.io//blog/jekyll/update/2026/11/18/my-empire-of-sunshine-and-roses.html"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.semafor.com/article/11/17/2026/some-nvidia-directors-push-to-bring-huang-back-despite-board-opposition</id>
-    <title>Some Nvidia directors continue push to bring Huang back (1 minute read)</title>
-    <updated>2026-11-18T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Former Nvidia CEO Jensen Huang has met with a number of tech executives and spoken with at least one board member about the possibility of his return.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.semafor.com/article/11/17/2026/some-nvidia-directors-push-to-bring-huang-back-despite-board-opposition"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://vercel.com/blog/eve-is-now-generally-available</id>
-    <title>Introducing eve 1.0 (10 minute read)</title>
-    <updated>2026-11-18T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;eve is an open-source framework for building production-ready agents that can turn requests into tested pull requests and answer from business data.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://vercel.com/blog/eve-is-now-generally-available"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://developers.googleblog.com/accelerating-development-for-massive-git-repositories</id>
-    <title>Accelerating development for massive Git repositories (11 minute read)</title>
-    <updated>2026-11-18T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Another Build File Service (ABFS), a full suite of software created by Google designed to address bottlenecks in Android development, is now open source on GitHub.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://developers.googleblog.com/accelerating-development-for-massive-git-repositories/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust</id>
-    <title>Actual curl rewrites in rust (4 minute read)</title>
-    <updated>2026-11-18T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;curl is extremely well documented, so it was only a matter of time before someone used AI to rewrite the project in rust.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-18"&gt;TLDR · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://daniel.haxx.se/blog/2026/11/17/actual-curl-rewrites-in-rust/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:46+00:00</published>
   </entry>
 </feed>

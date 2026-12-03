@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-01T11:00:00+00:00</updated>
+  <updated>2026-12-03T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,326 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster</id>
+    <title>How We Ship Terabyte LLM Models 50x Faster (7 minute read)</title>
+    <updated>2026-12-03T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Databricks' model upload and replication pipeline was capped at about 15 MB/s because every transfer shared one HTTP/2 connection and its flow-control window. Switching the client to HTTP/1.1 and copying files in parallel raised throughput to about 800 MB/s, so the 1.56 TB Kimi-K3 now uploads in 32 minutes and reaches every region in about 3 hours.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-03T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://engineering.moab.com/posts/subminute-ci</id>
+    <title>Subminute CI (4 minute read)</title>
+    <updated>2026-12-03T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Moab brought median CI time for its multi-million-line ERP codebase under one minute, after its original pytest and xdist setup timed out at 3 hours. The team forks a frozen app across runners, caches Git mirrors, Docker images, and database snapshots on persistent disks, and trims work with lazy imports and diff-only checks while still running every unit test.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://engineering.moab.com/posts/subminute-ci/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-03T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/ErwinWu000/status/2128133510900883789</id>
+    <title>How to Build a Multi-Agent Orchestrator from Scratch, Part 2 (9 minute read)</title>
+    <updated>2026-12-03T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This guide covers how orchestrators drive coding agents through headless CLIs, native SDKs, and the Agent Client Protocol, then compares file locks, Git worktrees, and containerized worktrees for isolating parallel agents. It argues that locking shared interface contracts before dispatching tasks prevents most of the integration conflicts that isolation alone misses.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/ErwinWu000/status/2128133510900883789"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-03T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory</id>
+    <title>The Bitter Lesson Ate Your AI Factory (4 minute read)</title>
+    <updated>2026-12-03T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Each new frontier model has made earlier AI workflows, from chain-of-thought prompting to spec-driven development and software factories, less useful. The author cites benchmark runs where agents with no extra instructions beat popular testing skills and argues that concise prompts now outperform heavily constrained factories, though local models still benefit from them.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-03T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/zachlloydtweets/status/2128190678521860411</id>
+    <title>The Next Hard Problems in Software Engineering (11 minute read)</title>
+    <updated>2026-12-03T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Warp's founder lists the problems developers will need to solve in 2027 to let coding agents do more of the work without shipping slop. They include risk-graded code review that lets agents merge low-risk changes, long-horizon tasks with human checkpoints, value metrics beyond PRs shipped, and locked-down cloud sandboxes for agents.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/zachlloydtweets/status/2128190678521860411"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-03T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/thanethomson/status/2127386295697539491</id>
+    <title>What If AI's Actually Really Bad for Software Development? (3 minute read)</title>
+    <updated>2026-12-03T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;If AI capabilities plateau before agents can replace developers, junior engineers may never build the judgment needed to use them well as senior engineers retire. The author, who writes all of their code agentically, suggests deliberate AI-free work, such as one or two manual tasks a week, to keep the practice sustainable.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/thanethomson/status/2127386295697539491"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-03T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://laravel.com/blog/introducing-laravel-for-go</id>
+    <title>Introducing Laravel Go (9 minute read)</title>
+    <updated>2026-12-03T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The first beta of Laravel Go brings routing, middleware, sessions, authentication, database models, queues, and testing helpers to a framework built directly on Go's net/http package and goroutines. New applications ship with agent skills that guide coding agents in writing and testing idiomatic Laravel Go code.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://laravel.com/blog/introducing-laravel-for-go"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-03T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://nextjs.org/blog/native-languages-in-nextjs</id>
+    <title>Native Languages in Next.js (6 minute read)</title>
+    <updated>2026-12-03T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Next.js 16.5 adds experimental route.go files that use Go's standard net/http package and follow the same conventions as route.ts, along with a first phase of rewriting the next start server in Go. In early benchmarks, invoking Go directly instead of forwarding through Node.js raised throughput from 5,956 to 25,818 requests per second and cut p99 latency by 59%.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://nextjs.org/blog/native-languages-in-nextjs"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-03T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/oxc-project/tsrs</id>
+    <title>tsrs (GitHub Repo)</title>
+    <updated>2026-12-03T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;tsrs is a drop-in Rust replacement for the TypeScript 7 compiler and language server that targets 100% conformance with lower memory use and faster type checking. A --fast mode adapts checker counts to the machine and adds extra caches, and tsrs-lint can serve as the type-aware backend for Oxlint.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/oxc-project/tsrs"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-03T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dwarkesh.com/p/no-internal-external-gap</id>
+    <title>Anthropic &amp; OpenAI Should Release Their Secret Internal Models (18 minute read)</title>
+    <updated>2026-12-03T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Dwarkesh Patel proposes amending Dario Amodei's pacing waiting period so frontier labs cannot use a new model for recursive self-improvement until it has been publicly deployed for 90 days. He argues that requiring public-grade alignment first reduces misalignment risk, alerts the public and lawmakers, and cools winner-take-all race dynamics, and urges Anthropic and OpenAI to start their waiting clocks only after external release.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/anthropic-openai-should-release-their-secret-internal-models" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.dwarkesh.com/p/no-internal-external-gap"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-03T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu</id>
+    <title>TLA+ Model Checking 4,600x Faster on a GPU (12 minute read)</title>
+    <updated>2026-12-03T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;warpspec compiles a TLA+ spec into a bit-packed no_std Rust state machine and searches its state graph on an NVIDIA GPU or across CPU cores. On PaxosCommit, an RTX 5090 finished in 3.65 seconds versus 4 hours and 40 minutes for TLC, while reporting the same distinct states, generated states, and search depth.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://praveenperera.com/blog/tla-model-checking-4600x-faster-on-a-gpu/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-03T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.cloudflare.com/varlock-joins-cloudflare</id>
+    <title>Varlock Is Joining Cloudflare (4 minute read)</title>
+    <updated>2026-12-03T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The open-source environment variable and secrets toolkit is joining Cloudflare and will stay MIT-licensed and vendor-neutral. Varlock replaces .env.example with a committed .env.schema file that declares types, validation rules, and secret sources, and work planned for a hosted version will go into Cloudflare Secrets Store instead.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.cloudflare.com/varlock-joins-cloudflare"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-03T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/egoist/mygo</id>
+    <title>MyGo (GitHub Repo)</title>
+    <updated>2026-12-03T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;MyGo builds desktop apps as a single Go binary without cgo, rendering either a web frontend in the OS webview or native UI drawn on the GPU.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/egoist/mygo"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/malisper/pgrust</id>
+    <title>pgrust (GitHub Repo)</title>
+    <updated>2026-12-03T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A Rust rewrite of Postgres that stays wire and SQL compatible with Postgres 18 that uses a vectorized JIT engine and columnar layout to run ClickBench up to 1,600x faster.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/malisper/pgrust"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/n8n-io/nod</id>
+    <title>Nod (GitHub Repo)</title>
+    <updated>2026-12-03T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;n8n's open-source personal agent runs on your machine with the model you choose and uses its own computer to complete tasks on real websites, asking before it acts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/n8n-io/nod"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview</id>
+    <title>Database Branching for Amazon Aurora PostgreSQL (2 minute read)</title>
+    <updated>2026-12-03T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Developers and coding agents can create isolated, copy-on-write branches of a production Aurora PostgreSQL database on scale-to-zero serverless compute to test migrations in parallel.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:45+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.depesz.com/2026/12/02/missed-in-postgresql-19-add-support-for-insert-on-conflict-do-select</id>
+    <title>Postgres 19 Adds INSERT … ON CONFLICT DO SELECT (6 minute read)</title>
+    <updated>2026-12-03T10:59:44+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The new action returns existing rows in get-or-create queries without writing dead row versions, though its command tag counts returned rows rather than inserted ones.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-03"&gt;TLDR Dev · 2026-12-03 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.depesz.com/2026/12/02/missed-in-postgresql-19-add-support-for-insert-on-conflict-do-select/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-03T10:59:44+00:00</published>
+  </entry>
+  <entry>
+    <id>https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly</id>
+    <title>How to Tokenmaxx Correctly (4 minute read)</title>
+    <updated>2026-12-02T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Use coding agents to prototype more ideas, run ablations, and verify changes end to end. Give each experiment a hypothesis and a success criterion, then use the results to decide what to ship. On one enterprise agent project, running more experiments helped the team go from saturating its evals monthly to saturating them weekly.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://read.engineerscodex.com/p/how-to-tokenmaxx-correctly"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-02T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time</id>
+    <title>Type Errors Cost Our Coding Agents Under 1% of Their Time (22 minute read)</title>
+    <updated>2026-12-02T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;In Evil Martians' benchmark analysis across ten languages, agents solved about 65% of comparable tasks in both statically and dynamically typed languages. In separate Rails runs, Sorbet or RBS took up 20% to 28% of agent time without improving solve rates.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://evilmartians.com/chronicles/type-errors-cost-our-coding-agents-under-one-percent-of-their-time"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-02T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly</id>
+    <title>How I Fixed 55 Bugs in a Week by Making My Monorepo More Agent-Friendly (7 minute read)</title>
+    <updated>2026-12-02T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Reorganizing an Electron and React Native monorepo by feature gave coding agents clearer examples to follow, while lint rules enforced import boundaries. Writing component tests before applying lint fixes surfaced roughly 55 bugs, but the refactor also produced 145 merge conflicts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.devas.life/how-i-fixed-55-bugs-in-a-week-by-making-my-monorepo-more-agent-friendly/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-02T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem</id>
+    <title>The Cost of Misdiagnosing a Performance Problem (3 minute read)</title>
+    <updated>2026-12-02T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A Shopify agency hired an experienced engineer who built a subscription management app with more infrastructure than the project needed. The case shows how sharing the constraints behind a team's usual approach can help a new hire make better decisions earlier.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.modernleader.is/p/the-cost-of-misdiagnosing-a-performance-problem"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-02T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast</id>
+    <title>C++ Needs to Catch Up, and Fast (12 minute read)</title>
+    <updated>2026-12-02T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A C++ library maintainer chose Rust for a network-heavy developer platform because compatible libraries were readily available across operating systems. C++ needs a more cohesive package ecosystem, especially for async networking and application infrastructure.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.vinniefalco.com/p/c-needs-to-catch-up-and-fast"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-02T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bloomberg.github.io/js-blog/post/reintroducing-stricli</id>
+    <title>Reintroducing Stricli (3 minute read)</title>
+    <updated>2026-12-02T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Bloomberg's TypeScript CLI framework uses the same argument definitions for compile-time checks, runtime validation, and generated help. Dynamic imports load only the code needed for the selected command.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://bloomberg.github.io/js-blog/post/reintroducing-stricli"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-02T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.aboutamazon.com/amazon-ergo</id>
+    <title>Introducing Amazon Ergo (5 minute read)</title>
+    <updated>2026-12-02T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Amazon released an open-weight reasoning model for coding and long-running agent workflows, with 55 billion active parameters per token. The weights can be self-hosted, and Amazon reports more than 400 output tokens per second on Bedrock.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.aboutamazon.com/amazon-ergo"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-02T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://astral.sh/blog/ty-1.0</id>
+    <title>ty 1.0 (12 minute read)</title>
+    <updated>2026-12-02T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Astral's Rust-based Python type checker and language server now has built-in support for Pydantic, Django, pytest, and attrs. In Astral's benchmarks, ty had the fastest cold checks on 16 of 18 projects and the fastest editor diagnostics on 14 of 17.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://astral.sh/blog/ty-1.0"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-02T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.zachleat.com/web/npm-audit-report</id>
+    <title>Your Tools Are Hiding npm Audits From You (3 minute read)</title>
+    <updated>2026-12-02T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A fresh Next.js project showed zero findings in npm audit, while a separate audit of the 139 dependencies bundled by Next.js found three critical findings. The Prototype Pollution Report tracks bundled and declared dependencies to make framework audit results easier to compare.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.zachleat.com/web/npm-audit-report"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-02T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://gdb-engines.com/blog/how-neo4j-built-a-graph-database</id>
+    <title>How Neo4j Built a Graph Database in 20 Years and 10 Weeks (18 minute read)</title>
+    <updated>2026-12-02T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Neo4j built Relate, an experimental embedded graph database in Rust that fits in a single file and targets agent memory. The project's public development history shows how engineers used coding agents while coordinating changes to the database.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://gdb-engines.com/blog/how-neo4j-built-a-graph-database/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-02T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://isthatyou.github.io/posts/agent-teams</id>
+    <title>Test-Time Compute Scales Better with Parallel Agent Teams (8 minute read)</title>
+    <updated>2026-12-02T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A study compared independent agents with small teams whose members shared experiment results in a forum while working in separate environments. At equal agent counts and runtimes, multiple teams outperformed solo agents on 10 of 12 tasks with verifiable outcomes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://isthatyou.github.io/posts/agent-teams/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-02T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://stripe.dev/blog/stripe-integration-evals-methodology</id>
+    <title>Stripe Evals for Coding Agents (8 minute read)</title>
+    <updated>2026-12-02T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Across 69 Stripe integration scenarios, the average score of 78.1% translated to a 29.4% pass rate when every essential requirement had to be met.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/stripe-evals-measuring-real-world-coding-agent-performance" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://stripe.dev/blog/stripe-integration-evals-methodology"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/hieunc229/mailflare</id>
+    <title>Mailflare (GitHub Repo)</title>
+    <updated>2026-12-02T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Mailflare bundles custom-domain email, calendars, file storage, and booking in a self-hosted workspace that runs on Cloudflare, Docker, or Vercel.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/hieunc229/mailflare"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/micromatch/picomatch</id>
+    <title>Picomatch (GitHub Repo)</title>
+    <updated>2026-12-02T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Picomatch matches Bash-style globs in JavaScript without dependencies and supports brace patterns, extglobs, and POSIX character classes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/micromatch/picomatch"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads</id>
+    <title>Amazon S3 Can Read Parts of In-Progress Multipart Uploads (2 minute read)</title>
+    <updated>2026-12-02T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Applications can read individual uploaded parts before a multipart upload completes, letting consumers begin processing while the rest of the object is still uploading.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-02"&gt;TLDR Dev · 2026-12-02 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-supports-reading-parts-multipart-uploads/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-02T10:59:46+00:00</published>
+  </entry>
   <entry>
     <id>https://kudmitry.com/articles/self-hosted-software-development-factory</id>
     <title>Self-hosted software development factory (15 minute read)</title>
@@ -1379,175 +1699,5 @@
     <category term="TLDR Dev"/>
     <category term="Quick Links"/>
     <published>2026-11-19T10:59:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://playfulprogramming.com/posts/writable-derived-state</id>
-    <title>Writable Derived State: Stop Synchronizing State (4 minute read)</title>
-    <updated>2026-11-18T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Copying server data into React state with an effect can overwrite unsaved edits whenever a refetch completes. Keep user edits in separate nullable state and fall back to server data only when no edit exists, a pattern that also works with TanStack Query.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://playfulprogramming.com/posts/writable-derived-state"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-18T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Nov/17/datasette-lite</id>
-    <title>Running Datasette in the Browser with Service Workers and Pyodide (6 minute read)</title>
-    <updated>2026-11-18T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A rewrite of Datasette Lite uses service workers to serve the Python application's HTML, JavaScript, and CSS entirely in the browser. URL parameters select databases, plugins, Datasette revisions, and SQLite versions, making it possible to share bug reproductions and feature demos without hosting a server.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://simonwillison.net/2026/Nov/17/datasette-lite"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-18T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams</id>
-    <title>Should You Actually Add AI to That? (15 minute read)</title>
-    <updated>2026-11-18T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;An AI feature should return more value through reduced effort, fewer errors, or greater consistency than users spend adapting to and verifying it. A four-question audit checks total effort, performance against the existing method, whether users can catch errors, and whether they retain that judgment after prolonged use.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://smashingmagazine.com/2026/11/should-you-add-ai-audit-product-teams/"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-18T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://x.com/addyosmani/status/2122590683055993308?a=S5WdDueZTW6NMfT57qc&amp;s=46</id>
-    <title>How the Claude Code Team Thinks About Verification (9 minute read)</title>
-    <updated>2026-11-18T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The Claude Code team treats verification as running the changed system and collecting evidence, with end-to-end, property, and differential tests providing complementary checks. Its workflow keeps review rules outside the change being judged, runs cheap checks before shared CI, and turns recurring failures into rules evaluated against past incidents and stable changes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://x.com/addyosmani/status/2122590683055993308?a=S5WdDueZTW6NMfT57qc&amp;s=46"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-18T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://newsletter.posthog.com/p/decision-models</id>
-    <title>Not Everything Needs an LLM (7 minute read)</title>
-    <updated>2026-11-18T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;PostHog uses decision models to gate expensive LLM calls, route requests, and rerank search results with explicit probability scores. Its personal-information checks let 98.7% of session summaries skip a rewriting call, but thresholds need calibration for each task and model because false positives and false negatives carry different costs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://newsletter.posthog.com/p/decision-models"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-18T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://naildrivin5.com/blog/2026/11/11/how-can-you-be-responsible-for-code-you-don-t-understand.html</id>
-    <title>How Can You Be Responsible for Code You Don't Understand? (5 minute read)</title>
-    <updated>2026-11-18T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Teams delegating all coding and review to AI gradually lose the familiarity and skills needed to maintain that code themselves. Treat accountability as responsibility for measurable system outcomes. Reversing an AI mandate will not instantly restore those skills.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://naildrivin5.com/blog/2026/11/11/how-can-you-be-responsible-for-code-you-don-t-understand.html"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-18T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://itsmeduncan.com/2026/11/17/only-the-human-merges</id>
-    <title>Only the Human Merges (4 minute read)</title>
-    <updated>2026-11-18T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Written instructions failed to stop agents from adding comments or merging changes, while server-enforced permissions stopped unauthorized merges. The workflow reserves prioritization, acceptance, and final decisions for a person, with agent reviews providing evidence rather than approval.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://itsmeduncan.com/2026/11/17/only-the-human-merges"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-18T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-18T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-18T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://vercel.com/blog/eve-is-now-generally-available</id>
-    <title>Introducing eve 1.0 (10 minute read)</title>
-    <updated>2026-11-18T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;eve is an open-source framework for durable agents with configurable models, tools, approvals, and memory. Its 1.0 release adds multiplayer sessions, broader framework integrations, and OpenTelemetry traces, with Workflow-based checkpointing allowing interrupted work to resume.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://vercel.com/blog/eve-is-now-generally-available"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-18T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.solidjs.com/blog/solid-2-0-the-long-hold</id>
-    <title>Solid 2.0: The Long Hold (8 minute read)</title>
-    <updated>2026-11-18T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Solid 2.0 brings promises and async iterators into its reactive graph, with server functions supporting request-response calls and persistent streams. Development diagnostics report reactive mistakes with stable codes, source locations, and repair guidance, helping people and coding agents detect problems that otherwise look like working applications.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.solidjs.com/blog/solid-2-0-the-long-hold/"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-18T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://alloyhtml.com/</id>
-    <title>Alloy CSS (Website)</title>
-    <updated>2026-11-18T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Alloy provides a stylesheet for server-rendered HTML, including dialogs, menus, drawers, tabs, and toasts that work with JavaScript disabled. It uses native browser features, needs no build step, and includes a checker that flags classes outside its defined vocabulary.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://alloyhtml.com/"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-18T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://developer.chrome.com/blog/modern-web-guidance-v1</id>
-    <title>Modern Web Guidance 1.0 (9 minute read)</title>
-    <updated>2026-11-18T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Modern Web Guidance supplies coding agents with expert-reviewed web practices and browser compatibility data, covering gaps in accessibility, performance, security, and user experience. Version 1.0 adds a codebase modernization workflow and public evaluations, with Firefox and Edge joining Chrome in supporting the project.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://developer.chrome.com/blog/modern-web-guidance-v1"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-18T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://pietromiotti.com/latest/maya-site</id>
-    <title>My AI Agents (Re)discovered a Maya Site in 72 Hours (5 minute read)</title>
-    <updated>2026-11-18T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A group of 48 agents inspected images derived from public NASA lidar data and flagged a Maya site missing from Mexico's official register. A later literature check showed archaeologists had already mapped it in 2025, making this a rediscovery and exposing a gap in the agents' research.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://pietromiotti.com/latest/maya-site/"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-18T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://browser.engineering/</id>
-    <title>Web Browser Engineering (Website)</title>
-    <updated>2026-11-18T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This free online book builds a browser in a few thousand lines of Python, progressing from HTTP and layout to JavaScript, compositing, accessibility, and security.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://browser.engineering/"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.jquery.com/2026/11/17/jquery-4-1-0-and-3-8-0-released-passing-the-torch</id>
-    <title>jQuery 4.1.0 and 3.8.0 Released (6 minute read)</title>
-    <updated>2026-11-18T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;jQuery 4.1.0 adds form-associated custom element serialization and linear-time duplicate removal, while 3.8.0 is the final planned feature release before the 3.x branch moves to critical fixes only.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.jquery.com/2026/11/17/jquery-4-1-0-and-3-8-0-released-passing-the-torch"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://oxc.rs/blog/2026-11-17-faster-type-aware-linting-with-tsrs</id>
-    <title>Faster Type-Aware Linting with tsrs (2 minute read)</title>
-    <updated>2026-11-18T10:59:45+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Oxlint's new tsrs backend shares TypeScript analysis between typechecking and type-aware linting.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://oxc.rs/blog/2026-11-17-faster-type-aware-linting-with-tsrs"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://x.com/GergelyOrosz/status/2122428797647769970</id>
-    <title>Inside Microsoft's Outage: A Latent Bug, Not AI-Written Code (2 minute read)</title>
-    <updated>2026-11-18T10:59:44+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;An account based on a Microsoft incident-team conversation attributes the outage to a months-old, human-written Windows change that saturated machines.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-18"&gt;TLDR Dev · 2026-11-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://x.com/GergelyOrosz/status/2122428797647769970"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-18T10:59:44+00:00</published>
   </entry>
 </feed>
