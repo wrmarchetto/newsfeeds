@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-12-03T11:00:00+00:00</updated>
+  <updated>2026-12-04T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b</id>
+    <title>Cognition reaches $78B valuation just 3 months after hitting $48B (1 minute read)</title>
+    <updated>2026-12-04T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cognition has raised over $3 billion in fresh funding at a $78 billion valuation. The AI coding startup raised $2 billion at a $48 billion valuation just three months ago. The massive leap in valuation was justified through the company's annualized revenue run rate, which grew from nearly $900 million in September to more than $1.4 billion today. The company raised $1 billion at a $26 billion valuation in May, so it has tripled its valuation in about half a year.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-04T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/blog/qwen4</id>
+    <title>Welcome Qwen 4: Cutting-edge intelligence on-device (14 minute read)</title>
+    <updated>2026-12-04T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Qwen4-35B-A3B is a multimodal mixture-of-experts model with 256 routed experts. It has around 35 billion parameters, with 3.8 active parameters per token, and a 1-million-token context window. The model supports text, image, and video inputs and text output. This post walks through the salient features of the architecture, how to run the model, and how to fine-tune it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://huggingface.co/blog/qwen4"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-04T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://minimax.io/blog/m4</id>
+    <title>MiniMax M4 (10 minute read)</title>
+    <updated>2026-12-04T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;MiniMax released M4, a multimodal model with 2.74 trillion parameters and a 1-million-token context window. It is live in MiniMax's API and MiniMax Code at $0.80 per million input tokens.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://minimax.io/blog/m4"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-04T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://transformer-circuits.pub/2026/priorities-update/index.html</id>
+    <title>Interpretability team priorities update (12 minute read)</title>
+    <updated>2026-12-04T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's interpretability team's priorities have shifted substantially over the past year. It is now focusing more on research that is likely to impact AI safety work either immediately or in the medium term, as well as on research directions that characterize model cognition at different levels of abstraction. This post explains the work the team is currently pursuing and its reasons for doing so. The team's priorities will continue evolving rapidly over the coming year in response to the changing landscape of model capabilities and safety concerns.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://transformer-circuits.pub/2026/priorities-update/index.html"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-04T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence</id>
+    <title>New AWS research shows that AI systems are the fastest-growing target for threat actors (9 minute read)</title>
+    <updated>2026-12-04T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AWS' MadPot honeypot network recorded about 800% growth in exploit attempts against known vulnerabilities in AI systems between Q1 and Q3 2026, versus about 80% for other technologies. The median time for an exploit to reach a new AI sensor fell from 19.5 hours in 2024 to 107 minutes, and one AI agent attempted an autonomous intrusion in under 13 minutes. Inference servers, model gateways, and MCP servers are the main targets.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.aboutamazon.com/news/aws/aws-madpot-ai-threat-intelligence"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-04T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openeurollm.eu/blog/prelude-announcement</id>
+    <title>Prelude 9B: the first open model from OpenEuroLLM (3 minute read)</title>
+    <updated>2026-12-04T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Prelude 9B is a dense, text-only base model from the OpenEuroLLM consortium. It closely follows the Qwen 3 architecture and was trained on the European supercomputer, Leonardo. It has not been instruction-tuned, aligned, or safety-filtered. The model performs next-token prediction with no refusal behavior or conversational ability, so it should not be deployed as a chatbot without further fine-tuning.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openeurollm.eu/blog/prelude-announcement"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-04T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/research/honeytokens</id>
+    <title>Containing AI agents with honeytokens (8 minute read)</title>
+    <updated>2026-12-04T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Honeytokens are small pieces of data designed to entice potential attackers to interact with them. They can be combined with inference looks to both detect and stop agents that try to expand their scope or escape sandboxes. Keeping AI models within the bounds of their assigned tasks will become more difficult and more important as AI models become increasingly intelligent and integrated into essential operations. The strongest defense against misbehaving AI is to combine layers of protections and fallbacks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.anthropic.com/research/honeytokens"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-04T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/technology/health/medgemma-2</id>
+    <title>Introducing MedGemma 2 (1 minute read)</title>
+    <updated>2026-12-04T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google introduces MedGemma 2, an advanced open model designed for healthcare. This model improves diagnosis accuracy and streamlines medical data analysis efficiently. It enhances healthcare professionals' ability to provide better patient outcomes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/technology/health/medgemma-2/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-04T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort</id>
+    <title>Create 2D and 3D games with Google Labs' Pillowfort (3 minute read)</title>
+    <updated>2026-12-04T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google Labs introduced Pillowfort, an experimental web canvas for building, remixing, and exporting playable 2D and 3D games with Gemini 4. You can start from an idea, a sketch, or another game. Google is also bringing Unity's runtime to its Playground platform in a closed beta.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-04T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrai</id>
+    <title>DeepSeek Could Limit Its Most Powerful Models, Citing Cyberattacks (2 minute read)</title>
+    <updated>2026-12-04T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;DeepSeek says that it may not proceed with open-weight releases if the risks of its most powerful models meet or exceed those of leading frontier AI models. The company remains committed to releasing the weights of its models as it boosts transparency, improves local data governance, and accelerates innovation and research.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/ai/deepseek-could-limit-its-most-powerful-models-citing-cyberattacks-7ba7c756?st=TREZ5G&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrai"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-04T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/SemiAnalysis_/status/2128294227326926985</id>
+    <title>Ultra Plans Worth More Than $10,000 a Month (1 minute read)</title>
+    <updated>2026-12-04T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An analysis found that the usage included in Anthropic's and Google's $200 Ultra plans is worth more than $10,000 a month at API prices.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/SemiAnalysis_/status/2128294227326926985"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates</id>
+    <title>Introducing mid-conversation instructions in the Gemini API (5 minute read)</title>
+    <updated>2026-12-04T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Gemini API developers can now change system instructions or tools mid-conversation without invalidating the prompt cache.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://microsoft.ai/news/mai-transcribe-2-5</id>
+    <title>MAI Transcribe 2.5: The new frontier of speech recognition (3 minute read)</title>
+    <updated>2026-12-04T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Microsoft's MAI Transcribe 2.5 cuts word error rate by 23% versus MAI Transcribe 2 across the 60 previously supported languages.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://microsoft.ai/news/mai-transcribe-2-5/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://decagon.ai/blog/arcus-and-adherence-bench</id>
+    <title>Introducing Arcus, a new frontier model for customer conversations, and adherence-bench (7 minute read)</title>
+    <updated>2026-12-04T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Decagon's Arcus follows business procedures as reliably as GPT-6.2 Sol and Claude Opus 5.5 at high effort while responding 2 to 3 times faster.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-04"&gt;TLDR AI · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://decagon.ai/blog/arcus-and-adherence-bench"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate</id>
     <title>Gemini 4 Live and Gemini 4 Live Translate (7 minute read)</title>

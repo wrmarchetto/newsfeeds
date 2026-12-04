@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-03T11:00:00+00:00</updated>
+  <updated>2026-12-04T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,156 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://developer.chrome.com/blog/mwg-with-internal-component</id>
+    <title>How note inc. Boosted Modern Web Guideline Adherence from 61% to 94% Using Modern Web Guidance (8 minute read)</title>
+    <updated>2026-12-04T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;note inc.'s coding agents kept writing custom JavaScript for UI patterns and skipped the in-house component library. In a 180-run test, Modern Web Guidance raised one agent's adherence from about 61% to 94%, and AGENTS.md now ranks in-house components above native browser features.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://developer.chrome.com/blog/mwg-with-internal-component"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-04T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://hackernoon.com/i-built-a-react-tool-to-trace-where-a-464-ms-click-spent-its-time</id>
+    <title>I Built a React Tool to Trace Where a 464 ms Click Spent Its Time (13 minute read)</title>
+    <updated>2026-12-04T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;INP flags slow clicks but not whether a handler, a React render, or layout work caused them. react-inp-blame joins browser timing with React commit data to name a likely culprit, though its early accuracy on real apps means its results are leads, not verdicts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://hackernoon.com/i-built-a-react-tool-to-trace-where-a-464-ms-click-spent-its-time"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-04T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/nestjs/finding-a-memory-leak-in-a-nestjs-app-in-production-48km</id>
+    <title>Finding a Memory Leak in a NestJS App in Production (16 minute read)</title>
+    <updated>2026-12-04T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Restarting Node services that run out of memory hides leaks instead of fixing them. This guide shows how to confirm a leak from heap trends, covers common NestJS causes like growing singleton caches and unended subscriptions, and traces the source with heap snapshots.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://dev.to/nestjs/finding-a-memory-leak-in-a-nestjs-app-in-production-48km"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-04T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://drawsolve.com/blog/building-with-ai</id>
+    <title>5 Months Building With AI: Both the Doomers &amp; Hype Crowd Are Wrong (8 minute read)</title>
+    <updated>2026-12-04T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A veteran product design engineer wrote over 300,000 lines of code with agents in five months. Agents handled routine work like login and payments but needed constant steering on core logic, leaving him only the hard decisions.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://drawsolve.com/blog/building-with-ai"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-04T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://videojs.org/blog/closing-external-pull-requests</id>
+    <title>Why We're Closing Pull Requests on Video.js (3 minute read)</title>
+    <updated>2026-12-04T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nearly every outside pull request to Video.js 10 was AI-written, and reviewers often couldn't tell what the agent had been asked to do. The team now only merges code from its own people and agents, and asks contributors to file issues instead.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://videojs.org/blog/closing-external-pull-requests"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-04T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/yalcinwebb/status/2128398561649783001</id>
+    <title>Stop Putting PNGs of Your Product on Your Landing Page (5 minute read)</title>
+    <updated>2026-12-04T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Product screenshots become unreadable on phones, so this team rebuilt its dashboard mockup in responsive HTML and CSS. The roughly 4 KB mockup stays sharp at any size, and Claude cut an estimated 4 to 5 hours of work to 10 to 15 minutes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/yalcinwebb/status/2128398561649783001"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-04T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects</id>
+    <title>Self-Host Workers and Durable Objects with workerd Clustering (3 minute read)</title>
+    <updated>2026-12-04T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Multiple workerd instances can now form an experimental cluster on your own infrastructure, backed by a shared R2, S3, or GCS bucket. Durable Object data lives in the bucket, and workerd now reads wrangler.json directly.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://developers.cloudflare.com/changelog/post/2026-12-03-workerd-self-hosted-durable-objects"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-04T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tanstack.com/blog/introducing-tanstack-oracles</id>
+    <title>Introducing TanStack Oracles (15 minute read)</title>
+    <updated>2026-12-04T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;TanStack Oracles lets developers define how software should behave and has coding agents test real implementations against it. Its author says it found bugs in every one of the 100+ repositories he tried, including popular npm packages.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tanstack.com/blog/introducing-tanstack-oracles"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-04T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arktype.io/docs/blog/3.0</id>
+    <title>Announcing ArkType 3.0 (10 minute read)</title>
+    <updated>2026-12-04T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;ArkType 3.0 can precompile each schema into a standalone validator without changing your definitions. In the project's benchmark, it beat Zod 4 in all 32 scenarios by a median of 15x, and an agent skill handles Zod migrations.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arktype.io/docs/blog/3.0"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-04T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1</id>
+    <title>The Pulse: Is Amazon's Writing Culture Collapsing Because of AI? (5 minute read)</title>
+    <updated>2026-12-04T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A former Amazon principal engineer says the company's six-page decision documents are increasingly written and read by AI. He warns this means sloppier decisions, less trust, and outsourced thinking.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://newsletter.pragmaticengineer.com/p/the-pulse-is-amazons-writing-culture-2c1"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-04T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.cloudflare.com/project-quantum-leap</id>
+    <title>Cloudflare Will Be Fully Post-Quantum in 2027 (6 minute read)</title>
+    <updated>2026-12-04T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cloudflare pulled its full post-quantum target forward from 2029 to 2027, citing AI-accelerated research and a new joint statement from the NSA and other agencies. 73% of browser connections to Cloudflare already use post-quantum encryption.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.cloudflare.com/project-quantum-leap/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-04T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://alvaromontoro.com/blog/68118/system-colors-in-css</id>
+    <title>System Colors in CSS (6 minute read)</title>
+    <updated>2026-12-04T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A refresher on CSS system color keywords, why they matter for forced colors and dark mode, and how their values differ across browsers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://alvaromontoro.com/blog/68118/system-colors-in-css"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/croffasia/itsaplan</id>
+    <title>It's a Plan (GitHub Repo)</title>
+    <updated>2026-12-04T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A self-hosted, open-source Linear alternative where AI agents can pick up issues like teammates.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/croffasia/itsaplan"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/datadog-labs/ephyra</id>
+    <title>Ephyra (GitHub Repo)</title>
+    <updated>2026-12-04T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Datadog's experimental Rust property-based testing library has agents optimize test generators for coverage and reportedly found 70+ bugs in SQLite.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/datadog-labs/ephyra"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/NYLLON-SOFTWARE/SignuDoc</id>
+    <title>SignuDoc (GitHub Repo)</title>
+    <updated>2026-12-04T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An MIT-licensed e-signature app you deploy to your own Vercel account to send, sign, and seal PDFs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-04"&gt;TLDR Dev · 2026-12-04 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/NYLLON-SOFTWARE/SignuDoc"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-04T10:59:46+00:00</published>
+  </entry>
   <entry>
     <id>https://www.databricks.com/blog/how-we-ship-terabyte-llm-models-50x-faster</id>
     <title>How We Ship Terabyte LLM Models 50x Faster (7 minute read)</title>
