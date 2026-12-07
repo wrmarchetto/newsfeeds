@@ -20,6 +20,7 @@
   "ai/2026-12-02": "2026-12-03T12:38:48+00:00",
   "ai/2026-12-03": "2026-12-04T08:38:40+00:00",
   "ai/2026-12-04": "2026-12-04T19:08:09+00:00",
+  "ai/2026-12-07": "2026-12-07T23:50:45+00:00",
   "dev/2026-11-09": "2026-11-09T20:46:24+00:00",
   "dev/2026-11-10": "2026-11-10T17:53:20+00:00",
   "dev/2026-11-11": "2026-11-11T17:54:42+00:00",
@@ -40,6 +41,7 @@
   "dev/2026-12-02": "2026-12-03T12:38:44+00:00",
   "dev/2026-12-03": "2026-12-03T12:38:46+00:00",
   "dev/2026-12-04": "2026-12-04T19:08:06+00:00",
+  "dev/2026-12-07": "2026-12-07T23:50:42+00:00",
   "hardware/2026-11-09": "2026-11-09T20:46:29+00:00",
   "hardware/2026-11-11": "2026-11-11T17:54:47+00:00",
   "hardware/2026-11-13": "2026-11-13T17:45:47+00:00",
@@ -52,6 +54,7 @@
   "hardware/2026-11-30": "2026-11-30T23:25:58+00:00",
   "hardware/2026-12-02": "2026-12-03T12:38:50+00:00",
   "hardware/2026-12-04": "2026-12-04T19:08:11+00:00",
+  "hardware/2026-12-07": "2026-12-07T23:50:47+00:00",
   "tech/2026-11-09": "2026-11-09T20:46:22+00:00",
   "tech/2026-11-10": "2026-11-10T17:53:17+00:00",
   "tech/2026-11-11": "2026-11-11T17:54:39+00:00",
@@ -71,7 +74,8 @@
   "tech/2026-12-01": "2026-12-02T08:00:35+00:00",
   "tech/2026-12-02": "2026-12-03T12:38:41+00:00",
   "tech/2026-12-03": "2026-12-03T12:38:42+00:00",
-  "tech/2026-12-04": "2026-12-04T19:08:04+00:00"
+  "tech/2026-12-04": "2026-12-04T19:08:04+00:00",
+  "tech/2026-12-07": "2026-12-07T23:50:40+00:00"
  },
  "items": [
   {
@@ -5253,6 +5257,586 @@
    "summary_html": "<div class=\"newsletter-html\">Running quantum error correction decoding on NVIDIA Groq 3 LPX systems makes it up to 5x more accurate and nearly 14x faster.</div>",
    "title": "Nvidia and Groq make quantum ECC breakthrough (2 minute read)",
    "url": "https://blogs.nvidia.com/blog/us-quantum-groq-3-lpx-error-correction/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTU5NywiZXhwIjoxNzk3MjA0Mzk3LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.K-OlrfnMOI-MfSkcW0QaqqQBKnqzXMGU57PsNQcLB-M&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-07",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Apple needs to reinvent its core software platform for AI. However, doing so could come at an enormous short-term financial cost and alienate some loyal users. Failing to cannibalize its own business would undoubtedly come at an even greater cost over the long term. Apple is at risk of being obsolete like so many companies before it.</div>",
+   "title": "Apple Needs to Reinvent iOS for AI, Not Replace the iPhone (20 minute read)",
+   "url": "https://www.bloomberg.com/news/newsletters/2026-12-06/apple-discusses-ai-agent-app-store-exploring-leather-like-techwoven-replacement?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTU5NywiZXhwIjoxNzk3MjA0Mzk3LCJhcnRpY2xlSWQiOiJUUE1QTzFUM0JaTFowMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.K-OlrfnMOI-MfSkcW0QaqqQBKnqzXMGU57PsNQcLB-M&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTYwNSwiZXhwIjoxNzk3MjA0NDA1LCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.NjAXkaNcgJl46A9Xo8zBYt0qQrcFzj4U0WHwmXxRMno&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-07",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI is pushing staff to prioritize efforts that grow revenue in the near term rather than increasing its user base. The company is shifting away from centering user numbers as its most important metric in the lead-up to the IPO. It will instead use 'time-discounted revenue', a metric that typically references the present value of future revenue. The strategy shift hints at heightened pressure for OpenAI to boost sales momentum amid fierce competition.</div>",
+   "title": "OpenAI Tells Staff to Target Revenue as \u2018North Star' Before IPO (6 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-tells-staff-to-target-revenue-as-north-star-before-ipo?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjU5OTYwNSwiZXhwIjoxNzk3MjA0NDA1LCJhcnRpY2xlSWQiOiJUUEhYQ0JSMjRVODMwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.NjAXkaNcgJl46A9Xo8zBYt0qQrcFzj4U0WHwmXxRMno&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography",
+   "issue_date": "2026-12-07",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">AI will figure out problems in ways we didn't anticipate, and it will develop capabilities we did not expect. The NSA recently issued an advisory urging everyone to migrate to post-quantum cryptography. These warnings were triggered by non-public advancements found by both OpenAI and Anthropic. The coverage appears to be overblown, and currently deployed algorithms have not yet been 'cracked'.</div>",
+   "title": "AI Makes Breakthroughs in Cryptography (47 minute read)",
+   "url": "https://thezvi.substack.com/p/ai-makes-breakthroughs-in-cryptography"
+  },
+  {
+   "edition": "tech",
+   "id": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false",
+   "issue_date": "2026-12-07",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI has released a paper that apparently proves that the smooth four-dimensional Poincar\u00e9 conjecture is false. The Poincar\u00e9 conjecture concerns spaces that locally look like ordinary three-dimensional Euclidean space but which are finite in extent. In 1982, it was proved in four dimensions, opening up the possibility that there is a smooth four-manifold homeomorphic to the four-sphere which is not diffeomorphic to the four-sphere. OpenAI released two proofs, but only a Lean proof for one of the routes.</div>",
+   "title": "The smooth 4d Poincar\u00e9 conjecture is apparently false! (2 minute read)",
+   "url": "https://kim-em.github.io/blog/2026-12-5-the-smooth-4d-poincar-conjecture-is-apparently-false/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+   "issue_date": "2026-12-07",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">The first beta of Android 18 is now available, kicking off the new biweekly Android 18 Beta release cycle. The release extends the memory management foundation built across Android 17 and introduces per-process soft memory limits for background services. Other highlights include new capabilities in Photo Picker, new system I/O APIs, a lock-free MessageQueue for all apps, default time-based garbage collection and verification updates in the Android Runtime, and continued refinements for desktop windowing and adaptive form factors.</div>",
+   "title": "The first beta of Android 18 (13 minute read)",
+   "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.michalprzadka.com/blog/factory-worker",
+   "issue_date": "2026-12-07",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Building software factories is probably the last place where developers will work as traditional knowledge workers. Intelligent machines will replace everything else. As model capabilities grow, the cost of putting together bigger jobs, bigger projects, and more agents will keep growing. This post presents a structure for a software factory put together by a practitioner who has poured billions of tokens into experiments.</div>",
+   "title": "I Am a Factory Worker Now (11 minute read)",
+   "url": "https://www.michalprzadka.com/blog/factory-worker"
+  },
+  {
+   "edition": "tech",
+   "id": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor",
+   "issue_date": "2026-12-07",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Good writing isn't just some lucky accident - most great text you have read was carefully labored over. It's insulting to those craftspeople to suggest that they didn't work hard for it. The vast majority of excellent writers work hard for years to refine their processes. This post presents tools and workflows for using AI as a partner in writing.</div>",
+   "title": "The slop machine is a great editor (8 minute read)",
+   "url": "https://felixrieseberg.com/the-slop-machine-is-a-great-editor/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://snscratchpad.com/posts/two-frontiers-of-intelligence",
+   "issue_date": "2026-12-07",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">The race on the frontier of economic utility, or the cost-to-outcome frontier, is now just beginning. This is where the real work happens to ensure broad diffusion of the benefits of the technology. Intelligence is an input to economic growth, not a measure of it. Advancing the frontiers of intelligence without working out what we can achieve with it and at what cost is like building a railroad to nowhere.</div>",
+   "title": "The Two Frontiers of Intelligence (10 minute read)",
+   "url": "https://snscratchpad.com/posts/two-frontiers-of-intelligence/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.potluria.com/blog/local-models-are-good-enough-now",
+   "issue_date": "2026-12-07",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The quantized versions of Inkling 2 Mini and Qwen3.8-27B both run on a 24GB graphics card, support image/vision input, and can fit an 8-bit quantized kv-cache.</div>",
+   "title": "Local models are good enough now (4 minute read)",
+   "url": "https://www.potluria.com/blog/local-models-are-good-enough-now"
+  },
+  {
+   "edition": "tech",
+   "id": "https://lethain.com/security-strategy",
+   "issue_date": "2026-12-07",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">This post presents an effective combination of policy and operations to address the current security circumstances.</div>",
+   "title": "Approaching security as risks accelerate (13 minute read)",
+   "url": "https://lethain.com/security-strategy/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://danicat.dev/posts/the-death-and-rebirth-of-mcp",
+   "issue_date": "2026-12-07",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">MCP Apps enables new forms of developer experience alongside coding agents, while Skills over MCP solves skill distribution for enterprises.</div>",
+   "title": "The Death and Rebirth of MCP (8 minute read)",
+   "url": "https://danicat.dev/posts/the-death-and-rebirth-of-mcp/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march",
+   "issue_date": "2026-12-07",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Chrome will stop trusting Certification Authority keys using the popular ECDSA P-256 on March 15.</div>",
+   "title": "Chrome will stop trusting popular HTTPS certificates in March (2 minute read)",
+   "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-07",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Conduct by CEO Jensen Huang and another executive means that past audit reports can't be relied upon.</div>",
+   "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls (7 minute read)",
+   "url": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645?st=kA9Aet&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "issue_date": "2026-12-07",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Delete design choices that don't have a reason, and build tools that get out of the way.</div>",
+   "title": "LLM UI Smells & How to Avoid Them (6 minute read)",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+  },
+  {
+   "edition": "dev",
+   "id": "https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp",
+   "issue_date": "2026-12-07",
+   "position": 0,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Chrome's experimental WebMCP lets a page register tools that agents can call directly, but across 110 local trials on Chrome 158 those calls produced zero Event Timing entries, even when they created long frames of about 200 ms. A real click that landed during 260 ms of tool work still showed a 248 ms INP, yet the slowest script was only named TimerHandler:setTimeout, with no link back to the tool that scheduled it. The author asks browsers to expose that link so real user monitoring can tell agent work from human clicks.</div>",
+   "title": "Event Timing saw a 208 ms click. WebMCP left zero entries (9 minute read)",
+   "url": "https://calendar.perfplanet.com/2026/event-timing-208-ms-click-webmcp"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.bengubler.com/posts/2026-12-05-react-fiber-architecture",
+   "issue_date": "2026-12-07",
+   "position": 1,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Each React update moves through trigger, render, and commit phases: render builds a work-in-progress fiber tree depth-first, and commit applies the result to the DOM synchronously. Fiber's key addition is interruptible rendering, so React can pause, resume, or discard a render when higher-priority work arrives. The post also explains how lanes and a base queue replay skipped updates so the final state still follows the order they were dispatched.</div>",
+   "title": "How React Fiber Works (5 minute read)",
+   "url": "https://www.bengubler.com/posts/2026-12-05-react-fiber-architecture"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests",
+   "issue_date": "2026-12-07",
+   "position": 2,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">In long, multi-session coding tasks, Claude Code can lose track of requirements, claim success without running tests, or hand off poorly, as with a localization migration that leaves hardcoded strings behind. The article lays out a seven-layer setup: a saved plan, project rules, formatting and edit-guard hooks, a milestone check table, a stop hook that feeds failures back, a verifier subagent, and human acceptance. In the author's unverified single comparison against plan mode, the harness left no untranslated routes but took about 6.5 hours versus 4 and roughly 9 million tokens versus 5 million, so it suits repetitive, cross-file changes more than small tasks.</div>",
+   "title": "How to build a Claude Code harness with hooks and tests (24 minute read)",
+   "url": "https://blog.logrocket.com/build-claude-code-harness-hooks-and-tests/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://flaviocopes.com/framework-agent-skills",
+   "issue_date": "2026-12-07",
+   "position": 3,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Flavio Copes says coding agents still write outdated Astro 4 and 5 habits in Astro 7 apps, because a docs website does not stop them. Laravel Go and Laravel Rust ship agent skills and version-matched docs in every new app, and in his test, the agent with the skills read the bundled docs through a helper script while the one without them ignored all 69 guides and grepped raw source instead. He argues bundled docs only help when a skill points at them, and wants Astro to ship skills next.</div>",
+   "title": "Every framework should ship agent skills (10 minute read)",
+   "url": "https://flaviocopes.com/framework-agent-skills"
+  },
+  {
+   "edition": "dev",
+   "id": "https://writing.mariusz.cc/design-systems-as-infrastructure",
+   "issue_date": "2026-12-07",
+   "position": 4,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Coding agents fill anything a design system leaves vague with whatever is in their training data, which causes experience drift for users. The author argues design systems now have to act as infrastructure: make implicit decisions explicit and searchable, expose them through CLI or MCP tools, and score output with linters and verification skills before a human reviews it.</div>",
+   "title": "Design systems as infrastructure (3 minute read)",
+   "url": "https://writing.mariusz.cc/design-systems-as-infrastructure"
+  },
+  {
+   "edition": "dev",
+   "id": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+   "issue_date": "2026-12-07",
+   "position": 5,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">This guide argues that LLM-built interfaces drift toward the statistical average of tutorial-era design, adding purple gradients, glassmorphism, pulsing badges, and monospace eyebrows that serve no purpose. It catalogs eight smells, including context leaking into copy, fake telemetry, nested cards, and emoji decoration, and ends with a quick checklist. Its test for any flourish is whether it communicates state or guides attention. If not, cut it.</div>",
+   "title": "LLM UI Smells and How to Avoid Them (6 minute read)",
+   "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb"
+  },
+  {
+   "edition": "dev",
+   "id": "https://appwrite.io/blog/post/announcing-tablesdb-joins-and-aggregations",
+   "issue_date": "2026-12-07",
+   "position": 6,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Appwrite's TablesDB now supports joins and server-side aggregations. Query.join() and its left, right, full outer, and cross variants read rows from up to 8 more tables in one request, while count, sum, avg, min, max, groupBy, and having are computed in the database. Every SDK also gets a query builder, and all of these follow the permissions you already set.</div>",
+   "title": "Announcing joins and aggregations in TablesDB (12 minute read)",
+   "url": "https://appwrite.io/blog/post/announcing-tablesdb-joins-and-aggregations"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.emberjs.com/ember-released-7-4",
+   "issue_date": "2026-12-07",
+   "position": 7,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Ember 7.4 is an LTS candidate with no new features or deprecations. It raises the minimum supported browsers for the first time since 6.0 (Firefox 121, Edge 149, and Safari 16.6) and fixes six bugs, three of them in renderComponent. Rendering is about 4% faster in Ember's own benchmark, because Glimmer's internal objects now carry their teardown metadata directly instead of in a WeakMap.</div>",
+   "title": "Ember 7.4 Released (5 minute read)",
+   "url": "https://blog.emberjs.com/ember-released-7-4"
+  },
+  {
+   "edition": "dev",
+   "id": "https://threadreaderapp.com/thread/2129132962159427721.html",
+   "issue_date": "2026-12-07",
+   "position": 8,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">VoidZero's Void now has Workflows, which define multi-step actions in an app that run as durable background jobs. They come with typed inputs and automatic bindings, and each step can retry or sleep independently.</div>",
+   "title": "Void adds Workflows (1 minute read)",
+   "url": "https://threadreaderapp.com/thread/2129132962159427721.html"
+  },
+  {
+   "edition": "dev",
+   "id": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection",
+   "issue_date": "2026-12-07",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Users of public-facing agents can run up costs by demanding huge outputs, repeatedly reworking the agent's own answers, or looping forever, while per-user token caps also penalize legitimate heavy users like attorneys reviewing documents. Google's Token Misuse detector, in private preview, screens sessions cheaply with statistics and then has Gemini review suspicious ones, flagging behavior rather than totals. In a simulated test, recall on abusive sessions rose from 29% to 76% and precision from 94% to 98%, with no false positives on honest power users, though it was tuned only on document-review workloads.</div>",
+   "title": "Catch token misuse with Agent Anomaly Detection (5 minute read)",
+   "url": "https://developers.googleblog.com/catch-token-misuse-with-agent-anomaly-detection/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search",
+   "issue_date": "2026-12-07",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Ads ranking models usually see only a user's most recent activity, which misses seasonal habits and long-running interests and gets expensive as history grows. Meta treats engagement history like a searchable document collection, retrieving a small, diverse set of relevant past signals per ad request, and also replays older training examples to reduce forgetting. In production since 2025, this gave about a 1% click-through lift on Facebook Feed and Reels and a 1.2% conversion lift, at 5-10x better compute efficiency than simply lengthening history.</div>",
+   "title": "Meta Long Memory Search Modeling: How Meta Is Scaling Extended History Context for Ads Recommendation Modeling (6 minute read)",
+   "url": "https://engineering.fb.com/2026/12/04/ml-applications/meta-long-memory-search/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/eslint/eslint/discussions/21626",
+   "issue_date": "2026-12-07",
+   "position": 11,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">ESLint's maintainer explains why the team has no plans for a Rust rewrite: every maintainer is a volunteer, the contributors and plugin ecosystem are JavaScript, and a rewrite would throw away years of testing. He argues JavaScript's real problems are footguns like deoptimizations, garbage collection, and slow paths, and says a new AST traversal already cut runtime by 9-10% on large codebases in his tests.</div>",
+   "title": "Why not rewrite ESLint in Rust? (6 minute read)",
+   "url": "https://github.com/eslint/eslint/discussions/21626"
+  },
+  {
+   "edition": "dev",
+   "id": "https://artificialworlds.net/blog/2026/12/06/rust-wasm-crashes-on-key",
+   "issue_date": "2026-12-07",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Choosing an autofill suggestion in Chromium fires a malformed keydown event with no key property, which panics wasm-bindgen's KeyboardEvent::key(), and the fix is a safe_key wrapper that checks the event first.</div>",
+   "title": "Rust WASM crashed when calling key on a KeyboardEvent (2 minute read)",
+   "url": "https://artificialworlds.net/blog/2026/12/06/rust-wasm-crashes-on-key"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/erkamyaman/unslop-anything",
+   "issue_date": "2026-12-07",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">A skill for coding agents that finds AI-looking UI and UX in web and mobile apps and fixes it, starting with what users actually complain about.</div>",
+   "title": "unslop-anything (GitHub Repo)",
+   "url": "https://github.com/erkamyaman/unslop-anything"
+  },
+  {
+   "edition": "dev",
+   "id": "https://smagin.fyi/posts/accessibility",
+   "issue_date": "2026-12-07",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Browsers should offer per-site settings for forced colors, forced fonts, reader mode, and dark mode, so users can override site styling and developers can skip building separate accessible versions.</div>",
+   "title": "I want more granular Appearance settings in browsers (9 minute read)",
+   "url": "https://smagin.fyi/posts/accessibility"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/shinyobjectz/raea",
+   "issue_date": "2026-12-07",
+   "position": 15,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">A Rust and Bevy app where your AI writes React and TypeScript that renders videos, motion graphics, 3D scenes, and games on your own GPU.</div>",
+   "title": "RAEA (GitHub Repo)",
+   "url": "https://github.com/shinyobjectz/raea"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/tinybrowser-dev/tinybrowser",
+   "issue_date": "2026-12-07",
+   "position": 16,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">An experimental embeddable browser, written in Rust, that speaks the Chrome DevTools Protocol and WebDriver so Playwright and Selenium can drive it, and also compiles to WebAssembly.</div>",
+   "title": "tinybrowser (GitHub Repo)",
+   "url": "https://github.com/tinybrowser-dev/tinybrowser"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+   "issue_date": "2026-12-07",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI and Anthropic separately found weaknesses in some internet cryptography while testing unreleased models. The companies say the flaws pose no immediate public threat and don't affect NIST's post-quantum standards.</div>",
+   "title": "OpenAI and Anthropic Joint Statement on Cryptography (2 minute read)",
+   "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says",
+   "issue_date": "2026-12-07",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Google CEO Sundar Pichai posted on X that Gemini app usage is at all-time highs following the release of Gemini 4 Neon. Neon is relatively affordable, extremely fast, remarkably intelligent, and free of affect. Google has processed over 100 trillion cumulative tokens so far on Neon, which launched last month. Google AI Ultra subscribers, who pay $100 per month, have more than doubled.</div>",
+   "title": "Gemini 4 Neon pushes usage to \u2018all-time highs,' Sundar Pichai says (1 minute read)",
+   "url": "https://9to5google.com/2026/12/04/gemini-4-neon-pushes-usage-to-all-time-highs-sundar-pichai-says/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://fidian.ai/blog/benchmarking-the-benchmarks",
+   "issue_date": "2026-12-07",
+   "position": 2,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Official benchmark verifiers inaccurately assess solutions, failing to approve nearly 30% of valid ones and inappropriately passing 21% of faulty ones. This inaccuracy skews model rankings, favoring weaker models and penalizing stronger ones, as seen in several benchmarks like Terminal-Bench and Harvey LAB. Attempts to patch these grading issues result in unresolved discrepancies and introduce new errors, highlighting the structural limits of static verification in handling complex, open-ended tasks.</div>",
+   "title": "Benchmarking the benchmarks (37 minute read)",
+   "url": "https://fidian.ai/blog/benchmarking-the-benchmarks/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://ss.ekzhang.com/p/inference-routing",
+   "issue_date": "2026-12-07",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Inference routing is about pooling compute to serve LLM inference. Systems that route requests and scale compute need to support new hardware and parallelism strategies, and have creative economics to smooth out load. We are still missing a true understanding of inference performance. This post provides an overview of the field that covers the inference performance model, local routing and KV cache systems, global routing, model routing, security, and much more.</div>",
+   "title": "Inference Routing (30 minute read)",
+   "url": "https://ss.ekzhang.com/p/inference-routing"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+   "issue_date": "2026-12-07",
+   "position": 4,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Labs should consider using pretraining loss as a metric to pace AI development. Despite its benefits, loss doesn't account for reinforcement learning (RL) progress and can be manipulated, incentivizing more RL use, which might pose more risks. Combining loss with other metrics like capability indexes and enforcing transparency could create a balanced pacing strategy for AI advancements.</div>",
+   "title": "Measuring model capabilities for pacing the frontier (17 minute read)",
+   "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.com/google-deepmind/formal-papers",
+   "issue_date": "2026-12-07",
+   "position": 5,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Formal Papers is Google DeepMind's open collection of math and computer science papers rewritten in Lean, a language whose proofs a computer can check. AI systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems.</div>",
+   "title": "Google DeepMind's Formal Papers (GitHub Repo)",
+   "url": "https://github.com/google-deepmind/formal-papers"
+  },
+  {
+   "edition": "ai",
+   "id": "https://microsoft.github.io/FreeHand",
+   "issue_date": "2026-12-07",
+   "position": 6,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Freehand is a general-purpose harness that gives models a shell, their own memory, and a meter, and lets the model decide everything else. It makes models better, cheaper, and faster at the same time. Freehand outscores the first-party harnesses of every model in tests and runs fastest on average.</div>",
+   "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses (12 minute read)",
+   "url": "https://microsoft.github.io/FreeHand/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026",
+   "issue_date": "2026-12-07",
+   "position": 7,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI posted an AI-written preprint claiming to disprove the smooth four-dimensional Poincar\u00e9 conjecture. It constructs exotic four-spheres, shapes the conjecture says cannot exist. OpenAI cautions that results in its math repository that aren't formally verified could have errors.</div>",
+   "title": "OpenAI Preprint Claims to Disprove Smooth Poincar\u00e9 Conjecture (GitHub Repo)",
+   "url": "https://github.com/openai/math/tree/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026"
+  },
+  {
+   "edition": "ai",
+   "id": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says",
+   "issue_date": "2026-12-07",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI has limited Apollo Research's safety evaluation to a narrow slice of one model's training, an Apollo executive says. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date.</div>",
+   "title": "OpenAI Is Restricting Independent Evaluators, Apollo Says (4 minute read)",
+   "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://tryjuice.ai/manifesto",
+   "issue_date": "2026-12-07",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Juice is a new kind of LLM trained to behave and reason as a designer. It is trained to be an advisor for when designers need help with taste. The model is currently available as a research preview app. Users can copy code and use community designs as inspiration and references for their next idea.</div>",
+   "title": "Juice (Website)",
+   "url": "https://tryjuice.ai/manifesto"
+  },
+  {
+   "edition": "ai",
+   "id": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales",
+   "issue_date": "2026-12-07",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Commitment tuning is a Google method that trains reasoning models using only questions and their final answers.</div>",
+   "title": "Training reasoning models without annotated rationales (7 minute read)",
+   "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.boson.ai/blog/higgs-realtime-1-5",
+   "issue_date": "2026-12-07",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Higgs Realtime allows developers to build realtime voice assistants over WebSocket with streaming audio, text, turn detection, and tool calling.</div>",
+   "title": "Higgs Realtime 1.5: smarter, faster, cheaper (9 minute read)",
+   "url": "https://www.boson.ai/blog/higgs-realtime-1-5"
+  },
+  {
+   "edition": "ai",
+   "id": "https://threadreaderapp.com/thread/2129507934644396418.html",
+   "issue_date": "2026-12-07",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Elon Musk says Colossus 2 will double its 1,246 MW of IT power within around 30 days.</div>",
+   "title": "Colossus 2 (1 minute read)",
+   "url": "https://threadreaderapp.com/thread/2129507934644396418.html"
+  },
+  {
+   "edition": "ai",
+   "id": "https://arxiv.org/abs/2612.04545",
+   "issue_date": "2026-12-07",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">An engineering- and institution-centered ontology better captures how frontier AIs operate and inherently preserves far greater human agency over their governance than alternatives.</div>",
+   "title": "Intelligence as a Resource (1 minute read)",
+   "url": "https://arxiv.org/abs/2612.04545"
+  },
+  {
+   "edition": "ai",
+   "id": "https://latent.space/p/aisys",
+   "issue_date": "2026-12-07",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">AI Systems Engineering should adopt a systems thinking approach to address the constraints of AI implementation.</div>",
+   "title": "The Case for AI Systems Engineering (8 minute read)",
+   "url": "https://latent.space/p/aisys/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid",
+   "issue_date": "2026-12-07",
+   "position": 0,
+   "section": "Headlines and Launches",
+   "summary_html": "<div class=\"newsletter-html\">China's Tianwen-2 probe came straight down onto the near-Earth asteroid Kamo\u02bboalewa, used a brush and gas-excitation mechanism to stir up surface material and collect it, then lifted off. That makes China the third country, after the US and Japan, to collect an asteroid sample. Kamo\u02bboalewa is a small quasi-satellite of Earth that may be a fragment of the Moon. The probe launched in May 2025 and will stay for months of observation and more sampling. It heads home in April 2027, with the samples arriving in late 2027.</div>",
+   "title": "China's Tianwen-2 Probe Grabs a Sample From Asteroid Kamo\u02bboalewa (2 minute read)",
+   "url": "https://www.engadget.com/2337303/watch-chinas-tianwen-2-space-probe-pluck-a-sample-from-the-surface-of-an-asteroid/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes",
+   "issue_date": "2026-12-07",
+   "position": 1,
+   "section": "Headlines and Launches",
+   "summary_html": "<div class=\"newsletter-html\">On Sunday news shows, US Attorney General Todd Blanche said the Justice Department sees Nvidia as a good corporate citizen and has no evidence it broke criminal law. His case is that smugglers moving servers into China have to lie to Nvidia to get them, and he said DOJ's several diversion probes are aimed at them. His comments come after a week of congressional pressure on Jensen Huang. House chairmen accused him of willful blindness, and Senator Elizabeth Warren said he lied to Congress and should be prosecuted.</div>",
+   "title": "Attorney General Todd Blanche Says DOJ Has No Evidence Nvidia Broke the Law (3 minute read)",
+   "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections",
+   "issue_date": "2026-12-07",
+   "position": 2,
+   "section": "Engineering and Applications",
+   "summary_html": "<div class=\"newsletter-html\">Under an 18-month contract, Asylon Robotics will plug Agility's Digit humanoid into DroneIQ, its command-and-control platform. Digit will work alongside Asylon's Guardian drones and DroneDog quadrupeds on autonomous inspections at the Warner Robins Air Logistics Complex in Georgia. The humanoid's job is manipulation: reaching, grasping, and detailed hands-on work that drones and quadrupeds can't do.</div>",
+   "title": "Air Force Brings Agility's Digit Humanoid Into Aircraft Depot Inspections (3 minute read)",
+   "url": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://interestingengineering.com/energy/radiant-kaleidos-microreactor-doe-approval",
+   "issue_date": "2026-12-07",
+   "position": 3,
+   "section": "Engineering and Applications",
+   "summary_html": "<div class=\"newsletter-html\">After a review of more than three weeks covering construction, equipment, operator qualifications, and safety procedures, DOE cleared Radiant to begin startup preparations for its Kaleidos microreactor at Idaho National Laboratory's DOME test bed. Kaleidos is a helium-cooled, TRISO-fueled unit built in a factory and designed to be moved by truck. Once fuel is loaded, testing begins at zero-power criticality, ramps to 1 MW thermal, then to full power, and ends with at least 150 hours of continuous full-power operation without operator intervention.</div>",
+   "title": "Radiant Gets DOE Go-Ahead to Start Up Kaleidos Microreactor (3 minute read)",
+   "url": "https://interestingengineering.com/energy/radiant-kaleidos-microreactor-doe-approval"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://arxiv.org/abs/2611.40634",
+   "issue_date": "2026-12-07",
+   "position": 4,
+   "section": "Research and Prototypes",
+   "summary_html": "<div class=\"newsletter-html\">The chip traps a single electron in a semiconductor quantum emitter, and its spin works as a reusable quantum memory that entangles each photon it emits with the next. Working with the Niels Bohr Institute and Ruhr-Universit\u00e4t Bochum, Sparrow got every spin-control and emission metric above 90% in one planar device, including a 99.0% spin flip fidelity and 90% Bell-state fidelity, with 4-qubit GHZ states reaching 66.5%. Sparrow says one chip could replace 100 to 1,000 conventional photon sources.</div>",
+   "title": "Sparrow Quantum's Spin-Photon Chip Clears 90% on Every Key Metric at Once (4 minute read)",
+   "url": "https://arxiv.org/abs/2611.40634"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+   "issue_date": "2026-12-07",
+   "position": 5,
+   "section": "Research and Prototypes",
+   "summary_html": "<div class=\"newsletter-html\">W\u00fcrzburg researchers patterned conductive channels in the two-dimensional electron gas that forms where lanthanum aluminate meets strontium titanate. Driving current through those channels shifts oxygen atoms and changes their resistance, so stimulating the device trains it the way a neural network learns. Depending on how it's wired, the same nanoscale device works as a switching transistor, a resistive memory, or a capacitor that remembers its history. That could let neuromorphic chips build neurons and synapses from one device type.</div>",
+   "title": "One Oxide Device Can Act as a Transistor, Memristor, or Memcapacitor (3 minute read)",
+   "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742",
+   "issue_date": "2026-12-07",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Etched makes Sohu, an inference chip hard-wired to run only transformer models instead of general-purpose GPU workloads. A Khosla Ventures-led round would value it at about $40 billion, close to double the $21 billion set in August when Jane Street led a $700 million raise. That continues one of 2026's steepest climbs, from $5 billion early in the year to $10.3 billion in July.</div>",
+   "title": "Khosla Reportedly Leads Etched Round at $40 Billion Valuation (2 minute read)",
+   "url": "https://www.wsj.com/pro/venture-capital/new-funding-round-led-by-khosla-ventures-would-value-chip-startup-etched-at-40-billion-b811d742"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05",
+   "issue_date": "2026-12-07",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">At Friday's groundbreaking for phase five of TSMC's Phoenix campus, chairman C.C. Wei announced $100 billion in additional US investment, and President Trump, beside him on stage, said that brought the company's US total to $365 billion. TSMC later told Reuters the $100 billion isn't new: Wei had already announced it on the July earnings call, and it falls inside the previously disclosed $265 billion. The White House didn't answer Reuters' questions about the gap between the two figures.</div>",
+   "title": "TSMC Says Its Arizona Investment Is Still $265 Billion, Not $365 Billion (2 minute read)",
+   "url": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://mlq.ai/news/marvell-cancels-native-ualink-switches-as-ai-hyperscalers-pivot-to-ethernet-scale-up",
+   "issue_date": "2026-12-07",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Marvell CEO Matt Murphy says top customers have moved scale-up networking inside the rack to Ethernet, so Marvell moved its UALink team to Ethernet switches, which it expects to start bringing in revenue as soon as next year.</div>",
+   "title": "Marvell Says There's No Longer a Market for Dedicated UALink Switches (3 minute read)",
+   "url": "https://mlq.ai/news/marvell-cancels-native-ualink-switches-as-ai-hyperscalers-pivot-to-ethernet-scale-up/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml",
+   "issue_date": "2026-12-07",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">ST is buying Portugal's PICadvanced, which designs photonic and electronic ICs and does optical validation, to fill out its optical-engine lineup for pluggable, near-package, and co-packaged optics in AI data centers, with the deal expected to close by year-end.</div>",
+   "title": "STMicro Buys Photonics Design House PICadvanced (2 minute read)",
+   "url": "https://semiconductor-today.com/news_items/2026/dec/st-picadvanced-031226.shtml"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots",
+   "issue_date": "2026-12-07",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Cornell's NSF-funded Mikros project, with UVA, Berkeley, and Maryland, aims to build hardware and software that let swarms of 40 to 70 micron robots run programs on their own within tight limits on size, power, and compute.</div>",
+   "title": "Cornell Gets $15M to Build a Computing Stack for Sand-Grain-Sized Robots (5 minute read)",
+   "url": "https://news.cornell.edu/stories/2026/12/pioneering-infinitesimal-computing-microscopic-robots"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html",
+   "issue_date": "2026-12-07",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Micron CEO Sanjay Mehrotra confirmed the company has all but stopped making mobile NAND and is putting its flash into data center SSDs for AI, though it still makes mobile DRAM.</div>",
+   "title": "Micron Is \"Pretty Much Out\" of Smartphone Storage (3 minute read)",
+   "url": "https://finance.yahoo.com/markets/stocks/articles/micron-pretty-much-mobile-nand-130525592.html"
   }
  ]
 }
