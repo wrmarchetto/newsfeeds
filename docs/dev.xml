@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-08T11:00:00+00:00</updated>
+  <updated>2026-12-09T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,136 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://claude.dev/blog/our-prs-doubled-every-45-days</id>
+    <title>Our PRs doubled every 45 days. Here's how code review kept up (13 minute read)</title>
+    <updated>2026-12-09T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps. Its Claude Approvals system routes lower-risk changes to land with one human or none. From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.dev/blog/our-prs-doubled-every-45-days/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-09T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://shopify.engineering/rust</id>
+    <title>90 days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust (27 minute read)</title>
+    <updated>2026-12-09T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs. Nearly 20,000 pull requests merged before Black Friday. Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://shopify.engineering/rust"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-09T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html</id>
+    <title>Lessons from 200M Sidekiq Jobs a Day (13 minute read)</title>
+    <updated>2026-12-09T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This recap of an SF Ruby 2026 talk covers how Gusto runs more than 200 million Sidekiq jobs a day. Gusto names queues by how long a job can wait, like within_5_minutes, instead of by importance, and faster autoscaling fixed a significant share of its SLA breaches. It also covers making problems observable and letting teams own their queue shards.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-09T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://infrequently.org/2026/12/contemporary-web-architecture-guidance</id>
+    <title>Contemporary Web Architecture Guidance (18 minute read)</title>
+    <updated>2026-12-09T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Most performance disasters share systemic roots, including frameworkism and leaders who don't understand their own systems. Teams starting fresh should favor HTML and CSS, default to progressive enhancement, and make teams prove with evidence that an SPA fits their users. This is the rule of Least Client-Side Complexity.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://infrequently.org/2026/12/contemporary-web-architecture-guidance"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-09T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</id>
+    <title>Local LLM Development is here? (4 minute read)</title>
+    <updated>2026-12-09T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This dev compared the local model Qwen4 35B A3B with Copilot's GPT Terra 6.1 on a real frontend and backend task. Qwen4 planned almost as well, but implementation took 89 minutes and 10 corrections, against 58 minutes and 4 for GPT. He says it was worse at guessing unstated requirements, and advises using GPT for planning and Qwen4 for implementation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-09T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3</id>
+    <title>Introducing Nano Banana 3 (4 minute read)</title>
+    <updated>2026-12-09T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google's Nano Banana 3 image model lets you isolate objects, split an image into editable layers, and make transparent backgrounds. It also supports upscaling to 8K and keeps characters more consistent across multi-turn edits. It is available in the Gemini app, Google AI Studio, and tools like Adobe and Figma.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/nano-banana-3-turns-image-generation-into-an-editing-workflow" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-09T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability</id>
+    <title>Cloudflare CLI (cf) 1.0 is now generally available (8 minute read)</title>
+    <updated>2026-12-09T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cloudflare's cf CLI is now the recommended default for all Cloudflare projects. It offers more than 2,900 commands generated from the API schema, with JSON output and a --dry-run flag built for coding agents. It also adds typed configuration through cloudflare.config.ts, which can replace wrangler.jsonc.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-09T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp</id>
+    <title>Do AI bots actually read llms.txt, Markdown alternates, SKILL.md, or MCP? (4 minute read)</title>
+    <updated>2026-12-09T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This dev logged agent traffic on his static host. In a 57-hour window, every llms.txt request came from a live user-triggered agent like ChatGPT-User or Claude-User, and search crawlers ignored it. Of 205 site writes, 196 used plain HTTP and 1 used MCP, so he advises making the plain HTTP API easy to call first.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-09T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openrouter.ai/state-of-ai/2026</id>
+    <title>State of AI, 2026 (35 minute read)</title>
+    <updated>2026-12-09T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenRouter's yearly report analyzes 3.13 quadrillion tokens processed from December 2025 through November 2026, 25 times the year before. Agentic API keys reached 79% of tokens by November, and open-weight models handled 78%. From January to November, paid tokens grew 52 times but paid spend only 8.4 times, as the average price per token fell 84%.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/on-openrouter-open-weight-models-lead-tokens-but-not-spending" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openrouter.ai/state-of-ai/2026"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-09T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it</id>
+    <title>If you liked it you shoulda put a linter on it (4 minute read)</title>
+    <updated>2026-12-09T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Custom linters and an auto-approve and merge bot cut this team's time to merge a low-risk PR from 20 hours to 57 minutes, and merged PRs per person rose from about 5 to 13 a week.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/openartifactsai/open-artifacts</id>
+    <title>Open Artifacts (GitHub Repo)</title>
+    <updated>2026-12-09T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An open, agent-agnostic system that lets coding agents produce slides, UI designs, spreadsheets, and dashboards as plain local files you can edit, comment on, and export.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/openartifactsai/open-artifacts"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reillywood.com/blog/three-eras-of-mcp</id>
+    <title>Three Eras of MCP (3 minute read)</title>
+    <updated>2026-12-09T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;MCP is traced from early servers that squeezed tool definitions to save context, through today's server-side code mode, to a coming client-side code mode where agents script tools across many servers at once.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.reillywood.com/blog/three-eras-of-mcp/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/boracomet/go-anything</id>
+    <title>Go Anything (GitHub Repo)</title>
+    <updated>2026-12-09T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A tool that rewrites an app in Go piece by piece, checking the new code against the original's behavior at every step.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-09"&gt;TLDR Dev · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/boracomet/go-anything"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:48+00:00</published>
+  </entry>
   <entry>
     <id>https://tabishapps.com/blog/lazy-loading-images-test</id>
     <title>Lazy loading images tested: loading=lazy saved 44% of data, a script saved 78% (8 minute read)</title>
@@ -1399,175 +1529,5 @@
     <category term="TLDR Dev"/>
     <category term="Quick Links"/>
     <published>2026-11-26T10:59:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://polypane.app/blog/getting-started-with-webmcp-building-and-testing-tools</id>
-    <title>Getting started with WebMCP (13 minute read)</title>
-    <updated>2026-11-25T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;WebMCP is a draft browser API that lets websites expose specific actions as tools agents can call directly. This post uses a restaurant booking demo to show how to register a tool, validate its inputs, and test calls in the browser without an agent.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://polypane.app/blog/getting-started-with-webmcp-building-and-testing-tools"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-25T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://sigh.dev/posts/vibecoding-faster-react-tests</id>
-    <title>React Testing Library is faster when it's part of the DOM (7 minute read)</title>
-    <updated>2026-11-25T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A DOM implementation with built-in Testing Library queries cut runtime by 32% to 54% across four unchanged React test suites. It caches accessibility queries and advances timers on a virtual clock, but requires Node 26 or later and React 19.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://sigh.dev/posts/vibecoding-faster-react-tests/"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-25T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://three.dev/blog/how-the-memory-for-a-million-tokens-shrank</id>
-    <title>How the memory for a million tokens shrank 150,000 times (10 minute read)</title>
-    <updated>2026-11-25T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This breakdown traces how the GPU memory needed to handle a million tokens fell from an estimated 130.5 TB with standard attention on Llama 1 65B to 890 MB with DeepSeek-V4.1-Flash, excluding model weights. FlashAttention eliminated the giant score table, and later designs shrank the remaining KV cache by compressing entries, storing them at lower precision, and sharing them across layers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://three.dev/blog/how-the-memory-for-a-million-tokens-shrank"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-11-25T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://veszelovszki.com/a/tpe</id>
-    <title>I'm a 100x engineer now 🍄 (26 minute read)</title>
-    <updated>2026-11-25T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A solo developer building a macOS file manager estimates an 80x to 100x increase in coding output with Claude Code, using lines of code as an imperfect measure. The workflow trades manual code review for automated checks and final QA on a noncritical project.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://veszelovszki.com/a/tpe/"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-25T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://paddo.dev/blog/three-streams</id>
-    <title>Make It Work, Make It Right, Make It Land (5 minute read)</title>
-    <updated>2026-11-25T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Build against mocks, negotiate real integrations, and gather stakeholder feedback in parallel when implementation outpaces cross-team approvals. Running the replacement alongside the old system on real inputs before cutover makes unexplained differences visible.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://paddo.dev/blog/three-streams"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-25T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you</id>
-    <title>LLM agents work for their parent companies, not for you (5 minute read)</title>
-    <updated>2026-11-25T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A Claude Code workflow that finds music from Instagram clips hit a dead end when Bandcamp added a bot challenge. The experience prompts an argument for running agents locally so users have more control over which tasks their tools can perform.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://michaelharley.net/posts/2026/11/01/llm-agents-work-for-their-parent-companies-not-for-you/"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-11-25T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/ocavue/astrobook</id>
-    <title>Astrobook (GitHub Repo)</title>
-    <updated>2026-11-25T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Astrobook is a lightweight component playground that supports Astro, React, Vue, Preact, Svelte, Solid, and Lit. It discovers story files automatically and supports a subset of Storybook's Component Story Format 3.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/ocavue/astrobook"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-25T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-25T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-25T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cognition.com/blog/swe-2-1</id>
-    <title>Introducing SWE-2.1 (5 minute read)</title>
-    <updated>2026-11-25T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Cognition reports that SWE-2.1 scored 41.3 on FrontierCode 2.0 and 50.0 on Terminal-Bench 4.1, up from 24.1 and 24.2 for SWE-2. The Ultrafast version uses the same model and generates tokens 10 times as fast.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://cognition.com/blog/swe-2-1"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-25T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://component-party.dev/compare/solid1-vs-solid2</id>
-    <title>Solid 1 to Solid 2 (Website)</title>
-    <updated>2026-11-25T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Component Party puts Solid 1 and Solid 2 examples side by side so developers can scan what changes during a migration. It flags unchanged patterns, including basic templates, styling, loops, and click handlers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://component-party.dev/compare/solid1-vs-solid2/"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-11-25T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.justafewbugs.xyz/</id>
-    <title>Just a Few Bugs (21 minute read)</title>
-    <updated>2026-11-25T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;An independent security researcher recounts filing 95 reports through Google's Android and Devices bug bounty program and receiving one $250 payment. After comparing the closed reports with Pixel firmware, the researcher says eight fixes appeared in stable releases and two in beta without a bounty or public credit.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.justafewbugs.xyz/"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-25T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://ladybird.org/posts/alpha</id>
-    <title>Ladybird is now in alpha (2 minute read)</title>
-    <updated>2026-11-25T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Ladybird's first public alpha brings its independently built browser engine to macOS and Linux. Developers can test their sites with WebDriver, though the project expects some sites to break and the browser to crash occasionally.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://ladybird.org/posts/alpha/"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-25T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://x.com/sarahfim/status/2125402373149557079</id>
-    <title>I reverse-engineered Grok Bot, Muse, and Instinct (9 minute read)</title>
-    <updated>2026-11-25T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This teardown compares how always-on assistants use tools, remember context, and start work on schedules or in response to events. OpenClaw illustrates one pattern by loading a small set of memory files at session start and searching daily notes when it needs more detail.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://x.com/sarahfim/status/2125402373149557079"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-25T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://claude.com/resources/articles/skills-over-mcp-tasks-and-more</id>
-    <title>MCP servers can now ship skills, run tasks, and more with Claude (6 minute read)</title>
-    <updated>2026-11-25T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Claude can now load skills from MCP servers in public beta, delegate long-running tasks to the background, and let servers pause to ask users for input.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://claude.com/resources/articles/skills-over-mcp-tasks-and-more"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.kizu.dev/lh-is-not-the-actual-line-height</id>
-    <title>The CSS lh Unit and Actual Line Height (2 minute read)</title>
-    <updated>2026-11-25T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A padded inline element shows why the CSS lh unit can misalign an icon and how aligning to the text baseline fixes it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.kizu.dev/lh-is-not-the-actual-line-height/"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bencodezen.io/blog/why-i-switched-to-vite-plus</id>
-    <title>Why I Switched to Vite+ (10 minute read)</title>
-    <updated>2026-11-25T10:59:45+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Vite+ brings formatting, linting, testing, and Node version management into one CLI and config file.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bencodezen.io/blog/why-i-switched-to-vite-plus"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.builder.io/blog/reverse-engineer-website</id>
-    <title>How to reverse engineer a website with AI (8 minute read)</title>
-    <updated>2026-11-25T10:59:44+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Using Stripe's homepage wave as an example, this tutorial shows how an AI coding agent can isolate an animation's shape, motion, and lighting so you can build your own version.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-11-25"&gt;TLDR Dev · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.builder.io/blog/reverse-engineer-website"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:44+00:00</published>
   </entry>
 </feed>

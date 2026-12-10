@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-08T11:00:00+00:00</updated>
+  <updated>2026-12-09T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers</id>
+    <title>Google unveils Nano Banana 3 image model supporting transparency and layers (5 minute read)</title>
+    <updated>2026-12-09T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nano Banana 3 is now rolling out. The new model promises better accuracy, better multi-turn editing, and support for transparency and layers. The model preserves details across multiple editing steps, allowing users to refine images without the slippage common in other models. It features enhanced object recognition, so users don't need to edit the entire image to make changes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-09T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTkyNiwiZXhwIjoxNzk3NDAwNzI2LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.ETBmTBS1P6QF2ftJMojKEMsVfHJpx78Vn07lqAKvR7o&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 (5 minute read)</title>
+    <updated>2026-12-09T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Apple's engineering teams are aiming to have a robotic version of the HomeView device ready for a consumer release before the end of 2027. The company may preview the device as early as its Worldwide Developers Conference in June, but the decision isn't final. Apple is testing a version that runs a variation of the upcoming iOS 28, due to be released next September. The robotic device will be bigger than the current HomeView, and it will have a robotic limb that can move the screen around.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTkyNiwiZXhwIjoxNzk3NDAwNzI2LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.ETBmTBS1P6QF2ftJMojKEMsVfHJpx78Vn07lqAKvR7o&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-09T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma</id>
+    <title>Bitcoin's Migration Trilemma (9 minute read)</title>
+    <updated>2026-12-09T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Satoshi gambled Bitcoin's future on the long-term unsolvability of the elliptic curve discrete logarithm. That security is now potentially in doubt. Upgrading to a stronger signature algorithm will be a giant undertaking that will require everyone to rotate their keys or risk the loss of their coins. Going forward, Bitcoin will have to be willing and able to deprecate old schemes and adopt new ones on demand.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-09T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://asubedi.com.np/blog/sovereign-equity-after-capitalism</id>
+    <title>After Capitalism: Exploring and Simulating a Post-AI Economic System (20 minute read)</title>
+    <updated>2026-12-09T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nobody has a concrete solution to what a post-AI economy should look like yet. AI will likely steadily decouple economic output from human wage labor. This will change how our economic system works. This post looks at what kinds of economic ideas might work in the post-AI economy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://asubedi.com.np/blog/sovereign-equity-after-capitalism/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-09T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification</id>
+    <title>Most of my tokens go to verification now (13 minute read)</title>
+    <updated>2026-12-09T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Writing code is the cheapest part now. This means most tokens should now go to verifying the code actually works. Give agents strong verification tools and independent proof checks. This will allow you to stop getting stuck reading every line of every pull request and ship way faster.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-09T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure</id>
+    <title>Secure your repository in two minutes with gh secure (6 minute read)</title>
+    <updated>2026-12-09T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;gh secure is a free command-line extension that turns on the core security settings for a public GitHub repository in one pass. It configures five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL. gh secure does not change a repository's source code, only its settings. Users will receive notifications when security issues are detected, but code will not be changed without approval.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-09T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openrouter.ai/state-of-ai/2026</id>
+    <title>State of AI, 2026 (72 minute read)</title>
+    <updated>2026-12-09T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenRouter processed 5.4 trillion tokens in the week of December 1, 2025. In the last full week of November 2026, it processed 250 trillion tokens. OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025 every full week since September 28. The advent of truly autonomous agents was the biggest contributor to the massive expansion in token usage.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/on-openrouter-open-weight-models-lead-tokens-but-not-spending" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openrouter.ai/state-of-ai/2026"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-09T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://kevinkelly.substack.com/p/china-notes</id>
+    <title>China Notes (9 minute read)</title>
+    <updated>2026-12-09T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;China has changed a lot over the past several decades. This post looks at some of these changes through the lens of someone who has traveled around all parts of the country at least twice a year for several decades.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://kevinkelly.substack.com/p/china-notes"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-09T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://infrequently.org/2026/12/contemporary-web-architecture-guidance</id>
+    <title>Contemporary Web Architecture Guidance (24 minute read)</title>
+    <updated>2026-12-09T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This post contains high-level recommendations for new engineering teams.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://infrequently.org/2026/12/contemporary-web-architecture-guidance"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTk0OCwiZXhwIjoxNzk3NDAwNzQ4LCJhcnRpY2xlSWQiOiJUUFI1VlJUOU5KTFcwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.7PkTsYmtZRIr50lGKgB3sVGbbUdbYI_zViiw81aol98&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>ByteDance Reshuffles Leadership to Quicken AI Development (2 minute read)</title>
+    <updated>2026-12-09T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;ByteDance co-founder Liang Rubo has taken charge of the Seed AI lab to quicken efforts to catch up with rivals.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTk0OCwiZXhwIjoxNzk3NDAwNzQ4LCJhcnRpY2xlSWQiOiJUUFI1VlJUOU5KTFcwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.7PkTsYmtZRIr50lGKgB3sVGbbUdbYI_zViiw81aol98&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://danielmiessler.com/blog/harness-vs-models-unified-theory</id>
+    <title>A Unified Theory of the Harness vs. Models Debate (3 minute read)</title>
+    <updated>2026-12-09T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Harnesses are a system for explaining to your AI exactly what you want.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://danielmiessler.com/blog/harness-vs-models-unified-theory"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.klabbet.com/2026/12/07/local-llm-development-is-here</id>
+    <title>Local LLM Development is here? (4 minute read)</title>
+    <updated>2026-12-09T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;It's now possible to replace frontier models with local models like Qwen4 on high-end consumer machines.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://jamespember.substack.com/p/27-thoughts-on-ai-for-2027</id>
+    <title>27 thoughts on AI for 2027 (6 minute read)</title>
+    <updated>2026-12-09T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A list of predictions for what the AI industry will bring next year.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://jamespember.substack.com/p/27-thoughts-on-ai-for-2027"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.nibzard.com/waves</id>
+    <title>From Code to Outcomes (8 minute read)</title>
+    <updated>2026-12-09T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Outcome engineering is where analytics, feedback, experiments, implementation, deployment, and measurement are all in one loop, and the system asks whether the thing was worth building.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-09"&gt;TLDR · 2026-12-09 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.nibzard.com/waves"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-09T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV</id>
     <title>Tesla, SpaceX Call Off Merger Talks (1 minute read)</title>
@@ -1309,155 +1449,5 @@
     <category term="TLDR"/>
     <category term="Quick Links"/>
     <published>2026-11-26T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-24/nvidia-s-huang-to-host-all-hands-meeting-a-day-after-his-return?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTU5MTYxNCwiZXhwIjoxNzk2MTk2NDE0LCJhcnRpY2xlSWQiOiJUUDBONzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.e37IuvlQG2Nbdkmu77u9Od_yrwzGDZCDDSPQzom9vOM&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>Huang Apologizes to Nvidia Staff, Says He's in Daily Therapy (3 minute read)</title>
-    <updated>2026-11-25T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Jensen Huang said to staff during an all-hands meeting that he has been in daily therapy to address the behavior that led to his brief ouster as CEO of Nvidia. He insists that he wasn't reinstated because he is a 'tech bro' who's above the law. Nvidia's board will hold him to account going forward. He acknowledges violating Nvidia's code of conduct and says he is grateful to have a second chance to lead the company he co-founded three decades ago.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-24/nvidia-s-huang-to-host-all-hands-meeting-a-day-after-his-return?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTU5MTYxNCwiZXhwIjoxNzk2MTk2NDE0LCJhcnRpY2xlSWQiOiJUUDBONzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.e37IuvlQG2Nbdkmu77u9Od_yrwzGDZCDDSPQzom9vOM&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-25T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTU5MTYyMCwiZXhwIjoxNzk2MTk2NDIwLCJhcnRpY2xlSWQiOiJUT1JXRUFLSzNOWUQwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.-sqwf6C1BvamK1ZA2Lkjm-srlgaILnVETGcTVrN6OCE&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>xAI Founders Unveil New AI Startup to Predict Future Events (2 minute read)</title>
-    <updated>2026-11-25T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Epochal, a startup founded by three former xAI founders, has developed an initial product that lets AI agents browse an archived version of the internet as it existed on specific dates. It is designed to simulate the past to teach AI to predict the future. The company's goal is to create an AI model that can help with decision-making through superhuman prediction.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-24/xai-founders-unveil-new-ai-startup-to-predict-future-events?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NTU5MTYyMCwiZXhwIjoxNzk2MTk2NDIwLCJhcnRpY2xlSWQiOiJUT1JXRUFLSzNOWUQwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.-sqwf6C1BvamK1ZA2Lkjm-srlgaILnVETGcTVrN6OCE&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-25T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://scottaaronson.blog/?p=10362&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>I've been drinking wine in my kitchen (3 minute read)</title>
-    <updated>2026-11-25T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI has been solving long-standing problems in mathematics at an increasing rate. These proofs come with formal certifications that prove their correctness to a level beyond what would normally be demanded for a math paper published in a journal. Many people will try to deny that these proofs are valid, but experts agree there aren't any real technical issues with the proofs. The phenomenon is causing some mathematicians to rethink their lives.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://scottaaronson.blog/?p=10362&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-25T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb?st=o1qGTt&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>The Most Famous Problem in Math Was Just Solved by AI—and This Human (10 minute read)</title>
-    <updated>2026-11-25T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Levent Alpöge graduated from Harvard with the highest GPA in his class, won the prize for America's top young math researcher, and earned his Ph.D. in math from Princeton before he took a job at Anthropic. He recently stepped into the public limelight due to his claim of having solved the Riemann Hypothesis with the help of AI. His 17-million-line-long proof has already been verified by two independent groups. If it holds up to further scrutiny, Alpöge will become one of the most prominent mathematicians in history.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.wsj.com/tech/ai/riemann-hypothesis-anthropic-math-levent-alpoge-75351bcb?st=o1qGTt&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-25T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.frankrousseau.fr/agentic-coding-on-an-open-source-project</id>
-    <title>Agentic coding on an open-source project (35 minute read)</title>
-    <updated>2026-11-25T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;LLM usage in the developer community has evolved drastically over the past year. Models' progress has been so impressive that developers are now delegating all of the coding to LLM agents. This article discusses how to deal with all of the aspects of agentic coding: prompting, context management, skills, reviews, and orchestration. It also shares a process for performing large QA operations, running data migration, and writing entirely new software.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.frankrousseau.fr/agentic-coding-on-an-open-source-project/"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-25T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://antithesis.com/blog/2026/nightmare-mode</id>
-    <title>Nightmare mode: simulating disk failures (20 minute read)</title>
-    <updated>2026-11-25T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This post looks at the disk faults that a 'nightmare mode' fault injector needs to be able to emulate. Disk fault injection can uncover a number of bugs in customer software. Antithesis' disk fault injector covers power failures, torn writes and torn sequences, disk I/O errors, and the latency faults that shake out concurrency bugs. It is customizable, so users don't have to turn everything on.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://antithesis.com/blog/2026/nightmare-mode/"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-25T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's AI community (2 minute form)</title>
-    <updated>2026-11-25T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss major news and launches. The best links and comments will be featured in TLDR AI. &lt;a href="https://danni763618.typeform.com/to/H1tYViME" rel="noopener noreferrer" target="_blank"&gt;Apply here to join&lt;/a&gt;.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-25T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://colossus.com/article/bret-taylor-founder-guy</id>
-    <title>Tinker Taylor Founder Guy (72 minute read)</title>
-    <updated>2026-11-25T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Bret Taylor created Google Maps, invented the Like button, was co-CEO of Salesforce, and is now the chairman of OpenAI. He sold his first startup to Facebook for $50 million, and his next one to Salesforce for $750 million. By all accounts, he is normal - which is strange for a tech leader. This article contains a transcript of an interview with him where he discusses his career in detail.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://colossus.com/article/bret-taylor-founder-guy/"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-25T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html</id>
-    <title>Tech predictions for 2027 and beyond (24 minute read)</title>
-    <updated>2026-11-25T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Neuroscience will increasingly influence how we design systems in the years to come as computing returns to biology. Adversarial testing will soon move into every phase of software development. Sovereignty will become a non-functional requirement. Collaboration between scientists and agents will lead to new cures and diagnostic technologies.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-25T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.normaltech.ai/p/management-consulting-is-not-a-thin</id>
-    <title>Management consulting is not a thin wrapper on intelligence (30 minute read)</title>
-    <updated>2026-11-25T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Apocalyptic predictions about consulting misunderstand both the value of consulting firms and how new technologies change the demand for consulting.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.normaltech.ai/p/management-consulting-is-not-a-thin"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://static1.squarespace.com/static/50363cf324ac8e905e7df861/t/6afe293472e19d05894f58bb/1795041588199/2026+11+AI+Questions.pdf</id>
-    <title>AI Questions (73 minute read)</title>
-    <updated>2026-11-25T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;All AI questions have one of two answers: 'no one knows' and 'what happened the last time that everything changed?'.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://static1.squarespace.com/static/50363cf324ac8e905e7df861/t/6afe293472e19d05894f58bb/1795041588199/2026+11+AI+Questions.pdf"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://fzakaria.com/2026/11/23/2035-came-early</id>
-    <title>2035 came early (5 minute read)</title>
-    <updated>2026-11-25T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Large language models are rapidly speeding up prediction timelines.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://fzakaria.com/2026/11/23/2035-came-early"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Nov/24/astra-historical-mystery</id>
-    <title>GPT 6.2 Astra Solves a Historical Mystery (2 minute read)</title>
-    <updated>2026-11-25T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;GPT-6.2 Astra autonomously identified the creator of an anonymous sketchbook from 1808 held at Yale's Beinecke Library.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://simonwillison.net/2026/Nov/24/astra-historical-mystery/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms</id>
-    <title>Meta brings its Muse AI assistant directly into Instagram DMs (2 minute read)</title>
-    <updated>2026-11-25T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Instagram users can now chat with Muse to get more context about a post, place, or product they come across.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://zhenyi.gibber.blog/building-software-for-modern-users</id>
-    <title>Building Software for Modern Users (3 minute read)</title>
-    <updated>2026-11-25T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This post contains several examples of how AI can be used to enhance customer workflows.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-25"&gt;TLDR · 2026-11-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://zhenyi.gibber.blog/building-software-for-modern-users"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-25T10:59:46+00:00</published>
   </entry>
 </feed>
