@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-11T11:00:00+00:00</updated>
+  <updated>2026-12-14T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?st=FSKTUw&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push (2 minute read)</title>
+    <updated>2026-12-14T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI's new GPT-6.3 Astra model is now available at the same price as its predecessor. ChatGPT Plus, Pro, and Business plans will have tripled usage limits on the new model compared with GPT-6.2 Astra. OpenAI has increased the service speed of its API by 25% and added a 'persistent mode' in the model's responses API and in Codex that gives the model more time to work through individual requests. OpenAI reported trailing an internal revenue target earlier this month, partly due to mixed reviews for GPT-6.2.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/ai/openai-releases-new-gpt-6-3-astra-ai-model-amid-year-end-revenue-push-02b055e9?st=FSKTUw&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-14T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzIyNzI4MSwiZXhwIjoxNzk3ODMyMDgxLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.Lbc6fBSTss9i3AfAMjDp6wIOincmB9IPAsI0-oetKkM&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Apple Plans Its Biggest Product Frenzy Ever for the iPhone's 20th Birthday (17 minute read)</title>
+    <updated>2026-12-14T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Apple is planning its biggest-ever new product cycle next year. 2027 will mark the iPhone's 20th anniversary. 2017 included the launch of the iPhone X as well as the first 4K Apple TV, HomePod speaker, iMac Pro, and cellular Apple Watch. The company plans to deliver major upgrades to nearly every device it sells next year and release the most new iPhones it has ever released in a single year. The unifying theme across all of its new products will be Siri AI.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/newsletters/2026-12-13/apple-2027-product-roadmap-iphone-20-glasses-robot-m7-ios-28-multitasking?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzIyNzI4MSwiZXhwIjoxNzk3ODMyMDgxLCJhcnRpY2xlSWQiOiJUUFpPQzJSS1YyVEQwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.Lbc6fBSTss9i3AfAMjDp6wIOincmB9IPAsI0-oetKkM&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-14T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html</id>
+    <title>Amazon's Fauna wants to build ‘robots for everyone.' Its humanoids still have a way to go (5 minute read)</title>
+    <updated>2026-12-14T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Fauna Robotics' Sprout humanoid robots are 3.5-foot-tall, 50-pound robots that can walk around and perform tasks like fetching a specific drink from a lineup of three drinks sitting on a table. The startup was acquired by Amazon in March. Sprout is currently only available to developers and labs, which are provided with a hardware and software development kit so they can access it to expand its abilities. Prior to the acquisition, Fauna was selling Sprout for $50,000.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/12/12/amazons-fauna-is-building-robots-for-everyone-its-still-early.html"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-14T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://scottaaronson.blog/?p=10487&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>The Superhuman Era in Quantum Computing Theory (4 minute read)</title>
+    <updated>2026-12-14T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Mathocalypse has had a huge impact on quantum computing theory. Several longstanding open problems of quantum computing theory were solved. A tsunami of discoveries is set to come over the next couple of years. This could render much of human economic and scientific and other activity potentially irrelevant.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://scottaaronson.blog/?p=10487&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-14T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody</id>
+    <title>A Language For Nobody (8 minute read)</title>
+    <updated>2026-12-14T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The industry has moved on so fast that rather than sitting down and designing languages for agents, it has already reached the point where agents are building languages for themselves. Developers are now using AI to write languages optimized for AI agents. Language written by humans has humans behind it that carry responsibility, create communities, and are fun to hang out with. The new languages popping up are yet to be proven and probably aren't worth the risk of adopting now.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-14T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers</id>
+    <title>AI cyberattacks will be good for software engineers (7 minute read)</title>
+    <updated>2026-12-14T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;It was a good time to be a stonemason during the advent of gunpowder artillery as existing fortifications had to be completely redesigned and rebuilt. Existing infrastructure had to be replaced to absorb the impact of the cannon. The amount of money spent on the work was staggering, but it had to be done. The 2030s will likely be a good time to be a software engineer as companies will need standing armies of competent engineers for disaster recovery.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.seangoedecke.com/ai-cyberattacks-will-be-good-for-software-engineers/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-14T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=uLkagm&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>The World's Hardest Math Class Has a Brutal New Problem—and AI Can't Solve It (17 minute read)</title>
+    <updated>2026-12-14T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Harvard University's Math 55 course is known as the hardest math class in the world. The course hit a record for enrollment this year. This year's students were the first to take the class with math being rewritten all around them. When not doing homework, Math 55 students are now thinking about the ultimate open problem in math: the future of math itself.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa?st=uLkagm&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-14T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://michaelrbock.com/most</id>
+    <title>The most interesting question in the world right now (7 minute read)</title>
+    <updated>2026-12-14T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;There are two reasons AI isn't doing all of the knowledge work today: there isn't enough diffusion, or the technology and models aren't ready yet. Companies working on diffusion will do well across a lot of verticals by bringing intelligence into the economy via context, harnesses, change management, and elbow grease. There is still a lot of work to do to reach into every corner of the economy and find and extract knowledge work data for AI labs to train on. However, once this is depleted, the only training path will be to generate synthetic tasks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://michaelrbock.com/most/"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-14T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://portablemarkdown.com/</id>
+    <title>Portable Markdown (Website)</title>
+    <updated>2026-12-14T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Portable Markdown holds text, styles, fonts, and images so PMD viewers can reproduce the same line and page breaks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://portablemarkdown.com/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://safe-c-project.github.io/</id>
+    <title>Memory safe C and C++ (Website)</title>
+    <updated>2026-12-14T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Safe and Safe C++ are verifiably safe subsets of ISO C and C++ with advanced analysis that can find memory bugs at compile time, like Rust.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://safe-c-project.github.io/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.isambrooks.com/p/ais-unused-gigawatts</id>
+    <title>AI's Unused Gigawatts (26 minute read)</title>
+    <updated>2026-12-14T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Utilities have lined up the power, and data centers are barely using it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.isambrooks.com/p/ais-unused-gigawatts"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://genaipod.substack.com/p/migration-factory</id>
+    <title>How long does a Rust rewrite take with AI? (11 minute read)</title>
+    <updated>2026-12-14T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Bun merged its rewrite in 11 days, while GitHub took 101 days to port the Copilot runtime.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://genaipod.substack.com/p/migration-factory"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://lethain.com/everything-that-hasnt-changed</id>
+    <title>Everything that hasn't changed (11 minute read)</title>
+    <updated>2026-12-14T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Most of the mechanisms in startups still remain surprisingly intact despite all of the buzz around LLMs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://lethain.com/everything-that-hasnt-changed/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://science.caseyhandmer.com/alzheimers</id>
+    <title>I found dozens of re-used images in Alzheimer's papers (38 minute read)</title>
+    <updated>2026-12-14T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Alzheimer's research has a well-documented record of unreliable work.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-14"&gt;TLDR · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://science.caseyhandmer.com/alzheimers/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk2ODcwNiwiZXhwIjoxNzk3NTczNTA2LCJhcnRpY2xlSWQiOiJUUFVEQklUM0JaTVkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.lzqDOOtyiRk_Nvbr-ePlAPnELBwmz9h7p4fsNFl2IRY&amp;amp%3Butm_source=tldrnewsletter</id>
     <title>Huang Is Turning Nvidia Into World's Gatekeeper of AI Computing (7 minute read)</title>
@@ -1279,155 +1419,5 @@
     <category term="TLDR"/>
     <category term="Quick Links"/>
     <published>2026-12-01T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors</id>
-    <title>Cryptographers form review group in the midst of rumors over encryption discoveries (2 minute read)</title>
-    <updated>2026-11-30T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The Cryptography Incident Review Group was established by a group of academic and industry cryptographers to review advances in cryptanalysis and help organizations respond to potential breaks in encryption. It has members from universities and research institutions across the US, Europe, and Asia, as well as industry. The group has not said whether its work is connected to current developments in the AI discussion. It has not published how it will choose incidents to review, how it will publish findings, or whether it has formal authority.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://cyberscoop.com/cryptography-incident-review-group-ai-encryption-rumors/"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-30T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjAwNjQ4OCwiZXhwIjoxNzk2NjExMjg4LCJhcnRpY2xlSWQiOiJUUDY4SlhLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.8xeec-ACgxn4dnGxREMKLnc3jjG6TRv-NsO_ah9cqo8&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>OpenAI Says Apple Pressured Suppliers to Shun Its Devices (5 minute read)</title>
-    <updated>2026-11-30T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI has accused Apple of undermining its supplier relationships and using unfair employment agreements to prevent talent from jumping ship. Apple is also accused of stealing OpenAI's trade secrets. The accusations were in response to Apple's lawsuit against OpenAI for allegedly orchestrating a campaign to steal trade secrets via job candidates and hires from Apple. Apple says that OpenAI's counterclaims are a transparent attempt to distract from the extensive evidence in Apple's lawsuit.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.bloomberg.com/news/articles/2026-11-27/openai-says-apple-pressured-suppliers-to-shun-its-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NjAwNjQ4OCwiZXhwIjoxNzk2NjExMjg4LCJhcnRpY2xlSWQiOiJUUDY4SlhLSkg2VjYwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.8xeec-ACgxn4dnGxREMKLnc3jjG6TRv-NsO_ah9cqo8&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-11-30T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces</id>
-    <title>Samsung will reportedly reveal its first humanoid robot at CES (1 minute read)</title>
-    <updated>2026-11-30T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Samsung is hoping the better hand manipulation in its humanoid robot will help differentiate the product from its competition. The board recently reviewed a prototype of the robot, which will be revealed at CES 2027. The robot reportedly interacts reliably with objects in factory and manufacturing settings. The company is using the same precision machining and assembly techniques used with its smartphones to achieve 'human-like' dexterity for its robots' hands.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.engadget.com/2330261/samsung-will-reportedly-reveal-its-first-humanoid-robot-at-ces/"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-30T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab</id>
-    <title>Can Claude Work in a Lab? (6 minute read)</title>
-    <updated>2026-11-30T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Researchers let Claude run a simulated chemistry lab for two weeks. The model correctly weighed, sealed, and furnaced every program. However, it still delivered the wrong material in the end because one bottle of zinc was not what its label said. The agent knew the chemistry, but it lacked the habits scientists picked up through experience.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://algoroxyolo.github.io/blog/2026/can-claude-work-in-a-lab/"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-11-30T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations</id>
-    <title>Code-driven AI illustrations are more useful than images from dedicated image models (6 minute read)</title>
-    <updated>2026-11-30T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Frontier LLMs can now produce useful 2D and 3D images that are defined using code. These code-based images can easily be tweaked without any of the weirdness that comes from iterating with a text-input, image-output model. For explanatory diagrams, editable poster designs, UI components, visualizations, and assets for games, code-driven images are better than images generated by dedicated image models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-30T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://jonathannen.com/cold-cases</id>
-    <title>How effective are Cold Reads for Agentic Review? (3 minute read)</title>
-    <updated>2026-11-30T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The cold read approach for agents involves passing the diff and the codebase to an empty agent and getting it to describe the change, and having a separate judge compare the original full change with the cold read. The judge gives a grade that measures how well the change (description, diff, and history) agrees with the interpretation of the diff. Anything that isn't an A is not eligible for automerge. The cold read provides a short feedback loop, and for loop engineering, a short loop is worth a lot.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://jonathannen.com/cold-cases/"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-30T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's community (2 minute form)</title>
-    <updated>2026-11-30T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. &lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Apply here to join. &lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-11-30T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html</id>
-    <title>Contra Scott on SURA (57 minute read)</title>
-    <updated>2026-11-30T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;SURA (Stop Unilaterally, Raise Awareness) is the idea that employees at frontier AI companies should immediately stop working and explain their concerns to the world's media and governments if they believe that they're recklessly building potentially world-ending technology. Some opponents to this say that AI companies should instead accelerate development towards super powerful and dangerous AI with as much lead time as possible before everyone else, then work on improving its safety, and then release the model at the last possible moment before non-aligned companies beat them. This post details why both are bad plans and offers an alternative path to AI safety.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://vitalik.eth.limo/general/2026/11/28/contra_scott_on_sura.html"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-30T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.lisnewsletter.com/p/technology-isnt-destiny</id>
-    <title>Technology Isn't Destiny (22 minute read)</title>
-    <updated>2026-11-30T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Economic growth and technological advancement should ultimately serve human flourishing. We should evaluate technologies by the lives they enable people to live. Extraordinary periods of technological invention should be accompanied by an equally ambitious period of social and institutional invention. The same creativity and intellectual energy we devote to building new technologies should be used and applied to the question of how we want to live.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.lisnewsletter.com/p/technology-isnt-destiny"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-30T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.oliviali.me/freebiotics</id>
-    <title>Freebiotics (5 minute read)</title>
-    <updated>2026-11-30T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;ZBiotics' probiotic is patented, but there are ways to manufacture similar products at home.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.oliviali.me/freebiotics"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences</id>
-    <title>Intel faced a choice: Give Trump 10% or face the consequences (13 minute read)</title>
-    <updated>2026-11-30T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Intel's board could choose not to accept the offer, but the rejection would have unpredictable consequences, as the President was expected to announce the deal in the next few days.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danilafe.com/blog/verifiable_language</id>
-    <title>So You Want to Build a Mainstream Formally Verifiable Language (38 minute read)</title>
-    <updated>2026-11-30T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Large language models have made the construction of formal proofs considerably more accessible.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danilafe.com/blog/verifiable_language/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking</id>
-    <title>Which Cryptographic Algorithms Survive AI? A Risk Ranking (15 minute read)</title>
-    <updated>2026-11-30T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The algorithms most likely to survive AI-driven cryptanalysis are those with the least mathematical structure to exploit.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://piszczek.pl/blog/cryptographic-algorithms-ai-risk-ranking"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.nijho.lt/post/designing-functions-for-ai</id>
-    <title>Designing functions for AI isn't the same as designing them for humans 🔧 (19 minute read)</title>
-    <updated>2026-11-30T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Converting an existing REST API into an MCP server, one tool per endpoint, is probably the least token-efficient way to give an AI tools.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.nijho.lt/post/designing-functions-for-ai/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://lethain.com/independent-reproduction-of-results</id>
-    <title>Shaping the industry through independent reproduction of results within our companies (6 minute read)</title>
-    <updated>2026-11-30T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Companies are losing confidence because they're not sure there's a need for software anymore, given how rapidly a good harness with a frontier model can build.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-11-30"&gt;TLDR · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://lethain.com/independent-reproduction-of-results/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:46+00:00</published>
   </entry>
 </feed>

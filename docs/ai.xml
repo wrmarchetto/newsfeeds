@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-12-11T11:00:00+00:00</updated>
+  <updated>2026-12-14T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://openai.com/index/introducing-gpt-6-3-astra</id>
+    <title>Introducing GPT-6.3 Astra (10 minute read)</title>
+    <updated>2026-12-14T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;GPT-6.3 Astra is OpenAI's new flagship, sold on frontier scores at a fraction of the price: on Terminal-Bench 4.1 it scores 67.3% against 65.8% for Claude Fable 5.2 and 61.2% for Gemini 4 Neon at $4.40 per task versus $49.98 for Fable. It is the first OpenAI model to process motion and sound directly, and a new persistent mode lets it work a single request for hours, sometimes more than a day, scoring 78.5% on OpenAI's hard math research set against 67.3% at max effort. It is rolling out now in ChatGPT and Codex, with API prices unchanged from GPT-6.2 Astra.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/gpt-6-3-astra-is-out" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openai.com/index/introducing-gpt-6-3-astra"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-14T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thinkingmachines.ai/news/inkling-2-mini-base</id>
+    <title>Inkling 2 Mini Base (7 minute read)</title>
+    <updated>2026-12-14T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Inkling 2 Mini Base is the base checkpoint from which Inkling 2 Mini was post-trained. It has now been released to facilitate open research into model character and alignment. The model provides a small but capable base that allows for cost-effective experimentation and post-training. It has been released with open weights and is available on Hugging Face and Tinker.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thinkingmachines.ai/news/inkling-2-mini-base/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-14T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model</id>
+    <title>Can You Recover a Base Model From Its Chat Model? (15 minute read)</title>
+    <updated>2026-12-14T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Sid Black fine-tuned OLMo 3 7B Instruct on plain text to see whether the base model comes back, and found it mostly does not: the run closed only 60-70% of the loss gap and reversed less than 0.1% of the post-training weight changes after 20 million tokens. Even an oracle trained against the base model's own predictions recovered 83% after 250 million tokens and was still improving when stopped. That matters because most open labs ship only post-trained models, and base models are what training-dynamics, internals, and misalignment research need.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.lesswrong.com/posts/DFQyysDAnMuhKm4ck/base-model-reversion-can-you-really-recover-a-base-model"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-14T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent</id>
+    <title>The Superpowers plugin is probably making your AI coding agent worse (4 minute read)</title>
+    <updated>2026-12-14T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Randal Olson ran 42 real coding issues through Codex with and without the Superpowers plugin, which makes the agent write a spec, a plan and tests before it codes. Solve rates fell on the strong models, Sol from 65.5% to 54.8% and Terra from 56.0% to 53.6%, and rose only on the weakest, Luna from 27.4% to 34.5%, while Sol's median cost per issue went from $0.75 to $2.19. His read is that process instructions tell strong models things they can already work out, and that goals hold up better than prescribed steps as models improve.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.randalolson.com/2026/12/12/superpowers-plugin-coding-agent"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-14T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://research.meta.ai/blog/psival</id>
+    <title>PSIVal: Measuring Personal Superintelligence Over Long Horizons (36 minute read)</title>
+    <updated>2026-12-14T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Meta Superintelligence Labs built PSIVal, a benchmark that scores personal agents on multi-week goals like buying a home, caring for a parent or changing careers, with simulated relatives, doctors' offices, and insurers that only know what they can see. On its 37 scenarios, the strongest model, Muse Wonder Full, passes 27.6% of runs at $23 a rollout, and the longest horizons force up to 38 context compactions even with a 256K window. Meta says stronger models are starting to pace their own compute, and PSIVal is the North Star it evaluates Muse against.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://research.meta.ai/blog/psival"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-14T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.fermionresearch.com/research/phonon-nano</id>
+    <title>Introducing Phonon Nano (11 minute read)</title>
+    <updated>2026-12-14T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Phonon Nano is an 8.4 MB English automatic speech recognition (ASR) model. It beats both 145 MB Whisper-base checkpoints on the AMI meeting corpus at every noise level. The model emits nothing on digital silence. It can transcribe an hour of audio in 1.8 seconds on an M5 MacBook Pro.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.fermionresearch.com/research/phonon-nano/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-14T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf</id>
+    <title>OpenAI Presents a Proposed Proof of the ABC Conjecture (120 minute read)</title>
+    <updated>2026-12-14T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI posted an 82-page preprint claiming a proof of the abc conjecture, with an explicit bound where the conjecture only asks that one exist: for coprime a + b = c, c stays below a fixed multiple of rad(abc)^(1+ε), and for rational ε the least such multiple can be computed. The paper gives a second, independent proof and extends the result to every fixed number field, and OpenAI says it worked without knowledge of Alpöge's earlier Claude-assisted announcement, whose Lean files state the results without proofs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-14T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai</id>
+    <title>Introducing Clef 2: our most accurate decision model, now on Workers AI (6 minute read)</title>
+    <updated>2026-12-14T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The open weights for Clef 2, a multimodal decision model, are now available on Hugging Face under an Apache 2.0 license. Clef 2 is more accurate and faster than Clef at the same price. The model can take up to 32 images per request, up from 4 for Clef. It doesn't accept audio or video.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-14T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.danshapiro.com/blog/2026/12/search-smuggling</id>
+    <title>Search Smuggling: How Your AI Rigs Its Research to Prove Its Point (11 minute read)</title>
+    <updated>2026-12-14T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Search smuggling is when an AI guesses an answer, then searches for websites that support that guess. It shows up when you ask LLMs to gather data to form a conclusion. It gathers the data, but searches harder for data that matches its guess. Even if the citations check out, the search was rigged.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.danshapiro.com/blog/2026/12/search-smuggling/"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-14T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants</id>
+    <title>Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act (7 minute read)</title>
+    <updated>2026-12-14T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The TRACE Act will require platforms to register anyone who uploads or downloads powerful AI models, AI agents, and hacking tools developed by foreign adversaries. Currently, anyone can download advanced cyber tools anonymously. Chinese state-backed hackers are already using free, open-source AI tools to automate attacks on American targets. Knowing who uploads and downloads these models will help the US government identify attackers and deter future attacks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-14T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cryptography-letter.ai/</id>
+    <title>A Statement from Cryptography Researchers (10 minute read)</title>
+    <updated>2026-12-14T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;After Anthropic and OpenAI restricted their models' use in cryptography research, a group of cryptography researchers published a statement asking both companies to reverse course and give the field access under narrow safeguards.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://cryptography-letter.ai/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openface.co/</id>
+    <title>OpenFace (Website)</title>
+    <updated>2026-12-14T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenFace preserves open models and data sets across BitTorrent v2 swarms, HTTP WebSeeds, and drop-in HF_ENDPOINT mirrors.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openface.co/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://ispcol.potaroo.net/2026-12/bdn.html</id>
+    <title>Big Dumb Networks (23 minute read)</title>
+    <updated>2026-12-14T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Building on top of the internet, an incredibly complex big dumb network, may require rethinking the basic networking model.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://ispcol.potaroo.net/2026-12/bdn.html"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10</id>
+    <title>Beyond tokens per second: Qwen4-35B-A3B on a GB10 (13 minute read)</title>
+    <updated>2026-12-14T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A GB10 owner put Qwen4-35B-A3B, a 35B MoE with about 3B active parameters, to work next to Qwen3.8-27B on long coding jobs buried in a 128K-token prompt and on everyday agent tasks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://runtimenotes.com/blog/beyond-tokens-per-second-qwen4-35b-a3b-on-a-gb10/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://unemploymentlabs.com/checkpoint-forensics-2</id>
+    <title>Checkpoint Forensics 2: Mainland Blackwell Clusters, Disguised B300s, and Six Chinese AI Labs (37 minute read)</title>
+    <updated>2026-12-14T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A forensic analysis found the fingerprint of Nvidia's export-controlled Blackwell GPUs in new models from Tencent and Alibaba.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://unemploymentlabs.com/checkpoint-forensics-2"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim</id>
+    <title>LLM Citations: The API Guarantees the Pointer, Not the Claim (5 minute read)</title>
+    <updated>2026-12-14T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Native citation APIs guarantee that a quoted passage exists, not that it supports the sentence next to it, and uncited prose can still carry unsupported claims.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-14"&gt;TLDR AI · 2026-12-14 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://danholloran.me/posts/llm-citations-the-api-guarantees-the-pointer-not-the-claim"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-14T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://www.tomshardware.com/tech-industry/data-centers/spacex-wins-vote-for-controversial-usd50-billion-6-gigawatt-colossus-3-ai-data-center-in-arizona-despite-huge-public-opposition-residents-boo-approval-after-nearly-10-hour-hearing-which-saw-concerns-raised-over-water-power-and-wildlife</id>
     <title>SpaceX wins vote for controversial $50 billion, 6-gigawatt Colossus 3 AI data center in Arizona (2 minute read)</title>
@@ -1319,165 +1479,5 @@
     <category term="TLDR AI"/>
     <category term="Quick Links"/>
     <published>2026-12-01T10:59:43+00:00</published>
-  </entry>
-  <entry>
-    <id>https://x.com/liquidai/status/2126374995399975380</id>
-    <title>d1.3-ultra (2 minute read)</title>
-    <updated>2026-11-30T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;d1.3-ultra is a decision model that is trained on real scanned documents, receipts, tables and long reports, and dates in local formats. It can rank options, extract data, and note time spans in audio. The model is available now in Liquid console.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://x.com/liquidai/status/2126374995399975380"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-11-30T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://flaviocopes.com/google-ai-account-bans</id>
-    <title>Google Antigravity and Gemini Neon: what gets accounts banned (and how to stay safe) (17 minute read)</title>
-    <updated>2026-11-30T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A user recently posted on X that their Google account was fully disabled and would be considered for deletion after they used their Gemini subscription. However, an update later revealed that the account ban was not caused by Antigravity. The user had not logged into that Google account for a while, and they had activated a gifted trial period on it, and that combination tripped Google's automated fraud signals. While the ban was not caused by normal Antigravity usage, it highlights the risk of tying a coding subscription to a primary Google account.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://flaviocopes.com/google-ai-account-bans/"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-11-30T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://xinyadu.github.io/blog/claude-code-sabotage.html</id>
-    <title>Does Task Framing Change How Claude Code Works? (9 minute read)</title>
-    <updated>2026-11-30T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A preliminary experiment told Claude Code its output would become AI training data, with the model and tasks unchanged. Its GPU code quality first fell 25%, but the gap shrank to an inconclusive 7% in a larger rerun.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://xinyadu.github.io/blog/claude-code-sabotage.html"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-30T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://pengandy.com/blog/2026/evals</id>
-    <title>The State of AI Evaluation: Models, Agents, Products, and Physical AI (27 minute read)</title>
-    <updated>2026-11-30T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Business should choose models based on benchmarks, but it is their own private evals that ship products. They need to build their own private suites from real work, and test their tests. Cost and effort should be considered on the same axis as quality. For physical AI, budget for reality.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://pengandy.com/blog/2026/evals/"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-30T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy</id>
-    <title>Comments on Anthropic's Strategy (67 minute read)</title>
-    <updated>2026-11-30T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's strategy is likely to race as fast as possible to the most capable AI it thinks it can control, pause to burn its lead on alignment research, then finish the intelligence explosion to gamble on a pivotal act. The strategy is deeply flawed. Before wielding the sword, you have a responsibility to try in desperation to find a better alternative. There are only a few months left to prevent AI from extinguishing humanity and all of the future value it could create. Anthropic needs to reconsider whether its strategy is optimal.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.lesswrong.com/posts/pGey3PcpSkEhoKrnW/comments-on-anthropic-s-strategy"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-11-30T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B</id>
-    <title>NVIDIA Releases Nemotron's 30B Image Generator (8 minute read)</title>
-    <updated>2026-11-30T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Nemotron-Labs-Image generates images one visual token at a time, activating 3 billion of its 30 billion parameters per step. NVIDIA released the model weights, visual tokenizer, and inference code. Its broader framework for creating editable webpages, slides, and figures awaits legal clearance.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://huggingface.co/nvidia/Nemotron-Labs-Image-30B-A3B"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-30T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://danni763618.typeform.com/to/H1tYViME</id>
-    <title>Become a founding member of TLDR's community (2 minute form)</title>
-    <updated>2026-11-30T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TLDR is launching a curated community for AI builders to discuss best practices and the latest AI news. The best links and comments will be featured in TLDR. &lt;a href="https://danni763618.typeform.com/to/H1tYViME"&gt;Apply here to join. &lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://danni763618.typeform.com/to/H1tYViME"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-30T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/adventists-ai/sophon-realtime</id>
-    <title>Sophon-Realtime v1 (GitHub Repo)</title>
-    <updated>2026-11-30T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Sophon-Realtime v1 is an open full-duplex voice model family. The model listens while users talk, hears how they say things, and answers with a voice that laughs, sighs, and breathes when the moment calls for it. The 4B model runs on one 24 GB GPU or a 16 GB Mac. Sophon-Realtime can switch between English and Chinese at any time. Live demos are available.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/adventists-ai/sophon-realtime"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-30T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/NVIDIA/auto-ontology</id>
-    <title>Auto Ontology (GitHub Repo)</title>
-    <updated>2026-11-30T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Auto Ontology is an open library that builds context automatically from enterprise metadata, reconciles definitions across systems, and exposes it to any agent harness through MCP, CLI, and API. The context contains what each business concept means, where it lives, how it connects, how to calculate it, where it comes from, and whether to trust it. Auto Ontology enables developers to discover, ground, validate, expose, and learn context. It leads on the BIRD-Interact and BEAVER benchmarks, which test the accuracy of text-to-SQL analytics question answering in interactive flows with ambiguous user inputs and on large-scale, messy databases.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/NVIDIA/auto-ontology"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-11-30T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations</id>
-    <title>Code-Driven Illustrations Are More Useful Than Image Models (4 minute read)</title>
-    <updated>2026-11-30T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Frontier LLMs have become good enough at design that images they write as code, like SVG posters, are often more useful than dedicated image models' output. Code-based images can be edited directly, keep text consistent, and avoid pixel-image glitches. Dedicated image models remain the better fit for photorealism.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-30T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon</id>
-    <title>Reflections from Vibecheck, the formal methods hackathon (29 minute read)</title>
-    <updated>2026-11-30T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Formal methods have been deployed by experts against the most critical software and hardware targets for decades. They have now become easily applicable by non-experts to less important targets. Society runs on all sorts of 'unimportant' targets, and these are now quite easy to hack. The current best defense against this is to fund the proliferation of formal methods and make them easily and effectively usable by complete novices with access to coding agents. Vibecheck was a formal methods hackathon run during the first weekend of November that brought together experts to measure to what degree, if at all, AI uplift has made verification approachable for generic engineers. The short answer is: not enough.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.lesswrong.com/posts/nckWncJFtxyWddEeq/reflections-from-vibecheck-the-formal-methods-hackathon"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-11-30T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity</id>
-    <title>Google develops Bundles and Agent creation for Antigravity (1 minute read)</title>
-    <updated>2026-11-30T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Google is building Bundles, curated plugin sets for common roles, plus a screen for creating custom agents in Antigravity.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.testingcatalog.com/google-develops-bundles-and-agent-creation-for-antigravity/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.nijho.lt/post/designing-functions-for-ai</id>
-    <title>Designing functions for AI isn't the same as designing them for humans (20 minute read)</title>
-    <updated>2026-11-30T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Reworking MindRoom's tool design led to a dramatic reduction in necessary functions and token usage.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.nijho.lt/post/designing-functions-for-ai/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration</id>
-    <title>R&amp;D compute explains much of Anthropic's acceleration (1 minute read)</title>
-    <updated>2026-11-30T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's R&amp;amp;D acceleration comes as much from scaling R&amp;amp;D compute as from AI productivity gains.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.lesswrong.com/posts/Foq3GrbvKoLGbfxdc/r-and-d-compute-explains-much-of-anthropic-s-acceleration"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://verified-garbage.dev/posts/announcing-verified-garbage</id>
-    <title>Verified Garbage: An Experimental Formally Verified Cryptography Library (4 minute read)</title>
-    <updated>2026-11-30T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Verified Garbage is an experimental cryptography library written entirely by LLMs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://verified-garbage.dev/posts/announcing-verified-garbage/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://saybackend.com/blog/code-mode-explained</id>
-    <title>Code Mode Explained: Why AI Agents Write Code Instead of Tool Calls (1 minute read)</title>
-    <updated>2026-11-30T10:59:45+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI agents write code directly instead of making tool calls to enhance efficiency and flexibility.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-11-30"&gt;TLDR AI · 2026-11-30 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://saybackend.com/blog/code-mode-explained/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-11-30T10:59:45+00:00</published>
   </entry>
 </feed>
