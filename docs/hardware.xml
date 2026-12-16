@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/hardware.xml</id>
   <title>TLDR Hardware</title>
-  <updated>2026-12-14T11:00:00+00:00</updated>
+  <updated>2026-12-16T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,126 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test</id>
+    <title>OpenAI's Jalapeño Chip Posts Up to 17x Vera Rubin's Efficiency on an Agentic Benchmark (6 minute read)</title>
+    <updated>2026-12-16T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Jalapeño is OpenAI's first in-house AI chip, built with Broadcom. On SemiAnalysis's AgentX benchmark, which replays 393 real Claude Code sessions with their branching subagents and heavy prompt caching, it served 22.1M tokens per second per megawatt of facility power. Nvidia's Vera Rubin NVL72 served 1.29M at the same ~4.4 s P90 latency. That ratio comes from a single point: one model, FP4, one latency target. SemiAnalysis had previously found the two roughly even on performance per dollar.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-16T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use</id>
+    <title>Warren Bill Would Tax Large Data Centers Up to 20 Cents per kWh (4 minute read)</title>
+    <updated>2026-12-16T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Senator Elizabeth Warren's bill would tax data centers with at least 20 MW of peak demand 10 cents per kWh of electricity they use, and facilities over 500 MW 20 cents. Utilities would report each site's usage to Treasury, and the rate would rise with inflation. Yale's Budget Lab estimates more than $440 billion over a decade. Data centers used 4.7% of US electricity in 2024, and a DOE report projects they could reach nearly 12% by 2030. The bill's co-sponsors are all Democrats.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://time.com/article/2026/12/15/elizabeth-warren-to-file-bill-to-tax-data-centers-for-energy-use"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-16T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.comma.ai/1.0release</id>
+    <title>comma Ships openpilot 1.0 With Fully End-to-End Driving (7 minute read)</title>
+    <updated>2026-12-16T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;openpilot is comma's open-source driver-assistance software. Version 1.0 lets the neural net plan speed as well as steering, so the system now stops for red lights and slows for curves by default, and reads brake lights alongside radar. The models are pretrained on 2 million one-minute driving clips, then refined with reinforcement learning inside a 3.91B-parameter learned world model. A new driver-monitoring model sounds an alarm after 10 seconds of detected sleep.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.comma.ai/1.0release"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-16T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets</id>
+    <title>New Approaches Open The Door To Mass-Market Chiplets (14 minute read)</title>
+    <updated>2026-12-16T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Reusable chiplets could reduce development costs and time to market, allowing multi-vendor sourcing and improved design flexibility. Advances in connectivity, packaging, and simulation are easing the integration of independent chiplets, though challenges remain in interoperability and verification. Industry moves towards standardized interfaces and packages, like UCIe and optical chiplets, aim to boost chiplet adoption across sectors.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://semiengineering.com/new-approaches-open-the-door-to-mass-market-chiplets/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-16T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.axios.com/2026/12/15/hermeus-diu-largest-contract-quarterhorse</id>
+    <title>Hermeus Lands DIU's Largest-Ever Contract to Turn Quarterhorse Into a Strike Drone (2 minute read)</title>
+    <updated>2026-12-16T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Quarterhorse is Hermeus' uncrewed, F-16-sized jet. It has flown at nearly Mach 1.8 and already released weapons at supersonic speed. Under a $929 million DIU expansion with a $1.15 billion ceiling, Hermeus will configure and test it for long-range strike, with Anduril on autonomy, Pratt &amp;amp; Whitney on propulsion, and Northrop Grumman on mission systems. It's still unclear which military service will end up buying it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.axios.com/2026/12/15/hermeus-diu-largest-contract-quarterhorse"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-16T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://spectrum.ieee.org/ai-painting-dynamic-brushstroke</id>
+    <title>AI Agents Guide Robot to Paint With More Dynamic Brushstrokes (5 minute read)</title>
+    <updated>2026-12-16T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI agents guide a robotic arm to paint with dynamic brushstrokes that mimic human artistry. Evaluated by 80 people and LLMs, the new system scored higher in expressiveness and human-likeness than other AI methods. Future improvements aim to reduce redundant strokes and enhance real-time corrections.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://spectrum.ieee.org/ai-painting-dynamic-brushstroke"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-16T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14</id>
+    <title>Cloudflare Signs $8.6B Deal to Run CPUs for an Unnamed AI Company's Agents (2 minute read)</title>
+    <updated>2026-12-16T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The seven-year deal is mostly CPU compute, not GPUs: $7.9 billion of it is for dedicated CPU infrastructure, aimed at running AI agents, plus a commitment of more than $750 million in cloud services. It's the first time Cloudflare has dedicated hardware to a single customer. Cloudflare plans to deliver about 45% of the capacity by the end of Q2 2027 and all of it by the end of 2027, and it will spend about $2.3 billion of cash on new equipment. It raised its full-year revenue forecast to about $2.99 billion.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.reuters.com/technology/cloudflare-signs-86-billion-ai-deal-raises-revenue-forecasts-2026-12-14/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-16T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster</id>
+    <title>SpaceX Sets Starship Flight 16 for Sunday With Fixes to Catch the Booster (4 minute read)</title>
+    <updated>2026-12-16T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;On Flight 15, SpaceX caught a Starship upper stage for the first time, but Super Heavy cut its boostback burn short on low propellant and had to divert offshore. For Flight 16, SpaceX is holding more propellant in reserve for the booster's return and landing burns and carrying 24 Starlink V3 satellites, two fewer than last time. The booster catch is planned about six to eight minutes after liftoff and the ship catch about 22 hours later, which would make this the first flight to catch both. It's also the last Starship flight from Texas before launches move to Florida.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-16T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power</id>
+    <title>Shine Fusion Raises Over $300M to Fund Fusion Power by Making Medical Isotopes First (3 minute read)</title>
+    <updated>2026-12-16T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Shine uses fusion neutrons to set off fission in liquid low-enriched uranium, which produces molybdenum-99 for medical imaging at what the company says is 80% less cost.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis</id>
+    <title>So Many Satellites, So Few Rockets: 6 Ideas to Fix the Launch Crisis (8 minute read)</title>
+    <updated>2026-12-16T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SpaceX has mostly stopped selling commercial Falcon 9 launches for missions after 2028 and isn't broadly offering Starship rides, which leaves Western satellite operators with a backlog and no ready replacement.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/space/2026/12/so-many-satellites-so-few-rockets-6-ideas-to-fix-the-launch-crisis"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rivian.com/stories/r2-premium-is-here-starting-at-51990</id>
+    <title>Rivian's R2 Premium Starts at $51,990 With 345 Miles of Range (4 minute read)</title>
+    <updated>2026-12-16T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The R2, Rivian's smaller SUV, opens orders for its 365 hp rear-drive Premium trim at $51,990 with up to 345 miles of preliminary EPA-cycle range.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://rivian.com/stories/r2-premium-is-here-starting-at-51990"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thedefiant.io/frontier/infrastructure/fcc-clears-rocket-lab-s-acquisition-of-iridium</id>
+    <title>FCC Clears Rocket Lab's $8B Iridium Acquisition (2 minute read)</title>
+    <updated>2026-12-16T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The FCC approved the license transfers for Rocket Lab's roughly $8 billion purchase of Iridium's 66-satellite LEO network and turned down SpaceX, Ligado, and Globalstar's requests to delay it or add conditions.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-16"&gt;TLDR Hardware · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thedefiant.io/frontier/infrastructure/fcc-clears-rocket-lab-s-acquisition-of-iridium"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:49+00:00</published>
+  </entry>
   <entry>
     <id>https://www.wsj.com/tech/the-one-millisecond-test-designed-to-keep-nvidia-ai-chips-out-of-china-e1d9080f?st=LMz1AQ&amp;amp%3Breflink=desktopwebshare_permalink%3Futm_source%3Dtldrhardware</id>
     <title>The One-Millisecond Test Designed to Keep Nvidia AI Chips Out of China (6 minute read)</title>

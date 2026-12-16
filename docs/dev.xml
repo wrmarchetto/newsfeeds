@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-15T11:00:00+00:00</updated>
+  <updated>2026-12-16T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://developer.chrome.com/blog/new-in-webgpu-157-160</id>
+    <title>What's New in WebGPU in Chrome 157 to 160 (6 minute read)</title>
+    <updated>2026-12-16T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A renderer has to keep track of which triangle is closest to the camera at each pixel. On supported devices, a shader can now pack the depth and triangle ID into two 32-bit values and update them together in one atomic operation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://developer.chrome.com/blog/new-in-webgpu-157-160"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-16T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://jo3-l.dev/posts/chonky-sdk</id>
+    <title>How Two SDKs Added 75 MB to a Go Binary (5 minute read)</title>
+    <updated>2026-12-16T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A Go app called one SDK method but shipped roughly 500 from OpenAI and Anthropic. The app also used html/template, whose runtime method lookups kept the linker from stripping unused methods. Switching to direct HTTP requests sped up builds.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://jo3-l.dev/posts/chonky-sdk/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-16T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dhruvahuja.me/posts/python-function-inspection</id>
+    <title>The Limits of Python Function Inspection (12 minute read)</title>
+    <updated>2026-12-16T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Can a checker tell what a Python function will call before it runs? This walkthrough builds a checker that follows names through module globals and built-ins. When a caller supplies the function as an argument, the source alone can't tell the checker which code will run.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://dhruvahuja.me/posts/python-function-inspection/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-16T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings</id>
+    <title>Why Developers Shouldn't Concatenate Translated Strings (3 minute read)</title>
+    <updated>2026-12-16T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Putting a privacy policy link after a translated sentence fragment forces every language to put the link last. Give translators the whole sentence and pass the URL as a variable so they can move the link where it belongs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://ivylocalization.com/articles/why-devs-shouldnt-concatenate-translated-strings"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-16T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://quin.fyi/posts/paperback-rust.html</id>
+    <title>Rewriting Paperback in Rust, Mostly by Hand (12 minute read)</title>
+    <updated>2026-12-16T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A document reader kept a pointer to a document after its owner had freed it. Rewriting the app in Rust stopped that class of bug in the new code, but the maintainer spent much of the next year fixing similar bugs in the C++ libraries underneath.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://quin.fyi/posts/paperback-rust.html"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-16T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://go.dev/blog/llm-era</id>
+    <title>Go Contributions in the LLM Era (7 minute read)</title>
+    <updated>2026-12-16T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Go now expects contributors to review their own submissions and explain every line they change, including code an AI tool wrote. Bug reports also need to explain who's affected. Maintainers may close submissions that skip those steps without reviewing them.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://go.dev/blog/llm-era"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-16T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/danieldaeschle/rusty-teams</id>
+    <title>Rusty Teams (GitHub Repo)</title>
+    <updated>2026-12-16T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This unofficial Microsoft Teams client opens chats from a local cache while it syncs new messages. It relies on the same APIs as the Teams web app, so changes on Microsoft's end can break it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/danieldaeschle/rusty-teams"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-16T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/HaD0Yun/CozyClay</id>
+    <title>CozyClay (GitHub Repo)</title>
+    <updated>2026-12-16T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;CozyClay lets you position characters, move the camera and cut between shots in a browser-based 3D editor. You can export a rough video and a prompt that give a video model a reference for the scene.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/HaD0Yun/CozyClay"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-16T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/amElnagdy/delegate-skills</id>
+    <title>delegate-skills (GitHub Repo)</title>
+    <updated>2026-12-16T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An agent can hand a refactor to one coding CLI and the tests to another. You can assign a default tool to each kind of work, then review the resulting changes and decide what to commit.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/amElnagdy/delegate-skills"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-16T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem</id>
+    <title>A Bird Hidden in the Gaussian Primes (4 minute read)</title>
+    <updated>2026-12-16T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Plot Gaussian primes on a grid and connect points one diagonal step apart. A search far from the origin turned up a cluster of 27 primes that looks like a bird. The post includes the code for repeating the search.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://garyrobinson.net/2026/12/09/gaussian-primes-and-the-moat-problem/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-16T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/institute/scaling-agents</id>
+    <title>How Agent Teams Scale at Anthropic (27 minute read)</title>
+    <updated>2026-12-16T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic tested how quickly groups of agents could reach a target score on engineering, math, and science tasks. Larger teams often got there faster, but smaller teams could catch up given enough time.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.anthropic.com/institute/scaling-agents"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-16T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it</id>
+    <title>AI Was Cheap Until We Couldn't Work Without It (11 minute read)</title>
+    <updated>2026-12-16T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A morning of coding with Codex can leave a developer with less capacity for advanced reasoning in ChatGPT that afternoon. Shared usage limits make it harder for small teams to predict how much work a monthly subscription will cover.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-16T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://docs.fly.io/sprites/sprites-2/overview</id>
+    <title>Sprites 2 (Website)</title>
+    <updated>2026-12-16T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Fly.io lets you fork a Linux environment from a disk checkpoint, leaving memory and running processes behind.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://docs.fly.io/sprites/sprites-2/overview"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms</id>
+    <title>Faster Lossless Compression With Language Models (20 minute read)</title>
+    <updated>2026-12-16T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;On agent logs and Wikipedia text, Voyage AI reports that ilogs ran 26 times as fast as paq8px at level 8 while achieving a 1.4 times higher compression ratio.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://amplifying.ai/research/coding-agents-2026</id>
+    <title>Coding Agents in 2026 (21 minute read)</title>
+    <updated>2026-12-16T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;In a JetBrains survey, 90% of professional developers reported using a coding agent at work at least once a week.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://amplifying.ai/research/coding-agents-2026"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/lostfnm/hotd0g</id>
+    <title>hotd0g (GitHub Repo)</title>
+    <updated>2026-12-16T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The hotd0g repository documents a security vulnerability in iOS.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-16"&gt;TLDR Dev · 2026-12-16 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/lostfnm/hotd0g"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-16T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://webkit.org/blog/18661/webkit-features-for-safari-27-3</id>
     <title>WebKit Features for Safari 27.3 (53 minute read)</title>
