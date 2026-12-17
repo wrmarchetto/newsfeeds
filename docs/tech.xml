@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-16T11:00:00+00:00</updated>
+  <updated>2026-12-17T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,136 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?st=So7bm4&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Uber Is Planning to Launch a Credit Card for Loyal Members Again (3 minute read)</title>
+    <updated>2026-12-17T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Uber is planning to launch a new credit card for Uber One members. The company previously attempted to launch a credit card in 2017 but shut down the effort in 2021 after seeing lower-than-expected uptake and high exposure to risky borrowers. An initial proposal suggests the new card will provide rich Uber Cash rewards on rides, delivery, Uber Rentals, and Uber Hotels. The prior card had more than a million applications within a year and a half of its launch and $50 million of weekly total card spend at its peak.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?st=So7bm4&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-17T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4Nzc2MCwiZXhwIjoxNzk4MDkyNTYwLCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.TkrGvm9JkwxLanfeejn_AxNKxQEwv7nGkUw2VYN6xPo&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Anthropic, Arm Partner on Standard for AI to Operate Devices (3 minute read)</title>
+    <updated>2026-12-17T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic and Arm have partnered to work on the MHS software standard, which allows AI tools to work better with robotics, science, manufacturing, and other hardware. The project aims to help AI agents remotely operate machinery. The top AI developers are increasingly looking to apply advances in AI to the physical world. Arm owns the most widely used technology in the semiconductor industry. This partnership provides Anthropic a gateway beyond web interfaces on phones and computers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4Nzc2MCwiZXhwIjoxNzk4MDkyNTYwLCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.TkrGvm9JkwxLanfeejn_AxNKxQEwv7nGkUw2VYN6xPo&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-17T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup</id>
+    <title>Everyone's pivoting to military space—except this deep space startup (4 minute read)</title>
+    <updated>2026-12-17T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Lore Space is a science-based space startup launched by Lauren Lyons, a SpaceX alum who also had stints at Blue Origin and Firefly Aerospace. The company is working toward an initial mission to Mars in the 2028 window. Its initial spacecraft will aim to reach orbit around Mars, turn on science payloads, and relay data back to Earth at twice the rate of existing spacecraft there. The company is designing its platform to be ITAR-free to make it easier to collaborate with space agencies, research institutions, and commercial customers around the world.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-17T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html</id>
+    <title>Beyond the hype: The race to bring robots into everyday life in Asia (7 minute read)</title>
+    <updated>2026-12-17T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Companies around Asia are starting to roll out robots, including humanoids, in real-world deployments. One of the reasons for the physical AI push is motivated by an aging population. The elderly companion robot market is projected to more than triple in size globally to $16.7 billion by 2034. Investments in research and development of physical and AI robots have expanded to address the anticipated labor shortage.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-17T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms</id>
+    <title>Way faster lossless compression with LLMs (28 minute read)</title>
+    <updated>2026-12-17T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Large language models excel at compressing data, but this usually comes at a prohibitively high cost. ilogs co-optimizes a small large model and a compression engine for lossless text compression. It features a 26x speedup and 1.4x better compression than paq8px -8 on agent logs and Wikipedia. ilogs has been tested on Linux and Mac, and it comes with checks for guaranteed lossless compression.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-17T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal</id>
+    <title>If you're watching your token budget, screenshots are a great deal (13 minute read)</title>
+    <updated>2026-12-17T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI can easily identify apps and figure out where users are in the UI and what to do next. For those building UIs, sending an AI a screenshot of the page can help reveal what might need fixing. The token cost of using screenshots is much lower than you might think. A picture really is worth a thousand words.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-17T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://guzey.com/approaching-30</id>
+    <title>Approaching 30 (7 minute read)</title>
+    <updated>2026-12-17T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Approaching 30 can put you into a reflective mood. In this thread, Alexey Guzey, who runs a venture fund, lists some of the mindsets that they have learned throughout their life. Many people find success, then stop talking to people and get detached from the world. Always keep talking to people.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://guzey.com/approaching-30/"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-17T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.cloudflare.com/radar-2026-year-in-review</id>
+    <title>A year in milliseconds: 2026 Radar Year in Review (21 minute read)</title>
+    <updated>2026-12-17T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The internet in 2026 was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents. It became a bit more secure, a lot more automated, and more connected. Cloudflare Radar's annual December review looks at what's changed. The full 2026 Cloudflare Radar Year in Review contains interactive charts, country-level breakdowns, and details about the methodology behind each number. This post covers key findings.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.cloudflare.com/radar-2026-year-in-review/"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-17T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude</id>
+    <title>Anthropic has a new remote browser in Claude (8 minute read)</title>
+    <updated>2026-12-17T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic has been gradually rolling out a remote browser option in Claude as a beta on the Pro, Max, and Ultra plans.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODE2NCwiZXhwIjoxNzk4MDkyOTY0LCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.wHhVsvNvYjfV0OK_BBxnuQShGJkEH8lN50x0zQpk64w&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Apple Scales Back Vision Pro Sales, Raising Doubts About Headset's Future (12 minute read)</title>
+    <updated>2026-12-17T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Apple Vision Pro headset is no longer available to order from Apple's online store for pickup at 99% of its retail locations in the US.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODE2NCwiZXhwIjoxNzk4MDkyOTY0LCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.wHhVsvNvYjfV0OK_BBxnuQShGJkEH8lN50x0zQpk64w&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data</id>
+    <title>AI vultures devour remains of bankrupt companies and feast on employee data (22 minute read)</title>
+    <updated>2026-12-17T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The FTC has been urged to stop sketchy bankruptcy sales, such as Google's bid to buy data from Spirit Airlines that would include employee payroll records, health information, disciplinary records, incident reports, and other confidential data.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODIxNiwiZXhwIjoxNzk4MDkzMDE2LCJhcnRpY2xlSWQiOiJUUTFFVERUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.ZEomK0FOMDQoCv6AxvC765nj6OlzHn8IoeczJAVPnRY&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (2 minute read)</title>
+    <updated>2026-12-17T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI says it cut bot-blocking rates by more than half across the top 1,000 websites on the internet over a couple of weeks in November.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODIxNiwiZXhwIjoxNzk4MDkzMDE2LCJhcnRpY2xlSWQiOiJUUTFFVERUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.ZEomK0FOMDQoCv6AxvC765nj6OlzHn8IoeczJAVPnRY&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data</id>
+    <title>A Framework for Anonymizing Unstructured Data (34 minute read)</title>
+    <updated>2026-12-17T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Meta has developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification is very low.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-17"&gt;TLDR · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:48+00:00</published>
+  </entry>
   <entry>
     <id>https://www.bloomberg.com/news/articles/2026-12-15/anthropic-ceo-amodei-spending-more-time-on-ai-lab-s-biology-work?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQwNDA4MSwiZXhwIjoxNzk4MDA4ODgxLCJhcnRpY2xlSWQiOiJUUTNFWTVLR0lGUjMwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.DxHFZL13sjsp4nhAPYGKim2A4Au-cILJODUmE9uU_7E&amp;amp%3Butm_source=tldrnewsletter</id>
     <title>Anthropic CEO Spending More Time on AI Lab's Biology Work (3 minute read)</title>

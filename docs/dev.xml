@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-16T11:00:00+00:00</updated>
+  <updated>2026-12-17T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://snyk.io/blog/building-snyk-software-factory-ai-agents</id>
+    <title>What Building Snyk's Software Factory Taught Us (10 minute read)</title>
+    <updated>2026-12-17T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Snyk found that pull requests with an AI-signed commit failed its dependency check 2.7% of the time, compared with 1.7% for the rest. With checks in place, the two groups had the same 30-day revert rate. The team makes the case for checking an agent's work independently.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://snyk.io/blog/building-snyk-software-factory-ai-agents"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-17T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://planetscale.com/blog/go-vs-rust</id>
+    <title>Go vs. Rust Under the Hood (15 minute read)</title>
+    <updated>2026-12-17T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Two goroutines increment the same field without a lock. Go compiles the code, and its race detector can flag the conflicting writes at runtime. Rust's borrow checker rejects the equivalent code before it runs because both threads need exclusive access to the same field.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://planetscale.com/blog/go-vs-rust"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-17T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.master.dev/overshooting-linear</id>
+    <title>Overshooting 1.0 in CSS linear() (10 minute read)</title>
+    <updated>2026-12-17T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A CSS transition can move an element 120 pixels on its way to a 100-pixel destination. With linear(0, 1.2 60%, 1), it reaches that peak 60% of the way through, then settles back. A few more points on either side of 1 give it a springy bounce.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.master.dev/overshooting-linear"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-17T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://news.ycombinator.com/item?id=50927814&amp;amp%3Butm_source=tldrdev</id>
+    <title>I Don't Want Your Goddamn Claude Output (Hacker News Thread)</title>
+    <updated>2026-12-17T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;It takes seconds to forward a long Claude response, but the recipient has to work out which parts matter and whether they're right. Some commenters want a colleague's own judgment. Others would settle for a clear label when an agent replies on someone's behalf.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://news.ycombinator.com/item?id=50927814&amp;amp%3Butm_source=tldrdev"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-17T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well</id>
+    <title>You Have to Be Disagreeable to Use AI Well (5 minute read)</title>
+    <updated>2026-12-17T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Repeatedly asking a coding agent to improve a patch can turn a reasonable change into something too unwieldy to merge. Developers should decide for themselves which problems are worth fixing, even when the agent makes a persuasive case.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-17T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class</id>
+    <title>Lessons From a Graduate Programming Languages Class (7 minute read)</title>
+    <updated>2026-12-17T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;When a program behaves in a way you can't explain, try building a tiny language that reproduces just that behavior. A graduate course uses these stripped-down models to explore how state, names, and types interact.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-17T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.meta.ai/models/muse-ember</id>
+    <title>Muse Ember 1.1 (Website)</title>
+    <updated>2026-12-17T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Meta's Muse Ember 1.1 accepts text, images, audio, and video in the same workflow. Developers can use it to run small tasks in parallel, such as extracting fields from documents or making targeted code changes, while a larger model handles planning.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://dev.meta.ai/models/muse-ember"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-17T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://sebastienros.github.io/SharpFlare</id>
+    <title>SharpFlare (Website)</title>
+    <updated>2026-12-17T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SharpFlare compiles C# into standalone WebAssembly modules for Cloudflare Workers. You can define an HTTP API or scheduled job in a single Worker.cs file and deploy it with Wrangler.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://sebastienros.github.io/SharpFlare"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-17T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1</id>
+    <title>Gemini Live 1 and Gemini Live Duplex 1 (8 minute read)</title>
+    <updated>2026-12-17T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Gemini Live Duplex 1 can listen and watch live video while it speaks, so you can interrupt it or show it something mid-answer. Gemini Live 1 supports more than 70 languages. Both models are available through Google's Live Interactions API.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-17T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://sebastian.io/blog/tracking-ios-storage-system-data</id>
+    <title>What's Using All My System Data on iOS? (5 minute read)</title>
+    <updated>2026-12-17T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;On one iPhone, 435 copies of a discarded Google Photos cache took up 34 GB. This walkthrough shows how to group files in an iOS storage report by folder and trace the space back to an app.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://sebastian.io/blog/tracking-ios-storage-system-data"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-17T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.peng.ly/ai-fake-customers-are-real-people</id>
+    <title>AI's Favorite Fake Customers Are Twelve Real People (6 minute read)</title>
+    <updated>2026-12-17T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Asked to create testimonials and team pages without searching the web, four models picked the same 12 Unsplash portraits for 63 of 68 photo slots. One face turned up on the homepages of 20 financial businesses in a single day.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.peng.ly/ai-fake-customers-are-real-people"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-17T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.fast.ai/posts/2026-12-09-problem-finding</id>
+    <title>What AI Misses About Problem Solving (8 minute read)</title>
+    <updated>2026-12-17T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;In a study of art students, critics rated the drawings of students who spent longer rearranging objects as more original. AI tools encourage us to start solving a problem before we've explored other ways to frame it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.fast.ai/posts/2026-12-09-problem-finding/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-17T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</id>
+    <title>Advancing Frontier Cyber Defense With Gemini Titanium (9 minute read)</title>
+    <updated>2026-12-17T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google is making Gemini Titanium available to approved partners through Fairwind Beacon, a new program tier for critical infrastructure defense and specialized security testing.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tanstack.com/blog/announcing-tanstack-hotkeys-v1</id>
+    <title>TanStack Hotkeys 1.0 (14 minute read)</title>
+    <updated>2026-12-17T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The team behind TanStack Hotkeys explains why matching shortcuts by character alone can break Ctrl+K on a Korean keyboard.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tanstack.com/blog/announcing-tanstack-hotkeys-v1"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://pydantic.dev/articles/frontend-observability-launch</id>
+    <title>Tracing a Slow Click in Pydantic Logfire (7 minute read)</title>
+    <updated>2026-12-17T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Logfire connects browser interactions to backend traces so you can see how much of a delay happened before the request even left the browser.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://pydantic.dev/articles/frontend-observability-launch"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.com/changelog/rust-sdk-for-claude-api</id>
+    <title>The Claude API Gets a Rust SDK (1 minute read)</title>
+    <updated>2026-12-17T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's public beta supports typed requests, streaming responses, and OpenTelemetry tracing.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-17"&gt;TLDR Dev · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.com/changelog/rust-sdk-for-claude-api"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://developer.chrome.com/blog/new-in-webgpu-157-160</id>
     <title>What's New in WebGPU in Chrome 157 to 160 (6 minute read)</title>

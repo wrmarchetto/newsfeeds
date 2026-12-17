@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-12-16T11:00:00+00:00</updated>
+  <updated>2026-12-17T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</id>
+    <title>Gemini Titanium (9 minute read)</title>
+    <updated>2026-12-17T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google introduced Gemini Titanium, a frontier cybersecurity model built for cyber defense. In tests on Chrome's code, it found 5x more verified vulnerabilities than competing models in its class.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-17T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://research.meta.ai/blog/muse-video2-and-image2</id>
+    <title>Meta's Muse Video 2 and Muse Image 2 (2 minute read)</title>
+    <updated>2026-12-17T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Meta released Muse Video 2 and Muse Image 2, new models for making and editing video and images. Video clips run up to 30 seconds and can use images, video, or audio as references.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://research.meta.ai/blog/muse-video2-and-image2"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-17T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://typesafe.ai/blog/jev-1-16</id>
+    <title>Jev 1.16 (6 minute read)</title>
+    <updated>2026-12-17T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Jev 1.16 will feature long-term support. It will have a 12-month deprecation notice, with a guaranteed lifespan of 24 months. The model will be a strict improvement for all use cases. Deprecation notices for 1.13 and 1.14 will be issued next month. Jev will expand to regions beyond the US next year.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://typesafe.ai/blog/jev-1-16"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-17T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://hamel.dev/blog/posts/benchmarks/index.html</id>
+    <title>Lies, Damned Lies, and AI Benchmarks (32 minute read)</title>
+    <updated>2026-12-17T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Public AI benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. However, researchers keep finding serious flaws in popular benchmarks. Benchmarks will always have flaws, but there are several factors incentivizing AI benchmarks to be intentionally misleading. Never rely on a single third-party benchmark score for decision-making, especially when comparing models that are close in performance. Looking at the data continues to be the highest ROI activity in AI.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://hamel.dev/blog/posts/benchmarks/index.html"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-17T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://epoch.ai/publications/inference-scaling-research-mathematics</id>
+    <title>Testing the Limits of Inference Scaling for Mathematics (17 minute read)</title>
+    <updated>2026-12-17T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Giving AI models bigger budgets kept paying off on hard, unsolved math problems in Epoch AI's experiment, which cost about $4.5 million. The gains held as runs got longer and more agents worked together. The models solved six problems with no previously published solution.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://epoch.ai/publications/inference-scaling-research-mathematics"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-17T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling</id>
+    <title>How to Fit End-to-End Scaling Laws (26 minute read)</title>
+    <updated>2026-12-17T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Pretraining, SFT, and verifiable RL on code and math obey the same IsoFLOP scaling laws as pretraining alone. Sizing a base model for pretraining cross-entropy alone is suboptimal once post-training is included. Pretraining and post-training need to be sized jointly.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-17T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1</id>
+    <title>Gemini Live 1 and Gemini Live Duplex 1 (7 minute read)</title>
+    <updated>2026-12-17T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations. Duplex 1 can see, listen, and talk at the same time, and it debuts at #1 on the Artificial Analysis Speech-to-Speech Index.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-17T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://sgl-project.github.io/sglang-omni</id>
+    <title>SGLang-Omni (Website)</title>
+    <updated>2026-12-17T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SGLang-Omni is a model server that can transcribe audio, generate speech, and serve models that accept audio, images, and video through OpenAI-compatible APIs. It can stream transcripts and speech as they are generated. SGLang-Omni supports CUDA, Apple Silicon, Ascend NPU, Intel XPU, Intel CPU, and MUSA. Model support varies by platform.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://sgl-project.github.io/sglang-omni/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-17T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/blog/tokenizers-v1-release</id>
+    <title>tokenizers v1.0.0: Faster. Correct. Everywhere (20 minute read)</title>
+    <updated>2026-12-17T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Hugging Face's tokenizers library reached version 1.0, running up to 50x faster than its last stable release. It produces the same token IDs as before in 99.99% of cases. It works in Python, Rust, and JavaScript, and a new WebAssembly version runs in browsers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://huggingface.co/blog/tokenizers-v1-release"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-17T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.cloudflare.com/crawler-waste-freshness</id>
+    <title>So much crawling goes to waste. We looked at how to make it smarter. (13 minute read)</title>
+    <updated>2026-12-17T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cloudflare's research highlights that 32% of crawler requests are redundant, often fetching unchanged content, causing unnecessary server strain and wasted resources. Search crawlers particularly contribute to this issue by frequently revisiting pages to update indexes but lack prior knowledge of content changes. Proposed remedies include utilizing Cloudflare's network insights to inform crawlers of content changes, thereby reducing redundant requests and ensuring fresher results.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.cloudflare.com/crawler-waste-freshness"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-17T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cognition.com/blog/zellic-joining-cognition</id>
+    <title>Cognition is acquiring Zellic and V12 (2 minute read)</title>
+    <updated>2026-12-17T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cognition acquires Zellic and V12 to enhance cybersecurity solutions for companies. Zellic, known for its team of top competitive hackers, brings expertise in crypto security and has made significant discoveries, like remote code execution bugs in Telegram and Signal. V12, developed from Zellic's DARPA research, offers strong autonomous vulnerability research capabilities, powering future security services like Devin Security and Red Teaming.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://cognition.com/blog/zellic-joining-cognition"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-17T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.com/resources/articles/connect-plugins-with-claude-account</id>
+    <title>Let users sign up and connect to your plugin with their Claude account (3 minute read)</title>
+    <updated>2026-12-17T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Claude users can now sign up or sign in to supported plugins with their Claude accounts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.com/resources/articles/connect-plugins-with-claude-account"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones</id>
+    <title>Building AI agents with Angie Jones (10 minute read)</title>
+    <updated>2026-12-17T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Angie Jones, VP at Agentic AI, discusses why AI adoption at Block barely impacted shipping speed and offers strategies for improving AI agent utility.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.figma.com/release-notes?title=figmas-agent-is-now-in-slack&amp;amp%3Butm_source=tldrai</id>
+    <title>Figma's AI Agent Is Now Available in Slack (1 minute read)</title>
+    <updated>2026-12-17T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Teams can mention @Figma in Slack channels or threads to apply feedback to existing designs, generate interactive prototypes from discussions, and turn conversations into FigJam boards summarizing decisions and next steps using messages and attachments as context.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack&amp;amp%3Butm_source=tldrai"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.dev/blog/rethinking-claude-code-best-practices</id>
+    <title>Rethinking Claude Code best practices (36 minute read)</title>
+    <updated>2026-12-17T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Claude Code best practices have moved from the prompt to the setup.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.dev/blog/rethinking-claude-code-best-practices/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.com/resources/articles/claude-for-microsoft-365-enterprise</id>
+    <title>Advancing Claude for Microsoft 365 (3 minute read)</title>
+    <updated>2026-12-17T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Claude for Microsoft 365 now integrates with Outlook, alongside Excel, PowerPoint, and Word, improving email drafts, meeting management, and document redlining.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-17"&gt;TLDR AI · 2026-12-17 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-17T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4</id>
     <title>Lyria 4 (7 minute read)</title>

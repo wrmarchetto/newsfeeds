@@ -20,6 +20,7 @@
   "ai/2026-12-14": "2026-12-15T07:42:31+00:00",
   "ai/2026-12-15": "2026-12-16T04:45:38+00:00",
   "ai/2026-12-16": "2026-12-16T19:56:12+00:00",
+  "ai/2026-12-17": "2026-12-17T16:38:32+00:00",
   "dev/2026-11-19": "2026-11-19T19:00:42+00:00",
   "dev/2026-11-20": "2026-11-20T18:38:16+00:00",
   "dev/2026-11-23": "2026-11-23T22:03:47+00:00",
@@ -40,6 +41,7 @@
   "dev/2026-12-14": "2026-12-15T07:42:29+00:00",
   "dev/2026-12-15": "2026-12-16T04:45:35+00:00",
   "dev/2026-12-16": "2026-12-16T19:56:10+00:00",
+  "dev/2026-12-17": "2026-12-17T16:38:30+00:00",
   "hardware/2026-11-20": "2026-11-20T18:38:21+00:00",
   "hardware/2026-11-23": "2026-11-23T22:03:51+00:00",
   "hardware/2026-11-25": "2026-11-25T19:57:21+00:00",
@@ -71,7 +73,8 @@
   "tech/2026-12-11": "2026-12-12T03:25:04+00:00",
   "tech/2026-12-14": "2026-12-15T07:42:26+00:00",
   "tech/2026-12-15": "2026-12-16T04:45:33+00:00",
-  "tech/2026-12-16": "2026-12-16T19:56:08+00:00"
+  "tech/2026-12-16": "2026-12-16T19:56:08+00:00",
+  "tech/2026-12-17": "2026-12-17T16:38:27+00:00"
  },
  "items": [
   {
@@ -5183,6 +5186,456 @@
    "summary_html": "<div class=\"newsletter-html\">The FCC approved the license transfers for Rocket Lab's roughly $8 billion purchase of Iridium's 66-satellite LEO network and turned down SpaceX, Ligado, and Globalstar's requests to delay it or add conditions.</div>",
    "title": "FCC Clears Rocket Lab's $8B Iridium Acquisition (2 minute read)",
    "url": "https://thedefiant.io/frontier/infrastructure/fcc-clears-rocket-lab-s-acquisition-of-iridium"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?st=So7bm4&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-17",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Uber is planning to launch a new credit card for Uber One members. The company previously attempted to launch a credit card in 2017 but shut down the effort in 2021 after seeing lower-than-expected uptake and high exposure to risky borrowers. An initial proposal suggests the new card will provide rich Uber Cash rewards on rides, delivery, Uber Rentals, and Uber Hotels. The prior card had more than a million applications within a year and a half of its launch and $50 million of weekly total card spend at its peak.</div>",
+   "title": "Uber Is Planning to Launch a Credit Card for Loyal Members Again (3 minute read)",
+   "url": "https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?st=So7bm4&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4Nzc2MCwiZXhwIjoxNzk4MDkyNTYwLCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.TkrGvm9JkwxLanfeejn_AxNKxQEwv7nGkUw2VYN6xPo&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-17",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic and Arm have partnered to work on the MHS software standard, which allows AI tools to work better with robotics, science, manufacturing, and other hardware. The project aims to help AI agents remotely operate machinery. The top AI developers are increasingly looking to apply advances in AI to the physical world. Arm owns the most widely used technology in the semiconductor industry. This partnership provides Anthropic a gateway beyond web interfaces on phones and computers.</div>",
+   "title": "Anthropic, Arm Partner on Standard for AI to Operate Devices (3 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/anthropic-arm-partner-on-standard-for-ai-to-operate-devices?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4Nzc2MCwiZXhwIjoxNzk4MDkyNTYwLCJhcnRpY2xlSWQiOiJUUTRBMURLSVAzSjUwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.TkrGvm9JkwxLanfeejn_AxNKxQEwv7nGkUw2VYN6xPo&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup",
+   "issue_date": "2026-12-17",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Lore Space is a science-based space startup launched by Lauren Lyons, a SpaceX alum who also had stints at Blue Origin and Firefly Aerospace. The company is working toward an initial mission to Mars in the 2028 window. Its initial spacecraft will aim to reach orbit around Mars, turn on science payloads, and relay data back to Earth at twice the rate of existing spacecraft there. The company is designing its platform to be ITAR-free to make it easier to collaborate with space agencies, research institutions, and commercial customers around the world.</div>",
+   "title": "Everyone's pivoting to military space\u2014except this deep space startup (4 minute read)",
+   "url": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "issue_date": "2026-12-17",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Companies around Asia are starting to roll out robots, including humanoids, in real-world deployments. One of the reasons for the physical AI push is motivated by an aging population. The elderly companion robot market is projected to more than triple in size globally to $16.7 billion by 2034. Investments in research and development of physical and AI robots have expanded to address the anticipated labor shortage.</div>",
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia (7 minute read)",
+   "url": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms",
+   "issue_date": "2026-12-17",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Large language models excel at compressing data, but this usually comes at a prohibitively high cost. ilogs co-optimizes a small large model and a compression engine for lossless text compression. It features a 26x speedup and 1.4x better compression than paq8px -8 on agent logs and Wikipedia. ilogs has been tested on Linux and Mac, and it comes with checks for guaranteed lossless compression.</div>",
+   "title": "Way faster lossless compression with LLMs (28 minute read)",
+   "url": "https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal",
+   "issue_date": "2026-12-17",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">AI can easily identify apps and figure out where users are in the UI and what to do next. For those building UIs, sending an AI a screenshot of the page can help reveal what might need fixing. The token cost of using screenshots is much lower than you might think. A picture really is worth a thousand words.</div>",
+   "title": "If you're watching your token budget, screenshots are a great deal (13 minute read)",
+   "url": "https://blog.jonudell.net/2026/12/16/if-youre-watching-your-token-budget-screenshots-are-a-great-deal/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://guzey.com/approaching-30",
+   "issue_date": "2026-12-17",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Approaching 30 can put you into a reflective mood. In this thread, Alexey Guzey, who runs a venture fund, lists some of the mindsets that they have learned throughout their life. Many people find success, then stop talking to people and get detached from the world. Always keep talking to people.</div>",
+   "title": "Approaching 30 (7 minute read)",
+   "url": "https://guzey.com/approaching-30/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://blog.cloudflare.com/radar-2026-year-in-review",
+   "issue_date": "2026-12-17",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">The internet in 2026 was shaped by a World Cup, wars, a wave of elections, a total solar eclipse, and a fast-growing population of bots and AI agents. It became a bit more secure, a lot more automated, and more connected. Cloudflare Radar's annual December review looks at what's changed. The full 2026 Cloudflare Radar Year in Review contains interactive charts, country-level breakdowns, and details about the methodology behind each number. This post covers key findings.</div>",
+   "title": "A year in milliseconds: 2026 Radar Year in Review (21 minute read)",
+   "url": "https://blog.cloudflare.com/radar-2026-year-in-review/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude",
+   "issue_date": "2026-12-17",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic has been gradually rolling out a remote browser option in Claude as a beta on the Pro, Max, and Ultra plans.</div>",
+   "title": "Anthropic has a new remote browser in Claude (8 minute read)",
+   "url": "https://martinalderson.com/posts/anthropic-has-a-new-remote-browser-in-claude/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODE2NCwiZXhwIjoxNzk4MDkyOTY0LCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.wHhVsvNvYjfV0OK_BBxnuQShGJkEH8lN50x0zQpk64w&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-17",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The Apple Vision Pro headset is no longer available to order from Apple's online store for pickup at 99% of its retail locations in the US.</div>",
+   "title": "Apple Scales Back Vision Pro Sales, Raising Doubts About Headset's Future (12 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/apple-vision-pro-headset-out-of-stock-at-99-of-apple-stores-for-online-pickup?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODE2NCwiZXhwIjoxNzk4MDkyOTY0LCJhcnRpY2xlSWQiOiJUUTIxSEVLSzNOWTkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.wHhVsvNvYjfV0OK_BBxnuQShGJkEH8lN50x0zQpk64w&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data",
+   "issue_date": "2026-12-17",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The FTC has been urged to stop sketchy bankruptcy sales, such as Google's bid to buy data from Spirit Airlines that would include employee payroll records, health information, disciplinary records, incident reports, and other confidential data.</div>",
+   "title": "AI vultures devour remains of bankrupt companies and feast on employee data (22 minute read)",
+   "url": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODIxNiwiZXhwIjoxNzk4MDkzMDE2LCJhcnRpY2xlSWQiOiJUUTFFVERUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.ZEomK0FOMDQoCv6AxvC765nj6OlzHn8IoeczJAVPnRY&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-17",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI says it cut bot-blocking rates by more than half across the top 1,000 websites on the internet over a couple of weeks in November.</div>",
+   "title": "OpenAI Says Fewer Websites Are Blocking ChatGPT AI Agents (2 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-16/openai-says-more-websites-grant-access-to-chatgpt-ai-agents?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzQ4ODIxNiwiZXhwIjoxNzk4MDkzMDE2LCJhcnRpY2xlSWQiOiJUUTFFVERUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.ZEomK0FOMDQoCv6AxvC765nj6OlzHn8IoeczJAVPnRY&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data",
+   "issue_date": "2026-12-17",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Meta has developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification is very low.</div>",
+   "title": "A Framework for Anonymizing Unstructured Data (34 minute read)",
+   "url": "https://engineering.fb.com/2026/12/16/security/a-framework-for-anonymizing-unstructured-data/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://snyk.io/blog/building-snyk-software-factory-ai-agents",
+   "issue_date": "2026-12-17",
+   "position": 0,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Snyk found that pull requests with an AI-signed commit failed its dependency check 2.7% of the time, compared with 1.7% for the rest. With checks in place, the two groups had the same 30-day revert rate. The team makes the case for checking an agent's work independently.</div>",
+   "title": "What Building Snyk's Software Factory Taught Us (10 minute read)",
+   "url": "https://snyk.io/blog/building-snyk-software-factory-ai-agents"
+  },
+  {
+   "edition": "dev",
+   "id": "https://planetscale.com/blog/go-vs-rust",
+   "issue_date": "2026-12-17",
+   "position": 1,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Two goroutines increment the same field without a lock. Go compiles the code, and its race detector can flag the conflicting writes at runtime. Rust's borrow checker rejects the equivalent code before it runs because both threads need exclusive access to the same field.</div>",
+   "title": "Go vs. Rust Under the Hood (15 minute read)",
+   "url": "https://planetscale.com/blog/go-vs-rust"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.master.dev/overshooting-linear",
+   "issue_date": "2026-12-17",
+   "position": 2,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">A CSS transition can move an element 120 pixels on its way to a 100-pixel destination. With linear(0, 1.2 60%, 1), it reaches that peak 60% of the way through, then settles back. A few more points on either side of 1 give it a springy bounce.</div>",
+   "title": "Overshooting 1.0 in CSS linear() (10 minute read)",
+   "url": "https://blog.master.dev/overshooting-linear"
+  },
+  {
+   "edition": "dev",
+   "id": "https://news.ycombinator.com/item?id=50927814&amp%3Butm_source=tldrdev",
+   "issue_date": "2026-12-17",
+   "position": 3,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">It takes seconds to forward a long Claude response, but the recipient has to work out which parts matter and whether they're right. Some commenters want a colleague's own judgment. Others would settle for a clear label when an agent replies on someone's behalf.</div>",
+   "title": "I Don't Want Your Goddamn Claude Output (Hacker News Thread)",
+   "url": "https://news.ycombinator.com/item?id=50927814&amp%3Butm_source=tldrdev"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well",
+   "issue_date": "2026-12-17",
+   "position": 4,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Repeatedly asking a coding agent to improve a patch can turn a reasonable change into something too unwieldy to merge. Developers should decide for themselves which problems are worth fixing, even when the agent makes a persuasive case.</div>",
+   "title": "You Have to Be Disagreeable to Use AI Well (5 minute read)",
+   "url": "https://www.seangoedecke.com/you-have-to-be-disagreeable-to-use-ai-well/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class",
+   "issue_date": "2026-12-17",
+   "position": 5,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">When a program behaves in a way you can't explain, try building a tiny language that reproduces just that behavior. A graduate course uses these stripped-down models to explore how state, names, and types interact.</div>",
+   "title": "Lessons From a Graduate Programming Languages Class (7 minute read)",
+   "url": "https://decomposition.al/blog/2026/12/15/some-final-thoughts-for-the-students-in-my-grad-pl-class/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://dev.meta.ai/models/muse-ember",
+   "issue_date": "2026-12-17",
+   "position": 6,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Meta's Muse Ember 1.1 accepts text, images, audio, and video in the same workflow. Developers can use it to run small tasks in parallel, such as extracting fields from documents or making targeted code changes, while a larger model handles planning.</div>",
+   "title": "Muse Ember 1.1 (Website)",
+   "url": "https://dev.meta.ai/models/muse-ember"
+  },
+  {
+   "edition": "dev",
+   "id": "https://sebastienros.github.io/SharpFlare",
+   "issue_date": "2026-12-17",
+   "position": 7,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">SharpFlare compiles C# into standalone WebAssembly modules for Cloudflare Workers. You can define an HTTP API or scheduled job in a single Worker.cs file and deploy it with Wrangler.</div>",
+   "title": "SharpFlare (Website)",
+   "url": "https://sebastienros.github.io/SharpFlare"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+   "issue_date": "2026-12-17",
+   "position": 8,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Gemini Live Duplex 1 can listen and watch live video while it speaks, so you can interrupt it or show it something mid-answer. Gemini Live 1 supports more than 70 languages. Both models are available through Google's Live Interactions API.</div>",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1 (8 minute read)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://sebastian.io/blog/tracking-ios-storage-system-data",
+   "issue_date": "2026-12-17",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">On one iPhone, 435 copies of a discarded Google Photos cache took up 34 GB. This walkthrough shows how to group files in an iOS storage report by folder and trace the space back to an app.</div>",
+   "title": "What's Using All My System Data on iOS? (5 minute read)",
+   "url": "https://sebastian.io/blog/tracking-ios-storage-system-data"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.peng.ly/ai-fake-customers-are-real-people",
+   "issue_date": "2026-12-17",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Asked to create testimonials and team pages without searching the web, four models picked the same 12 Unsplash portraits for 63 of 68 photo slots. One face turned up on the homepages of 20 financial businesses in a single day.</div>",
+   "title": "AI's Favorite Fake Customers Are Twelve Real People (6 minute read)",
+   "url": "https://blog.peng.ly/ai-fake-customers-are-real-people"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.fast.ai/posts/2026-12-09-problem-finding",
+   "issue_date": "2026-12-17",
+   "position": 11,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">In a study of art students, critics rated the drawings of students who spent longer rearranging objects as more original. AI tools encourage us to start solving a problem before we've explored other ways to frame it.</div>",
+   "title": "What AI Misses About Problem Solving (8 minute read)",
+   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "issue_date": "2026-12-17",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Google is making Gemini Titanium available to approved partners through Fairwind Beacon, a new program tier for critical infrastructure defense and specialized security testing.</div>",
+   "title": "Advancing Frontier Cyber Defense With Gemini Titanium (9 minute read)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1",
+   "issue_date": "2026-12-17",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The team behind TanStack Hotkeys explains why matching shortcuts by character alone can break Ctrl+K on a Korean keyboard.</div>",
+   "title": "TanStack Hotkeys 1.0 (14 minute read)",
+   "url": "https://tanstack.com/blog/announcing-tanstack-hotkeys-v1"
+  },
+  {
+   "edition": "dev",
+   "id": "https://pydantic.dev/articles/frontend-observability-launch",
+   "issue_date": "2026-12-17",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Logfire connects browser interactions to backend traces so you can see how much of a delay happened before the request even left the browser.</div>",
+   "title": "Tracing a Slow Click in Pydantic Logfire (7 minute read)",
+   "url": "https://pydantic.dev/articles/frontend-observability-launch"
+  },
+  {
+   "edition": "dev",
+   "id": "https://claude.com/changelog/rust-sdk-for-claude-api",
+   "issue_date": "2026-12-17",
+   "position": 15,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic's public beta supports typed requests, streaming responses, and OpenTelemetry tracing.</div>",
+   "title": "The Claude API Gets a Rust SDK (1 minute read)",
+   "url": "https://claude.com/changelog/rust-sdk-for-claude-api"
+  },
+  {
+   "edition": "ai",
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+   "issue_date": "2026-12-17",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Google introduced Gemini Titanium, a frontier cybersecurity model built for cyber defense. In tests on Chrome's code, it found 5x more verified vulnerabilities than competing models in its class.</div>",
+   "title": "Gemini Titanium (9 minute read)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://research.meta.ai/blog/muse-video2-and-image2",
+   "issue_date": "2026-12-17",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Meta released Muse Video 2 and Muse Image 2, new models for making and editing video and images. Video clips run up to 30 seconds and can use images, video, or audio as references.</div>",
+   "title": "Meta's Muse Video 2 and Muse Image 2 (2 minute read)",
+   "url": "https://research.meta.ai/blog/muse-video2-and-image2"
+  },
+  {
+   "edition": "ai",
+   "id": "https://typesafe.ai/blog/jev-1-16",
+   "issue_date": "2026-12-17",
+   "position": 2,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Jev 1.16 will feature long-term support. It will have a 12-month deprecation notice, with a guaranteed lifespan of 24 months. The model will be a strict improvement for all use cases. Deprecation notices for 1.13 and 1.14 will be issued next month. Jev will expand to regions beyond the US next year.</div>",
+   "title": "Jev 1.16 (6 minute read)",
+   "url": "https://typesafe.ai/blog/jev-1-16"
+  },
+  {
+   "edition": "ai",
+   "id": "https://hamel.dev/blog/posts/benchmarks/index.html",
+   "issue_date": "2026-12-17",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Public AI benchmarks have an outsized influence on AI spending and public perception of who is leading the AI race. However, researchers keep finding serious flaws in popular benchmarks. Benchmarks will always have flaws, but there are several factors incentivizing AI benchmarks to be intentionally misleading. Never rely on a single third-party benchmark score for decision-making, especially when comparing models that are close in performance. Looking at the data continues to be the highest ROI activity in AI.</div>",
+   "title": "Lies, Damned Lies, and AI Benchmarks (32 minute read)",
+   "url": "https://hamel.dev/blog/posts/benchmarks/index.html"
+  },
+  {
+   "edition": "ai",
+   "id": "https://epoch.ai/publications/inference-scaling-research-mathematics",
+   "issue_date": "2026-12-17",
+   "position": 4,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Giving AI models bigger budgets kept paying off on hard, unsolved math problems in Epoch AI's experiment, which cost about $4.5 million. The gains held as runs got longer and more agents worked together. The models solved six problems with no previously published solution.</div>",
+   "title": "Testing the Limits of Inference Scaling for Mathematics (17 minute read)",
+   "url": "https://epoch.ai/publications/inference-scaling-research-mathematics"
+  },
+  {
+   "edition": "ai",
+   "id": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling",
+   "issue_date": "2026-12-17",
+   "position": 5,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Pretraining, SFT, and verifiable RL on code and math obey the same IsoFLOP scaling laws as pretraining alone. Sizing a base model for pretraining cross-entropy alone is suboptimal once post-training is included. Pretraining and post-training need to be sized jointly.</div>",
+   "title": "How to Fit End-to-End Scaling Laws (26 minute read)",
+   "url": "https://sadhikamalladi.github.io/blog/2026/12/16/end-to-end-scaling/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1",
+   "issue_date": "2026-12-17",
+   "position": 6,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Google released Gemini Live 1 and Gemini Live Duplex 1 for real-time voice and video conversations. Duplex 1 can see, listen, and talk at the same time, and it debuts at #1 on the Artificial Analysis Speech-to-Speech Index.</div>",
+   "title": "Gemini Live 1 and Gemini Live Duplex 1 (7 minute read)",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://sgl-project.github.io/sglang-omni",
+   "issue_date": "2026-12-17",
+   "position": 7,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">SGLang-Omni is a model server that can transcribe audio, generate speech, and serve models that accept audio, images, and video through OpenAI-compatible APIs. It can stream transcripts and speech as they are generated. SGLang-Omni supports CUDA, Apple Silicon, Ascend NPU, Intel XPU, Intel CPU, and MUSA. Model support varies by platform.</div>",
+   "title": "SGLang-Omni (Website)",
+   "url": "https://sgl-project.github.io/sglang-omni/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://huggingface.co/blog/tokenizers-v1-release",
+   "issue_date": "2026-12-17",
+   "position": 8,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Hugging Face's tokenizers library reached version 1.0, running up to 50x faster than its last stable release. It produces the same token IDs as before in 99.99% of cases. It works in Python, Rust, and JavaScript, and a new WebAssembly version runs in browsers.</div>",
+   "title": "tokenizers v1.0.0: Faster. Correct. Everywhere (20 minute read)",
+   "url": "https://huggingface.co/blog/tokenizers-v1-release"
+  },
+  {
+   "edition": "ai",
+   "id": "https://blog.cloudflare.com/crawler-waste-freshness",
+   "issue_date": "2026-12-17",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Cloudflare's research highlights that 32% of crawler requests are redundant, often fetching unchanged content, causing unnecessary server strain and wasted resources. Search crawlers particularly contribute to this issue by frequently revisiting pages to update indexes but lack prior knowledge of content changes. Proposed remedies include utilizing Cloudflare's network insights to inform crawlers of content changes, thereby reducing redundant requests and ensuring fresher results.</div>",
+   "title": "So much crawling goes to waste. We looked at how to make it smarter. (13 minute read)",
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness"
+  },
+  {
+   "edition": "ai",
+   "id": "https://cognition.com/blog/zellic-joining-cognition",
+   "issue_date": "2026-12-17",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Cognition acquires Zellic and V12 to enhance cybersecurity solutions for companies. Zellic, known for its team of top competitive hackers, brings expertise in crypto security and has made significant discoveries, like remote code execution bugs in Telegram and Signal. V12, developed from Zellic's DARPA research, offers strong autonomous vulnerability research capabilities, powering future security services like Devin Security and Red Teaming.</div>",
+   "title": "Cognition is acquiring Zellic and V12 (2 minute read)",
+   "url": "https://cognition.com/blog/zellic-joining-cognition"
+  },
+  {
+   "edition": "ai",
+   "id": "https://claude.com/resources/articles/connect-plugins-with-claude-account",
+   "issue_date": "2026-12-17",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Claude users can now sign up or sign in to supported plugins with their Claude accounts.</div>",
+   "title": "Let users sign up and connect to your plugin with their Claude account (3 minute read)",
+   "url": "https://claude.com/resources/articles/connect-plugins-with-claude-account"
+  },
+  {
+   "edition": "ai",
+   "id": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+   "issue_date": "2026-12-17",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Angie Jones, VP at Agentic AI, discusses why AI adoption at Block barely impacted shipping speed and offers strategies for improving AI agent utility.</div>",
+   "title": "Building AI agents with Angie Jones (10 minute read)",
+   "url": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.figma.com/release-notes?title=figmas-agent-is-now-in-slack&amp%3Butm_source=tldrai",
+   "issue_date": "2026-12-17",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Teams can mention @Figma in Slack channels or threads to apply feedback to existing designs, generate interactive prototypes from discussions, and turn conversations into FigJam boards summarizing decisions and next steps using messages and attachments as context.</div>",
+   "title": "Figma's AI Agent Is Now Available in Slack (1 minute read)",
+   "url": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack&amp%3Butm_source=tldrai"
+  },
+  {
+   "edition": "ai",
+   "id": "https://claude.dev/blog/rethinking-claude-code-best-practices",
+   "issue_date": "2026-12-17",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Claude Code best practices have moved from the prompt to the setup.</div>",
+   "title": "Rethinking Claude Code best practices (36 minute read)",
+   "url": "https://claude.dev/blog/rethinking-claude-code-best-practices/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise",
+   "issue_date": "2026-12-17",
+   "position": 15,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Claude for Microsoft 365 now integrates with Outlook, alongside Excel, PowerPoint, and Word, improving email drafts, meeting management, and document redlining.</div>",
+   "title": "Advancing Claude for Microsoft 365 (3 minute read)",
+   "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
   }
  ]
 }
