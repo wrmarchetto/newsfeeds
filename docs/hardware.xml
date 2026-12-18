@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/hardware.xml</id>
   <title>TLDR Hardware</title>
-  <updated>2026-12-16T11:00:00+00:00</updated>
+  <updated>2026-12-18T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,126 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx</id>
+    <title>Micron Posts $63.6B Quarter, Up 366% Year Over Year (4 minute read)</title>
+    <updated>2026-12-18T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Micron's fiscal Q1 2027 revenue hit $63.61 billion, up from $13.64 billion a year earlier and $54.23 billion last quarter. Its GAAP gross margin of 86.7% looks more like a software company's than a memory maker's. Cloud and core data center memory brought in about $41.8 billion, roughly two-thirds of revenue. GAAP net income was $47.2 billion, or $41.19 per share. Micron guided next quarter to $68 billion at about an 87% margin and spent $11.7 billion on capex this quarter.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-18T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony</id>
+    <title>Lutnick Defends Jensen Huang in a Combative Senate Hearing on Nvidia Chip Smuggling (6 minute read)</title>
+    <updated>2026-12-18T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Commerce Secretary Howard Lutnick testified for three hours before the Senate Banking Committee. He said he knows of no way Nvidia CEO Jensen Huang put national security at risk and doesn't think Huang knew Megaspeed was smuggling his chips. He also argued it wasn't Commerce's job to block Megaspeed from buying them. Lutnick said the Justice Department will soon indict Megaspeed's Alice Huang and an associate, Kang Wei. Senators from both parties questioned how much smuggling Commerce had let slide.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-18T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges</id>
+    <title>High-NA EUV Moves Into AI Chipmaking (15 minute read)</title>
+    <updated>2026-12-18T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;High-NA EUV raises lens numerical aperture from 0.33 to 0.55, so features that used to need multiple exposures print in one. Intel cut one pattern from three exposures and about 40 steps to a single exposure and fewer than 10. The cost is a halved exposure field and a shallower depth of focus, which forces die stitching, thinner resists, and flatter wafers. Intel already runs High-NA on some 18A layers, Samsung targets High-NA DRAM in 2028, TSMC follows in 2030, and 12-inch masks are planned for 2033.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-18T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://spectrum.ieee.org/backside-power-delivery-2678700890</id>
+    <title>The Back of Future Chips Will Do More Than Deliver Power (7 minute read)</title>
+    <updated>2026-12-18T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Backside power moves a chip's power wiring under the transistors, leaving the front layers for signals. Intel already ships it on 18A, claiming 6% more performance or 15% less power, and TSMC's A16 and Samsung's 2027 chips follow. At IEDM, groups went further. Direct backside contacts cut resistance by 12 to 20%. Kookmin moved clock routing underneath. Peking University built 2D-material and IGZO transistors on the back. Its simulations of backside DRAM showed 79% less energy for some AI inference tasks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://spectrum.ieee.org/backside-power-delivery-2678700890"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-18T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html</id>
+    <title>KAIST Grows Memory Cells in Oxide Defects to Store 4 Bits Each (4 minute read)</title>
+    <updated>2026-12-18T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Chipmakers normally fight tiny gaps in oxide layers as defects. A KAIST-led team used them instead, as templates: sulfur fed through the gaps reacts with tin at low temperature to grow tin monosulfide nanopillars that act as memristors. Each pillar holds at least 16 distinct conductance levels, enough for 4 bits where a standard binary cell stores one, and the behavior held up across a 100-device array. Measured device responses ran a reinforcement-learning CartPole simulation. The work appeared in Nature Nanotechnology.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-18T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.nature.com/articles/s41586-026-11367-w</id>
+    <title>Max Planck Team Confirms Superconductivity Near 0 °C in a Lanthanum-Scandium Hydride (20 minute read)</title>
+    <updated>2026-12-18T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Max Planck researchers used a focused ion beam to carve tiny LaSc2 precursors, loaded them into diamond anvil cells, and made La–Sc hydrides at 240 to 260 GPa. Resistance started dropping between 258 and 267 K, reached zero at up to 243 K, and stayed at zero down to 2 K. Magnetic fields pushed the transition lower, which is what a real superconductor does. The result backs an earlier near-270 K claim that another group had failed to reproduce, though it still needs roughly 2.5 million atmospheres.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.nature.com/articles/s41586-026-11367-w"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-18T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026</id>
+    <title>The best of times, the worst of times: robotics investing in 2026 (7 minute read)</title>
+    <updated>2026-12-18T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Robotics investment is surging in 2026, with expected venture funding across the Americas, Europe, and Israel to exceed $60B, driven by megarounds. Key sectors like defense and manufacturing are leading, with companies like Anduril and Waymo securing major investments. However, challenges remain as M&amp;amp;A activity is limited, public markets aren't rewarding robotics, and early-stage funding stagnates.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china</id>
+    <title>Foxconn Fires Workers for Stealing Hundreds of Nvidia B200 GPUs (3 minute read)</title>
+    <updated>2026-12-18T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Over several months, production-line workers at Ingrasys, the Foxconn subsidiary that builds AI servers, allegedly took hundreds of Nvidia B200s, which are believed to have been smuggled into China. Ingrasys caught it through mismatched shipment data and suspicious employee behavior, then fired those involved and called police. Taiwanese investigators haven't decided on prosecutions. Foxconn says it's tightening internal security, as the US and Taiwan step up enforcement against AI chip diversion.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html</id>
+    <title>University of Tokyo Stacks 48 Chips Edge-On for Cheaper GPU Memory (3 minute read)</title>
+    <updated>2026-12-18T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;IntMOSAIC mounts memory dies on their edges and wires them through an organic interposer with no through-silicon vias.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service</id>
+    <title>Tesla Pauses Robotaxi in Two Texas Suburbs After a Cybercab Hits a Guardrail (4 minute read)</title>
+    <updated>2026-12-18T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A steering-wheel-less Cybercab in Round Rock, Texas, drove into a guardrail end cap where a 45 mph road splits onto an elevated roadway lined with concrete barriers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.nbclosangeles.com/news/local/nvidia-chips-stolen-trailers-inland-empire/3983310</id>
+    <title>$200 million worth of Nvidia chips recovered from stolen trailers in Inland Empire (2 minute read)</title>
+    <updated>2026-12-18T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Authorities recovered over $200 million worth of stolen Nvidia chips from two trailers in the Inland Empire.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.nbclosangeles.com/news/local/nvidia-chips-stolen-trailers-inland-empire/3983310/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission</id>
+    <title>Lore Space Raises $10M to Seed a Mars Relay Network Starting in 2028 (3 minute read)</title>
+    <updated>2026-12-18T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Lore's rideshare-sized Mars-1 spacecraft will carry science and commercial instruments to Mars in 2028 and leave behind a data relay node meant to start a commercial communications constellation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-18"&gt;TLDR Hardware · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:49+00:00</published>
+  </entry>
   <entry>
     <id>https://mlq.ai/news/openais-jalapeno-posts-up-to-17x-vera-rubins-efficiency-in-agentic-test</id>
     <title>OpenAI's Jalapeño Chip Posts Up to 17x Vera Rubin's Efficiency on an Agentic Benchmark (6 minute read)</title>

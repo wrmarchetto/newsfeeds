@@ -20,6 +20,7 @@
   "ai/2026-12-15": "2026-12-16T04:45:38+00:00",
   "ai/2026-12-16": "2026-12-16T19:56:12+00:00",
   "ai/2026-12-17": "2026-12-17T16:38:32+00:00",
+  "ai/2026-12-18": "2026-12-18T16:16:37+00:00",
   "dev/2026-11-20": "2026-11-20T18:38:16+00:00",
   "dev/2026-11-23": "2026-11-23T22:03:47+00:00",
   "dev/2026-11-24": "2026-11-24T20:40:55+00:00",
@@ -40,6 +41,7 @@
   "dev/2026-12-15": "2026-12-16T04:45:35+00:00",
   "dev/2026-12-16": "2026-12-16T19:56:10+00:00",
   "dev/2026-12-17": "2026-12-17T16:38:30+00:00",
+  "dev/2026-12-18": "2026-12-18T16:16:35+00:00",
   "hardware/2026-11-20": "2026-11-20T18:38:21+00:00",
   "hardware/2026-11-23": "2026-11-23T22:03:51+00:00",
   "hardware/2026-11-25": "2026-11-25T19:57:21+00:00",
@@ -52,6 +54,7 @@
   "hardware/2026-12-11": "2026-12-12T03:25:11+00:00",
   "hardware/2026-12-14": "2026-12-15T07:42:34+00:00",
   "hardware/2026-12-16": "2026-12-16T19:56:14+00:00",
+  "hardware/2026-12-18": "2026-12-18T16:16:40+00:00",
   "tech/2026-11-20": "2026-11-20T18:38:14+00:00",
   "tech/2026-11-23": "2026-11-23T22:03:44+00:00",
   "tech/2026-11-24": "2026-11-24T20:40:52+00:00",
@@ -71,7 +74,8 @@
   "tech/2026-12-14": "2026-12-15T07:42:26+00:00",
   "tech/2026-12-15": "2026-12-16T04:45:33+00:00",
   "tech/2026-12-16": "2026-12-16T19:56:08+00:00",
-  "tech/2026-12-17": "2026-12-17T16:38:27+00:00"
+  "tech/2026-12-17": "2026-12-17T16:38:27+00:00",
+  "tech/2026-12-18": "2026-12-18T16:16:32+00:00"
  },
  "items": [
   {
@@ -5213,6 +5217,566 @@
    "summary_html": "<div class=\"newsletter-html\">Claude for Microsoft 365 now integrates with Outlook, alongside Excel, PowerPoint, and Word, improving email drafts, meeting management, and document redlining.</div>",
    "title": "Advancing Claude for Microsoft 365 (3 minute read)",
    "url": "https://claude.com/resources/articles/claude-for-microsoft-365-enterprise"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-18",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">The New York City Council has approved a bill that will require companies contracted to Amazon to adhere to new requirements for safety and independence. The bill is intended to improve street safety and add worker protections. Amazon claims it will drive up prices for shoppers, make streets less safe, and put small businesses and jobs at risk. The company warned that the legislation will put into jeopardy its ability to deliver products cheaply and quickly to millions of New Yorkers.</div>",
+   "title": "NYC Council Passes Law That Changes How Amazon Delivers Packages (5 minute read)",
+   "url": "https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-18",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Nvidia is now seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under a new business model. It will split revenue depending on the price that the cloud providers charge to customers. Nvidia has proposed taking roughly the first $5 per hour. The arrangement will only apply to non-US shipments of Vera Rubin chips for now, but Nvidia is considering using the same approach for some deployments in the US.</div>",
+   "title": "Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers (4 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "issue_date": "2026-12-18",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Merck and Moderna's experimental personalized cancer vaccine, in combination with the immunotherapy Keytruda, produced encouraging results in a mid-stage trial on patients with an aggressive form of bladder cancer. The combination showed signs of delaying cancer recurrence, giving the companies enough confidence to expand their development program. The trial will continue until the companies have enough data for a final readout of the treatment regimen's efficacy. The approach signals that mRNA-based vaccines can be effective for cancers besides melanoma.</div>",
+   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial (5 minute read)",
+   "url": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.anthropic.com/conjectures",
+   "issue_date": "2026-12-18",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic has provided an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. Claude Conjectures is a curated list of several hundred candidate discoveries based on an analysis of publicly available genomics data. The catalog spans genetic codes, a previously overlooked gene, naturally occurring gene editors, a form of RNA splicing in human cells, and a new family of olfactory receptors. Anthropic has started a grant program that will provide up to $100 million in funding for scientists to pursue these conjectures.</div>",
+   "title": "Claude Conjectures (10 minute read)",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.paradigm.xyz/writing/liquid-software",
+   "issue_date": "2026-12-18",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Software becomes liquid when AI makes writing and rewriting code nearly free. However, not everything can be made liquid. Agents continuously rewriting code need to stay within a solid world of constraints that keep it safe. A liquid operating system would have a minimal solid kernel at the bottom with everything above it synthesized and self-healed on the fly.</div>",
+   "title": "The Dawn of Liquid Software (6 minute read)",
+   "url": "https://www.paradigm.xyz/writing/liquid-software"
+  },
+  {
+   "edition": "tech",
+   "id": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job",
+   "issue_date": "2026-12-18",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">The AI transition shows just how many different skills are required to properly maintain and evolve a large, complex codebase. The hard part is no longer building software that works. It is doing so at scale and speed while maintaining sufficient quality, control, and understanding of the output. Models and the surrounding tooling will only improve. Developers need to figure out what it means to be a software engineer going forward and how to unlock massive productivity gains while still being able to credibly claim a human remained in control.</div>",
+   "title": "My new job is figuring out my new job (19 minute read)",
+   "url": "https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809?gift=dCLJQo7raRWHqQW8Ryo_1OHGBRJuYSC1Y9mHZUZsINA&amp%3Butm_source=copy-link&amp%3Butm_medium=social&amp%3Butm_campaign=share",
+   "issue_date": "2026-12-18",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">The early signs of catastrophic predictions against AI have started to show. AI models now excel in coding and hacking, and companies are now using coding bots to rapidly accelerate the development of future, even more capable AI models. The technology is upending the job market for entry-level software engineers, a precursor for the rest of the economy. The next few years are predicted to be downright apocalyptic.</div>",
+   "title": "Is The AI Takeover Just Six Months Away? (12 minute read)",
+   "url": "https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=dCLJQo7raRWHqQW8Ryo_1OHGBRJuYSC1Y9mHZUZsINA&amp%3Butm_source=copy-link&amp%3Butm_medium=social&amp%3Butm_campaign=share"
+  },
+  {
+   "edition": "tech",
+   "id": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models",
+   "issue_date": "2026-12-18",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Open model usage is exploding. Many companies are seeing massive cost improvements even with just a partial shift to open models. Open models are now extremely good and can comfortably be used as substitutes for frontier models for many use cases. While leading AI labs could compete through pricing or developing significantly better models, Anthropic and Microsoft have started advocating for regulations that make it harder to access open models.</div>",
+   "title": "Anthropic & Microsoft teaming up to stop capable open models? (12 minute read)",
+   "url": "https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027",
+   "issue_date": "2026-12-18",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">2026 saw multiple lifetimes of advances compressed into a couple of months, and 2027 is set to be wild.</div>",
+   "title": "Ten predictions for 2027 (6 minute read)",
+   "url": "https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+   "issue_date": "2026-12-18",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The change affects SEO tools that track queries beyond page four.</div>",
+   "title": "Google Search Now Forcing Login After 30 Results - Breaking More Tools (3 minute read)",
+   "url": "https://www.seroundtable.com/google-search-login-30-results-42783.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation",
+   "issue_date": "2026-12-18",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Anna's Archive has been backed up, and its organizers are exploring options to ensure its long-term preservation.</div>",
+   "title": "\u2018World's largest open library' goes offline unexpectedly, servers hit by mystery enforcement action (2 minute read)",
+   "url": "https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation"
+  },
+  {
+   "edition": "tech",
+   "id": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "issue_date": "2026-12-18",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Astigmo is a font with 538 glyphs and bold/italic support focused on legibility and easy-to-distinguish confusables.</div>",
+   "title": "Evolving a Coding Font for Astigmatism (9 minute read)",
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends",
+   "issue_date": "2026-12-18",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The older days of the internet were more open than they are now, and less hectic.</div>",
+   "title": "Reflections on xkcd's \"Internet Friends\" (5 minute read)",
+   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce",
+   "issue_date": "2026-12-18",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">This interview explores Andy Jassy's journey to CEO, the origin story of AWS, whether or not Jassy regrets Amazon's overbuild during COVID, why Jassy thinks that AI is the biggest opportunity Amazon has ever seen, and much more.</div>",
+   "title": "An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce (57 minute read)",
+   "url": "https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+   "issue_date": "2026-12-18",
+   "position": 0,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Across 200 public repositories, 13.7% of agent-written pull requests needed a fix or a revert within 28 days of merging, compared with 7% of human-written ones. Agent pull requests were twice as likely to be large. For changes of similar size in the same repository, the gap narrowed to 1.1 percentage points and was statistically indistinguishable from zero.</div>",
+   "title": "What Happens After an Agent Pull Request Merges (17 minute read)",
+   "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.cloudflare.com/crawler-waste-freshness",
+   "issue_date": "2026-12-18",
+   "position": 1,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">Cloudflare estimates that search crawlers repeat a third of their requests without learning anything new. Its cache absorbs most redundant requests overall, but 79% of redundant requests for web pages reach the origin server. Content fingerprints helped distinguish meaningful updates from changes to the HTML.</div>",
+   "title": "How Much Web Crawling Goes to Waste? (13 minute read)",
+   "url": "https://blog.cloudflare.com/crawler-waste-freshness/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://ploum.net/2026-12-17-5years-offpunk.html",
+   "issue_date": "2026-12-18",
+   "position": 2,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Offpunk downloads RSS feeds and the pages they link to during a daily sync, so readers can follow links offline. Five years of cached pages show the tradeoff. A link is ready when you want it, but you also store every story you skip.</div>",
+   "title": "Five Years and 100 GB of Offline Web Browsing (6 minute read)",
+   "url": "https://ploum.net/2026-12-17-5years-offpunk.html"
+  },
+  {
+   "edition": "dev",
+   "id": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage",
+   "issue_date": "2026-12-18",
+   "position": 3,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">A 10% cut in serving costs can lose most of its competitive value if other teams can reproduce it in two weeks instead of two months. As coding agents shorten that window, inference providers may gain more by finding bottlenecks in their own customers' traffic.</div>",
+   "title": "The Shrinking Half-Life of an Inference Advantage (9 minute read)",
+   "url": "https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime",
+   "issue_date": "2026-12-18",
+   "position": 4,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Mesa's Vulkan drivers now share enough code that a common runtime could handle more of the work each driver does separately. A decade of driver development has clarified which pieces belong there. Moving existing drivers over could take another five to ten years.</div>",
+   "title": "Is It Time to Build a New Vulkan Runtime? (10 minute read)",
+   "url": "https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1",
+   "issue_date": "2026-12-18",
+   "position": 5,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">TypeScript 7.1 lets ambient module declarations specify import attributes, so a tool can tell whether a CSS import returns text or a CSSStyleSheet. The new compiler API also gives tool builders a choice between synchronous and Promise-based clients.</div>",
+   "title": "Announcing TypeScript 7.1 (17 minute read)",
+   "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://mistral.ai/news/mistral-5",
+   "issue_date": "2026-12-18",
+   "position": 6,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Mistral's two preview models activate 7 billion and 24 billion parameters per token respectively, with Nano small enough to run on a single NVIDIA Hopper GPU.</div>",
+   "title": "Mistral 5 Nano and Flash (9 minute read)",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://whiteboard.build/",
+   "issue_date": "2026-12-18",
+   "position": 7,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Whiteboard turns a pull request into an interactive architecture diagram. Reviewers can click through to the underlying diff, trace a design decision back to the prompt that led to it, and sync comments with GitHub.</div>",
+   "title": "Whiteboard (Website)",
+   "url": "https://whiteboard.build/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist",
+   "issue_date": "2026-12-18",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">A Mars city builder turns simple geometry into pixel art with code. Having Claude write building descriptions as function calls makes it possible to tweak a greenhouse or add a floor and render the same scene again.</div>",
+   "title": "Pixel Art for an Incompetent Artist (7 minute read)",
+   "url": "https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism",
+   "issue_date": "2026-12-18",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Astigmo is a coding font tuned to one programmer's astigmatism. A program applied a near-vertical blur to code samples and scored font variations on how reliably it could tell similar characters like 0, O, and o apart.</div>",
+   "title": "Evolving a Coding Font for Astigmatism (8 minute read)",
+   "url": "https://healeycodes.com/evolving-a-coding-font-for-astigmatism"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.bxfoundry.com/bx3d",
+   "issue_date": "2026-12-18",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">The BX3D demo lets players rotate an island on original NES hardware. The cartridge stores 32 views that share a set of 8-by-8 pixel tiles, with patterns of light and dark pixels doing the shading.</div>",
+   "title": "A 3D Engine for the NES (5 minute read)",
+   "url": "https://www.bxfoundry.com/bx3d/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://opencode.ai/changelog/v2.6.0",
+   "issue_date": "2026-12-18",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">OpenCode's Rust desktop app launches without Chromium and shares its interface with a browser version.</div>",
+   "title": "OpenCode Trades Electron for Rune (Website)",
+   "url": "https://opencode.ai/changelog/v2.6.0"
+  },
+  {
+   "edition": "dev",
+   "id": "https://go.dev/doc/go1.28",
+   "issue_date": "2026-12-18",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The Go team reports roughly 20% faster builds thanks in part to greater parallelism and less compiler work on generics.</div>",
+   "title": "Go 1.28 Draft Release Notes (Website)",
+   "url": "https://go.dev/doc/go1.28"
+  },
+  {
+   "edition": "dev",
+   "id": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3",
+   "issue_date": "2026-12-18",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Safari 27.3 adds JavaScript's Temporal API, custom CSS functions, and two useful ways to control overlays.</div>",
+   "title": "WebKit Features for Safari 27.3 (20 minute read)",
+   "url": "https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://cloud-lab-lovis.vercel.app/",
+   "issue_date": "2026-12-18",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Fly through volumetric clouds in WebGL 2, then step through the rendering passes to see how the light and cloud shapes come together.</div>",
+   "title": "Cloud Lab (Website)",
+   "url": "https://cloud-lab-lovis.vercel.app/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://mistral.ai/news/mistral-5",
+   "issue_date": "2026-12-18",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and costs $0.21 per million input tokens and $0.60 per million output tokens.</div>",
+   "title": "Mistral 5. Nano and Flash (8 minute read)",
+   "url": "https://mistral.ai/news/mistral-5/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://thinkingmachines.ai/news/inkling-interaction",
+   "issue_date": "2026-12-18",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Thinking Machines' Inkling Interaction is a real-time model that follows what a user is seeing, saying, and doing. It can interject or stay quiet, and it runs background tasks while it keeps listening and speaking.</div>",
+   "title": "Inkling Interaction (12 minute read)",
+   "url": "https://thinkingmachines.ai/news/inkling-interaction/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://devin.ai/blog/neon-vs-opus",
+   "issue_date": "2026-12-18",
+   "position": 2,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Devin integrated Google's Gemini 4 Neon into its harness, showing better user experience compared to Opus 5.5 despite similar coding benchmark scores. Neon sessions showed improved task completion, reduced user frustration, and fewer scope overreach complaints by emphasizing staying in scope and working through blockers. Though Opus excels in verification and UI work, Neon's communication and progress tracking make it a better fit for asynchronous workflows, pointing to future multi-model architectures prioritizing UX.</div>",
+   "title": "Neon vs Opus: we measured what benchmarks can't tell you (10 minute read)",
+   "url": "https://devin.ai/blog/neon-vs-opus"
+  },
+  {
+   "edition": "ai",
+   "id": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+   "issue_date": "2026-12-18",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">An interactive Rolodex lists 72 organizations involved in AI evaluation, detailing their expertise, evaluation history, and access to models. Embedded access remains concentrated among developers like Anthropic and OpenAI, primarily benefiting firms in the US and UK. Open-weight models and public benchmarks facilitate broader third-party assessments, enhancing scrutiny and safety evaluations across various risks and contexts.</div>",
+   "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (15 minute read)",
+   "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
+  },
+  {
+   "edition": "ai",
+   "id": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges",
+   "issue_date": "2026-12-18",
+   "position": 4,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Agent pull requests were fixed more frequently than human ones, with 13.7% of agent pull requests being bad merges versus 7% for human pull requests. This disparity is largely due to size, as 29% of agent pull requests involved over 500 lines compared to 15% for humans. Despite only a third of agent pull requests undergoing human review, it had no significant impact on reducing defects, but passing CI checks did slightly reduce the frequency of fixing changes.</div>",
+   "title": "What happens after an agent pull request merges (22 minute read)",
+   "url": "https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering",
+   "issue_date": "2026-12-18",
+   "position": 5,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Perplexity launched Perplexity for Engineering, a coding agent that works across local machines, remote servers, and the cloud.</div>",
+   "title": "Perplexity for Engineering (6 minute read)",
+   "url": "https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"
+  },
+  {
+   "edition": "ai",
+   "id": "https://research.meta.ai/blog/muse-realtime-voice",
+   "issue_date": "2026-12-18",
+   "position": 6,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It keeps the conversation going while a Muse text model or the developer's own agent handles work in the background.</div>",
+   "title": "Meta's Muse Realtime Voice (2 minute read)",
+   "url": "https://research.meta.ai/blog/muse-realtime-voice"
+  },
+  {
+   "edition": "ai",
+   "id": "https://huggingface.co/blog/smolswarm",
+   "issue_date": "2026-12-18",
+   "position": 7,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">SmolSwarm is an open recipe from Hugging Face for training AI agents to collaborate through a shared message board. It fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork.</div>",
+   "title": "SmolSwarm: learning to collaborate through self-distillation (12 minute read)",
+   "url": "https://huggingface.co/blog/smolswarm"
+  },
+  {
+   "edition": "ai",
+   "id": "https://x.com/elonmusk/status/2133743338071212488",
+   "issue_date": "2026-12-18",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Grok 4.8 will be released next week with major improvements over Grok 4.7. Grok 4.9 will be released in three or four weeks, and all signs suggest it will be strong. The next model will start training on Christmas Eve. It will be trained from the beginning with double the context length of Grok 4.9.</div>",
+   "title": "Grok 1.7T is in RL (1 minute read)",
+   "url": "https://x.com/elonmusk/status/2133743338071212488"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.anthropic.com/conjectures",
+   "issue_date": "2026-12-18",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas that teams of Claude agents found in public genomics data. Each idea has strong supporting evidence and still awaits confirmation by experiment.</div>",
+   "title": "Claude Conjectures (10 minute read)",
+   "url": "https://www.anthropic.com/conjectures"
+  },
+  {
+   "edition": "ai",
+   "id": "https://stability.ai/news-updates/introducing-stable-audio-signature-models",
+   "issue_date": "2026-12-18",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Signature models can be trained on distinct styles using music clips or sound effects as reference.</div>",
+   "title": "Make an audio model yours: Introducing Signature Models (7 minute read)",
+   "url": "https://stability.ai/news-updates/introducing-stable-audio-signature-models"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu",
+   "issue_date": "2026-12-18",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Google's Antigravity build reveals a new Helium model with a \"Medium\" reasoning effort, but its release remains uncertain.</div>",
+   "title": "Google prepares Gemini Helium and Antigravity Agents menu (3 minute read)",
+   "url": "https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+   "issue_date": "2026-12-18",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Koa Decisions is a proprietary decision model accessible through Salesforce's Agentforce Labs API on a preview basis.</div>",
+   "title": "Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81 (3 minute read)",
+   "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"
+  },
+  {
+   "edition": "ai",
+   "id": "https://claude.com/resources/articles/talk-instead-of-type",
+   "issue_date": "2026-12-18",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Claude's desktop app now has quick write, a beta feature for dictating into almost any app or website.</div>",
+   "title": "Claude Brings Voice to More Apps and Languages (3 minute read)",
+   "url": "https://claude.com/resources/articles/talk-instead-of-type"
+  },
+  {
+   "edition": "ai",
+   "id": "https://hermesagent.com/mobile",
+   "issue_date": "2026-12-18",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Hermes Mobile lets users chat with their open-source Hermes agent from a phone to research, write, code, and automate.</div>",
+   "title": "Hermes Mobile lets you control your Hermes agent from your phone, whether it runs on your PC, laptop, or in Hermes Cloud (2 minute read)",
+   "url": "https://hermesagent.com/mobile"
+  },
+  {
+   "edition": "hardware",
+   "id": "http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx",
+   "issue_date": "2026-12-18",
+   "position": 0,
+   "section": "Headlines and Launches",
+   "summary_html": "<div class=\"newsletter-html\">Micron's fiscal Q1 2027 revenue hit $63.61 billion, up from $13.64 billion a year earlier and $54.23 billion last quarter. Its GAAP gross margin of 86.7% looks more like a software company's than a memory maker's. Cloud and core data center memory brought in about $41.8 billion, roughly two-thirds of revenue. GAAP net income was $47.2 billion, or $41.19 per share. Micron guided next quarter to $68 billion at about an 87% margin and spent $11.7 billion on capex this quarter.</div>",
+   "title": "Micron Posts $63.6B Quarter, Up 366% Year Over Year (4 minute read)",
+   "url": "http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony",
+   "issue_date": "2026-12-18",
+   "position": 1,
+   "section": "Headlines and Launches",
+   "summary_html": "<div class=\"newsletter-html\">Commerce Secretary Howard Lutnick testified for three hours before the Senate Banking Committee. He said he knows of no way Nvidia CEO Jensen Huang put national security at risk and doesn't think Huang knew Megaspeed was smuggling his chips. He also argued it wasn't Commerce's job to block Megaspeed from buying them. Lutnick said the Justice Department will soon indict Megaspeed's Alice Huang and an associate, Kang Wei. Senators from both parties questioned how much smuggling Commerce had let slide.</div>",
+   "title": "Lutnick Defends Jensen Huang in a Combative Senate Hearing on Nvidia Chip Smuggling (6 minute read)",
+   "url": "https://www.nytimes.com/live/2026/12/17/technology/lutnick-nvidia-huang-senate-testimony"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges",
+   "issue_date": "2026-12-18",
+   "position": 2,
+   "section": "Engineering and Applications",
+   "summary_html": "<div class=\"newsletter-html\">High-NA EUV raises lens numerical aperture from 0.33 to 0.55, so features that used to need multiple exposures print in one. Intel cut one pattern from three exposures and about 40 steps to a single exposure and fewer than 10. The cost is a halved exposure field and a shallower depth of focus, which forces die stitching, thinner resists, and flatter wafers. Intel already runs High-NA on some 18A layers, Samsung targets High-NA DRAM in 2028, TSMC follows in 2030, and 12-inch masks are planned for 2033.</div>",
+   "title": "High-NA EUV Moves Into AI Chipmaking (15 minute read)",
+   "url": "https://semiengineering.com/high-na-euv-the-next-generation-of-ai-chipmaking-emerges"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://spectrum.ieee.org/backside-power-delivery-2678700890",
+   "issue_date": "2026-12-18",
+   "position": 3,
+   "section": "Engineering and Applications",
+   "summary_html": "<div class=\"newsletter-html\">Backside power moves a chip's power wiring under the transistors, leaving the front layers for signals. Intel already ships it on 18A, claiming 6% more performance or 15% less power, and TSMC's A16 and Samsung's 2027 chips follow. At IEDM, groups went further. Direct backside contacts cut resistance by 12 to 20%. Kookmin moved clock routing underneath. Peking University built 2D-material and IGZO transistors on the back. Its simulations of backside DRAM showed 79% less energy for some AI inference tasks.</div>",
+   "title": "The Back of Future Chips Will Do More Than Deliver Power (7 minute read)",
+   "url": "https://spectrum.ieee.org/backside-power-delivery-2678700890"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html",
+   "issue_date": "2026-12-18",
+   "position": 4,
+   "section": "Research and Prototypes",
+   "summary_html": "<div class=\"newsletter-html\">Chipmakers normally fight tiny gaps in oxide layers as defects. A KAIST-led team used them instead, as templates: sulfur fed through the gaps reacts with tin at low temperature to grow tin monosulfide nanopillars that act as memristors. Each pillar holds at least 16 distinct conductance levels, enough for 4 bits where a standard binary cell stores one, and the behavior held up across a 100-device array. Measured device responses ran a reinforcement-learning CartPole simulation. The work appeared in Nature Nanotechnology.</div>",
+   "title": "KAIST Grows Memory Cells in Oxide Defects to Store 4 Bits Each (4 minute read)",
+   "url": "https://phys.org/news/2026-12-team-harnesses-tiny-chipmaking-defects.html"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.nature.com/articles/s41586-026-11367-w",
+   "issue_date": "2026-12-18",
+   "position": 5,
+   "section": "Research and Prototypes",
+   "summary_html": "<div class=\"newsletter-html\">Max Planck researchers used a focused ion beam to carve tiny LaSc2 precursors, loaded them into diamond anvil cells, and made La\u2013Sc hydrides at 240 to 260 GPa. Resistance started dropping between 258 and 267 K, reached zero at up to 243 K, and stayed at zero down to 2 K. Magnetic fields pushed the transition lower, which is what a real superconductor does. The result backs an earlier near-270 K claim that another group had failed to reproduce, though it still needs roughly 2.5 million atmospheres.</div>",
+   "title": "Max Planck Team Confirms Superconductivity Near 0 \u00b0C in a Lanthanum-Scandium Hydride (20 minute read)",
+   "url": "https://www.nature.com/articles/s41586-026-11367-w"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026",
+   "issue_date": "2026-12-18",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Robotics investment is surging in 2026, with expected venture funding across the Americas, Europe, and Israel to exceed $60B, driven by megarounds. Key sectors like defense and manufacturing are leading, with companies like Anduril and Waymo securing major investments. However, challenges remain as M&amp;A activity is limited, public markets aren't rewarding robotics, and early-stage funding stagnates.</div>",
+   "title": "The best of times, the worst of times: robotics investing in 2026 (7 minute read)",
+   "url": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china",
+   "issue_date": "2026-12-18",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Over several months, production-line workers at Ingrasys, the Foxconn subsidiary that builds AI servers, allegedly took hundreds of Nvidia B200s, which are believed to have been smuggled into China. Ingrasys caught it through mismatched shipment data and suspicious employee behavior, then fired those involved and called police. Taiwanese investigators haven't decided on prosecutions. Foxconn says it's tightening internal security, as the US and Taiwan step up enforcement against AI chip diversion.</div>",
+   "title": "Foxconn Fires Workers for Stealing Hundreds of Nvidia B200 GPUs (3 minute read)",
+   "url": "https://www.tomshardware.com/tech-industry/semiconductors/foxconn-fires-subsidiary-employees-for-stealing-nvidia-b200-gpus-ingrasys-workers-accused-of-lifting-hundreds-of-chips-and-selling-them-in-china"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html",
+   "issue_date": "2026-12-18",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">IntMOSAIC mounts memory dies on their edges and wires them through an organic interposer with no through-silicon vias.</div>",
+   "title": "University of Tokyo Stacks 48 Chips Edge-On for Cheaper GPU Memory (3 minute read)",
+   "url": "https://techxplore.com/news/2026-12-chip-stacking-method-faster-denser.html"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service",
+   "issue_date": "2026-12-18",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">A steering-wheel-less Cybercab in Round Rock, Texas, drove into a guardrail end cap where a 45 mph road splits onto an elevated roadway lined with concrete barriers.</div>",
+   "title": "Tesla Pauses Robotaxi in Two Texas Suburbs After a Cybercab Hits a Guardrail (4 minute read)",
+   "url": "https://electrek.co/2026/12/16/tesla-suspends-robotaxi-in-round-rock-tx-after-crash-just-2-weeks-into-service/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://www.nbclosangeles.com/news/local/nvidia-chips-stolen-trailers-inland-empire/3983310",
+   "issue_date": "2026-12-18",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Authorities recovered over $200 million worth of stolen Nvidia chips from two trailers in the Inland Empire.</div>",
+   "title": "$200 million worth of Nvidia chips recovered from stolen trailers in Inland Empire (2 minute read)",
+   "url": "https://www.nbclosangeles.com/news/local/nvidia-chips-stolen-trailers-inland-empire/3983310/"
+  },
+  {
+   "edition": "hardware",
+   "id": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission",
+   "issue_date": "2026-12-18",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Lore's rideshare-sized Mars-1 spacecraft will carry science and commercial instruments to Mars in 2028 and leave behind a data relay node meant to start a commercial communications constellation.</div>",
+   "title": "Lore Space Raises $10M to Seed a Mars Relay Network Starting in 2028 (3 minute read)",
+   "url": "https://payloadspace.com/lore-space-raises-10m-pre-seed-for-2028-mars-mission/"
   }
  ]
 }

@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-12-17T11:00:00+00:00</updated>
+  <updated>2026-12-18T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,156 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://mistral.ai/news/mistral-5</id>
+    <title>Mistral 5. Nano and Flash (8 minute read)</title>
+    <updated>2026-12-18T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Mistral has released previews of Mistral 5 Nano and Mistral 5 Flash, two open-weight models developed with Nvidia. Flash scores 40.4 on the Artificial Analysis Intelligence Index and costs $0.21 per million input tokens and $0.60 per million output tokens.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://mistral.ai/news/mistral-5/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-18T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thinkingmachines.ai/news/inkling-interaction</id>
+    <title>Inkling Interaction (12 minute read)</title>
+    <updated>2026-12-18T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Thinking Machines' Inkling Interaction is a real-time model that follows what a user is seeing, saying, and doing. It can interject or stay quiet, and it runs background tasks while it keeps listening and speaking.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thinkingmachines.ai/news/inkling-interaction/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-18T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://devin.ai/blog/neon-vs-opus</id>
+    <title>Neon vs Opus: we measured what benchmarks can't tell you (10 minute read)</title>
+    <updated>2026-12-18T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Devin integrated Google's Gemini 4 Neon into its harness, showing better user experience compared to Opus 5.5 despite similar coding benchmark scores. Neon sessions showed improved task completion, reduced user frustration, and fewer scope overreach complaints by emphasizing staying in scope and working through blockers. Though Opus excels in verification and UI work, Neon's communication and progress tracking make it a better fit for asynchronous workflows, pointing to future multi-model architectures prioritizing UX.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://devin.ai/blog/neon-vs-opus"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-18T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/blog/mapping-evaluation-ecosystem</id>
+    <title>Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness (15 minute read)</title>
+    <updated>2026-12-18T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An interactive Rolodex lists 72 organizations involved in AI evaluation, detailing their expertise, evaluation history, and access to models. Embedded access remains concentrated among developers like Anthropic and OpenAI, primarily benefiting firms in the US and UK. Open-weight models and public benchmarks facilitate broader third-party assessments, enhancing scrutiny and safety evaluations across various risks and contexts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://huggingface.co/blog/mapping-evaluation-ecosystem"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-18T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges</id>
+    <title>What happens after an agent pull request merges (22 minute read)</title>
+    <updated>2026-12-18T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Agent pull requests were fixed more frequently than human ones, with 13.7% of agent pull requests being bad merges versus 7% for human pull requests. This disparity is largely due to size, as 29% of agent pull requests involved over 500 lines compared to 15% for humans. Despite only a third of agent pull requests undergoing human review, it had no significant impact on reducing defects, but passing CI checks did slightly reduce the frequency of fixing changes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-18T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering</id>
+    <title>Perplexity for Engineering (6 minute read)</title>
+    <updated>2026-12-18T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Perplexity launched Perplexity for Engineering, a coding agent that works across local machines, remote servers, and the cloud.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.perplexity.ai/hub/blog/introducing-perplexity-for-engineering"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-18T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://research.meta.ai/blog/muse-realtime-voice</id>
+    <title>Meta's Muse Realtime Voice (2 minute read)</title>
+    <updated>2026-12-18T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Meta released Muse Realtime Voice, a speech-to-speech model for building voice agents. It keeps the conversation going while a Muse text model or the developer's own agent handles work in the background.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://research.meta.ai/blog/muse-realtime-voice"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-18T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://huggingface.co/blog/smolswarm</id>
+    <title>SmolSwarm: learning to collaborate through self-distillation (12 minute read)</title>
+    <updated>2026-12-18T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SmolSwarm is an open recipe from Hugging Face for training AI agents to collaborate through a shared message board. It fine-tunes Qwen3.5-9B on transcripts of its own successful teamwork.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://huggingface.co/blog/smolswarm"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-18T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://x.com/elonmusk/status/2133743338071212488</id>
+    <title>Grok 1.7T is in RL (1 minute read)</title>
+    <updated>2026-12-18T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Grok 4.8 will be released next week with major improvements over Grok 4.7. Grok 4.9 will be released in three or four weeks, and all signs suggest it will be strong. The next model will start training on Christmas Eve. It will be trained from the beginning with double the context length of Grok 4.9.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://x.com/elonmusk/status/2133743338071212488"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/conjectures</id>
+    <title>Claude Conjectures (10 minute read)</title>
+    <updated>2026-12-18T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic published Claude Conjectures, an open catalog of several hundred biology ideas that teams of Claude agents found in public genomics data. Each idea has strong supporting evidence and still awaits confirmation by experiment.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.anthropic.com/conjectures"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://stability.ai/news-updates/introducing-stable-audio-signature-models</id>
+    <title>Make an audio model yours: Introducing Signature Models (7 minute read)</title>
+    <updated>2026-12-18T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Signature models can be trained on distinct styles using music clips or sound effects as reference.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://stability.ai/news-updates/introducing-stable-audio-signature-models"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu</id>
+    <title>Google prepares Gemini Helium and Antigravity Agents menu (3 minute read)</title>
+    <updated>2026-12-18T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google's Antigravity build reveals a new Helium model with a "Medium" reasoning effort, but its release remains uncertain.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.testingcatalog.com/google-prepares-gemini-helium-and-antigravity-agents-menu/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview</id>
+    <title>Salesforce has debuted at #1 on the Artificial Analysis Decision Index v2.1, with Koa Decisions (Preview) scoring 81 (3 minute read)</title>
+    <updated>2026-12-18T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Koa Decisions is a proprietary decision model accessible through Salesforce's Agentforce Labs API on a preview basis.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.com/resources/articles/talk-instead-of-type</id>
+    <title>Claude Brings Voice to More Apps and Languages (3 minute read)</title>
+    <updated>2026-12-18T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Claude's desktop app now has quick write, a beta feature for dictating into almost any app or website.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.com/resources/articles/talk-instead-of-type"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://hermesagent.com/mobile</id>
+    <title>Hermes Mobile lets you control your Hermes agent from your phone, whether it runs on your PC, laptop, or in Hermes Cloud (2 minute read)</title>
+    <updated>2026-12-18T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Hermes Mobile lets users chat with their open-source Hermes agent from a phone to research, write, code, and automate.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-18"&gt;TLDR AI · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://hermesagent.com/mobile"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:46+00:00</published>
+  </entry>
   <entry>
     <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense</id>
     <title>Gemini Titanium (9 minute read)</title>

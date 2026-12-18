@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-17T11:00:00+00:00</updated>
+  <updated>2026-12-18T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,156 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges</id>
+    <title>What Happens After an Agent Pull Request Merges (17 minute read)</title>
+    <updated>2026-12-18T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Across 200 public repositories, 13.7% of agent-written pull requests needed a fix or a revert within 28 days of merging, compared with 7% of human-written ones. Agent pull requests were twice as likely to be large. For changes of similar size in the same repository, the gap narrowed to 1.1 percentage points and was statistically indistinguishable from zero.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-18T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.cloudflare.com/crawler-waste-freshness</id>
+    <title>How Much Web Crawling Goes to Waste? (13 minute read)</title>
+    <updated>2026-12-18T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cloudflare estimates that search crawlers repeat a third of their requests without learning anything new. Its cache absorbs most redundant requests overall, but 79% of redundant requests for web pages reach the origin server. Content fingerprints helped distinguish meaningful updates from changes to the HTML.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.cloudflare.com/crawler-waste-freshness/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-18T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://ploum.net/2026-12-17-5years-offpunk.html</id>
+    <title>Five Years and 100 GB of Offline Web Browsing (6 minute read)</title>
+    <updated>2026-12-18T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Offpunk downloads RSS feeds and the pages they link to during a daily sync, so readers can follow links offline. Five years of cached pages show the tradeoff. A link is ready when you want it, but you also store every story you skip.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://ploum.net/2026-12-17-5years-offpunk.html"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-18T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage</id>
+    <title>The Shrinking Half-Life of an Inference Advantage (9 minute read)</title>
+    <updated>2026-12-18T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A 10% cut in serving costs can lose most of its competitive value if other teams can reproduce it in two weeks instead of two months. As coding agents shorten that window, inference providers may gain more by finding bottlenecks in their own customers' traffic.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://edwingao.com/posts/shrinking-half-life-of-an-inference-advantage"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-18T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime</id>
+    <title>Is It Time to Build a New Vulkan Runtime? (10 minute read)</title>
+    <updated>2026-12-18T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Mesa's Vulkan drivers now share enough code that a common runtime could handle more of the work each driver does separately. A decade of driver development has clarified which pieces belong there. Moving existing drivers over could take another five to ten years.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.collabora.com/news-and-blog/blog/2026/12/16/is-it-time-to-build-a-new-vulkan-runtime/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-18T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://devblogs.microsoft.com/typescript/announcing-typescript-7-1</id>
+    <title>Announcing TypeScript 7.1 (17 minute read)</title>
+    <updated>2026-12-18T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;TypeScript 7.1 lets ambient module declarations specify import attributes, so a tool can tell whether a CSS import returns text or a CSSStyleSheet. The new compiler API also gives tool builders a choice between synchronous and Promise-based clients.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-18T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://mistral.ai/news/mistral-5</id>
+    <title>Mistral 5 Nano and Flash (9 minute read)</title>
+    <updated>2026-12-18T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Mistral's two preview models activate 7 billion and 24 billion parameters per token respectively, with Nano small enough to run on a single NVIDIA Hopper GPU.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://mistral.ai/news/mistral-5/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-18T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://whiteboard.build/</id>
+    <title>Whiteboard (Website)</title>
+    <updated>2026-12-18T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Whiteboard turns a pull request into an interactive architecture diagram. Reviewers can click through to the underlying diff, trace a design decision back to the prompt that led to it, and sync comments with GitHub.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://whiteboard.build/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-18T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist</id>
+    <title>Pixel Art for an Incompetent Artist (7 minute read)</title>
+    <updated>2026-12-18T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A Mars city builder turns simple geometry into pixel art with code. Having Claude write building descriptions as function calls makes it possible to tweak a greenhouse or add a floor and render the same scene again.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.jonashietala.se/blog/2026/12/14/pixel_art_for_an_incompetent_artist/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://healeycodes.com/evolving-a-coding-font-for-astigmatism</id>
+    <title>Evolving a Coding Font for Astigmatism (8 minute read)</title>
+    <updated>2026-12-18T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Astigmo is a coding font tuned to one programmer's astigmatism. A program applied a near-vertical blur to code samples and scored font variations on how reliably it could tell similar characters like 0, O, and o apart.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://healeycodes.com/evolving-a-coding-font-for-astigmatism"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bxfoundry.com/bx3d</id>
+    <title>A 3D Engine for the NES (5 minute read)</title>
+    <updated>2026-12-18T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The BX3D demo lets players rotate an island on original NES hardware. The cartridge stores 32 views that share a set of 8-by-8 pixel tiles, with patterns of light and dark pixels doing the shading.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bxfoundry.com/bx3d/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://opencode.ai/changelog/v2.6.0</id>
+    <title>OpenCode Trades Electron for Rune (Website)</title>
+    <updated>2026-12-18T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenCode's Rust desktop app launches without Chromium and shares its interface with a browser version.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://opencode.ai/changelog/v2.6.0"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://go.dev/doc/go1.28</id>
+    <title>Go 1.28 Draft Release Notes (Website)</title>
+    <updated>2026-12-18T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Go team reports roughly 20% faster builds thanks in part to greater parallelism and less compiler work on generics.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://go.dev/doc/go1.28"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://webkit.org/blog/18661/webkit-features-for-safari-27-3</id>
+    <title>WebKit Features for Safari 27.3 (20 minute read)</title>
+    <updated>2026-12-18T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Safari 27.3 adds JavaScript's Temporal API, custom CSS functions, and two useful ways to control overlays.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://webkit.org/blog/18661/webkit-features-for-safari-27-3/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://cloud-lab-lovis.vercel.app/</id>
+    <title>Cloud Lab (Website)</title>
+    <updated>2026-12-18T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Fly through volumetric clouds in WebGL 2, then step through the rendering passes to see how the light and cloud shapes come together.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-18"&gt;TLDR Dev · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://cloud-lab-lovis.vercel.app/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:46+00:00</published>
+  </entry>
   <entry>
     <id>https://snyk.io/blog/building-snyk-software-factory-ai-agents</id>
     <title>What Building Snyk's Software Factory Taught Us (10 minute read)</title>

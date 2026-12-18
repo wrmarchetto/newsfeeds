@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-17T11:00:00+00:00</updated>
+  <updated>2026-12-18T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>NYC Council Passes Law That Changes How Amazon Delivers Packages (5 minute read)</title>
+    <updated>2026-12-18T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The New York City Council has approved a bill that will require companies contracted to Amazon to adhere to new requirements for safety and independence. The bill is intended to improve street safety and add worker protections. Amazon claims it will drive up prices for shoppers, make streets less safe, and put small businesses and jobs at risk. The company warned that the legislation will put into jeopardy its ability to deliver products cheaply and quickly to millions of New Yorkers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-18T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Nvidia Proposes New Revenue-Sharing Terms to Cloud Providers (4 minute read)</title>
+    <updated>2026-12-18T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia is now seeking commitments of multiple years from cloud computing companies to use its latest Vera Rubin 200 chips under a new business model. It will split revenue depending on the price that the cloud providers charge to customers. Nvidia has proposed taking roughly the first $5 per hour. The arrangement will only apply to non-US shipments of Vera Rubin chips for now, but Nvidia is considering using the same approach for some deployments in the US.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-17/nvidia-proposes-new-revenue-sharing-terms-to-cloud-providers?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzU3Mjg5NCwiZXhwIjoxNzk4MTc3Njk0LCJhcnRpY2xlSWQiOiJUUTZERzNUOTZPU0cwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.EoVuE0FYQAZC7QTsXMiIVWk6J5hF_PQnAvrEow0iWCQ&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-18T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html</id>
+    <title>Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial (5 minute read)</title>
+    <updated>2026-12-18T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Merck and Moderna's experimental personalized cancer vaccine, in combination with the immunotherapy Keytruda, produced encouraging results in a mid-stage trial on patients with an aggressive form of bladder cancer. The combination showed signs of delaying cancer recurrence, giving the companies enough confidence to expand their development program. The trial will continue until the companies have enough data for a final readout of the treatment regimen's efficacy. The approach signals that mRNA-based vaccines can be effective for cancers besides melanoma.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-18T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/conjectures</id>
+    <title>Claude Conjectures (10 minute read)</title>
+    <updated>2026-12-18T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic has provided an open catalog in which researchers can examine the evidence behind each one and take up those they find compelling for further research. Claude Conjectures is a curated list of several hundred candidate discoveries based on an analysis of publicly available genomics data. The catalog spans genetic codes, a previously overlooked gene, naturally occurring gene editors, a form of RNA splicing in human cells, and a new family of olfactory receptors. Anthropic has started a grant program that will provide up to $100 million in funding for scientists to pursue these conjectures.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.anthropic.com/conjectures"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-18T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.paradigm.xyz/writing/liquid-software</id>
+    <title>The Dawn of Liquid Software (6 minute read)</title>
+    <updated>2026-12-18T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Software becomes liquid when AI makes writing and rewriting code nearly free. However, not everything can be made liquid. Agents continuously rewriting code need to stay within a solid world of constraints that keep it safe. A liquid operating system would have a minimal solid kernel at the bottom with everything above it synthesized and self-healed on the fly.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.paradigm.xyz/writing/liquid-software"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-18T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job</id>
+    <title>My new job is figuring out my new job (19 minute read)</title>
+    <updated>2026-12-18T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The AI transition shows just how many different skills are required to properly maintain and evolve a large, complex codebase. The hard part is no longer building software that works. It is doing so at scale and speed while maintaining sufficient quality, control, and understanding of the output. Models and the surrounding tooling will only improve. Developers need to figure out what it means to be a software engineer going forward and how to unlock massive productivity gains while still being able to credibly claim a human remained in control.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://josephsmarr.com/2026/12/17/my-new-job-is-figuring-out-my-new-job/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-18T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809?gift=dCLJQo7raRWHqQW8Ryo_1OHGBRJuYSC1Y9mHZUZsINA&amp;amp%3Butm_source=copy-link&amp;amp%3Butm_medium=social&amp;amp%3Butm_campaign=share</id>
+    <title>Is The AI Takeover Just Six Months Away? (12 minute read)</title>
+    <updated>2026-12-18T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The early signs of catastrophic predictions against AI have started to show. AI models now excel in coding and hacking, and companies are now using coding bots to rapidly accelerate the development of future, even more capable AI models. The technology is upending the job market for entry-level software engineers, a precursor for the rest of the economy. The next few years are predicted to be downright apocalyptic.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.theatlantic.com/technology/2026/12/last-normal-year-ai-2027/689809/?gift=dCLJQo7raRWHqQW8Ryo_1OHGBRJuYSC1Y9mHZUZsINA&amp;amp%3Butm_source=copy-link&amp;amp%3Butm_medium=social&amp;amp%3Butm_campaign=share"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models</id>
+    <title>Anthropic &amp; Microsoft teaming up to stop capable open models? (12 minute read)</title>
+    <updated>2026-12-18T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Open model usage is exploding. Many companies are seeing massive cost improvements even with just a partial shift to open models. Open models are now extremely good and can comfortably be used as substitutes for frontier models for many use cases. While leading AI labs could compete through pricing or developing significantly better models, Anthropic and Microsoft have started advocating for regulations that make it harder to access open models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.pragmaticengineer.com/the-pulse-anthropic-microsoft-teaming-up-to-stop-capable-open-models/"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-18T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027</id>
+    <title>Ten predictions for 2027 (6 minute read)</title>
+    <updated>2026-12-18T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;2026 saw multiple lifetimes of advances compressed into a couple of months, and 2027 is set to be wild.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tjoresearchnotes.wordpress.com/2026/12/14/ten-predictions-for-2027/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.seroundtable.com/google-search-login-30-results-42783.html</id>
+    <title>Google Search Now Forcing Login After 30 Results - Breaking More Tools (3 minute read)</title>
+    <updated>2026-12-18T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The change affects SEO tools that track queries beyond page four.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.seroundtable.com/google-search-login-30-results-42783.html"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation</id>
+    <title>‘World's largest open library' goes offline unexpectedly, servers hit by mystery enforcement action (2 minute read)</title>
+    <updated>2026-12-18T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anna's Archive has been backed up, and its organizers are exploring options to ensure its long-term preservation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.tomshardware.com/software/cloud-storage/worlds-largest-open-library-goes-offline-unexpectedly-servers-hit-by-mystery-enforcement-action-annas-archive-backed-up-by-volunteers-exploring-options-for-long-term-preservation"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://healeycodes.com/evolving-a-coding-font-for-astigmatism</id>
+    <title>Evolving a Coding Font for Astigmatism (9 minute read)</title>
+    <updated>2026-12-18T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Astigmo is a font with 538 glyphs and bold/italic support focused on legibility and easy-to-distinguish confusables.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://healeycodes.com/evolving-a-coding-font-for-astigmatism"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends</id>
+    <title>Reflections on xkcd's "Internet Friends" (5 minute read)</title>
+    <updated>2026-12-18T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The older days of the internet were more open than they are now, and less hectic.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce</id>
+    <title>An Interview With Amazon CEO Andy Jassy About AI Investment and Agentic Commerce (57 minute read)</title>
+    <updated>2026-12-18T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This interview explores Andy Jassy's journey to CEO, the origin story of AWS, whether or not Jassy regrets Amazon's overbuild during COVID, why Jassy thinks that AI is the biggest opportunity Amazon has ever seen, and much more.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-18"&gt;TLDR · 2026-12-18 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://stratechery.com/2026/an-interview-with-amazon-ceo-andy-jassy-about-ai-investment-and-agentic-commerce/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-18T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.wsj.com/business/uber-is-planning-to-launch-a-credit-card-for-loyal-members-again-2b0dc7cd?st=So7bm4&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
     <title>Uber Is Planning to Launch a Credit Card for Loyal Members Again (3 minute read)</title>
