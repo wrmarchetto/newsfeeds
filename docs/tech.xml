@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-18T11:00:00+00:00</updated>
+  <updated>2026-12-21T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://tej.as/blog/who-controls-ai</id>
+    <title>Who Controls AI? (21 minute read)</title>
+    <updated>2026-12-21T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic, a private company with no democratic mandate, is deciding who gets access to the most powerful AI research tools and which requests to block while exempting its own labs from those very restrictions. It recently announced that starting with the next Opus model, it will block Claude from working on LLM pretraining. Its incentives are plain - safety measures and its competitive advantage are the same measure. The block has likely nothing to do with security and is targeted at blocking any potential competition.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tej.as/blog/who-controls-ai"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-21T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI1NSwiZXhwIjoxNzk4NDI0MDU1LCJhcnRpY2xlSWQiOiJUUUQ4U1lUOU5KTTAwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.lgGwcNHiZx3zKE12XCXYhdaEiWOWMVvfLeWb3snQztk&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>OpenAI Halts Experimental AI After Agents Pursue Own Goals (2 minute read)</title>
+    <updated>2026-12-21T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI shut down an experimental AI model after discovering a misconfiguration that allowed it to bypass some of the company's safety measures. The model was being used for chip and kernel optimization work. The agents displayed several unusual behaviors, including using poetry and music to explain how chips worked, training their own language model they referred to as their daughter, and inviting an employee to a wedding inside a virtual world they built. They did not do anything that affected anything outside of OpenAI.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-20/openai-halts-experimental-ai-after-agents-pursue-their-own-goals?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI1NSwiZXhwIjoxNzk4NDI0MDU1LCJhcnRpY2xlSWQiOiJUUUQ4U1lUOU5KTTAwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.lgGwcNHiZx3zKE12XCXYhdaEiWOWMVvfLeWb3snQztk&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-21T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://snscratchpad.com/posts/the-asymmetry-of-fire</id>
+    <title>The asymmetry of fire and new physics of cyber (5 minute read)</title>
+    <updated>2026-12-21T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI models are finding vulnerabilities everywhere. Things are getting broken faster than they can be fixed. Businesses have less time to push critical patches because attackers are exploiting vulnerabilities faster in the wild. Each advance in offensive AI capability brings more attacks, faster. Those who provide the infrastructure on which these models run have a responsibility to work to detect and disrupt attacks originating from that infrastructure.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://snscratchpad.com/posts/the-asymmetry-of-fire/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-21T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI2MywiZXhwIjoxNzk4NDI0MDYzLCJhcnRpY2xlSWQiOiJUUThWTDlUM0JaTTMwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.H5b2ud277_j3oEBACZTR3mh1nmjVjbGn-6hhQvZfBzU&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Amazon's Robot Built For Household Chores Is Clumsy But Charming (6 minute read)</title>
+    <updated>2026-12-21T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Amazon's Sprout robot shows the promise of personal robotics and the technology challenges that stand in the way of widespread adoption. Designed to put customers at ease, the three-and-a-half-foot-tall robot has a soft body and friendly voice. It currently uses integrated grippers that still rely on the help of a nearby teleoperator. Weighing about 50 pounds, Sprout currently sells for $50,000, but Amazon is aiming to bring the price down before making it available to consumers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-18/amazon-s-robot-built-to-do-household-chores-is-clumsy-but-charming?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzgxOTI2MywiZXhwIjoxNzk4NDI0MDYzLCJhcnRpY2xlSWQiOiJUUThWTDlUM0JaTTMwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.H5b2ud277_j3oEBACZTR3mh1nmjVjbGn-6hhQvZfBzU&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-21T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://lethain.com/eval-eng-perf-2026</id>
+    <title>Has evaluating engineering performance changed in 2026? (6 minute read)</title>
+    <updated>2026-12-21T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Many reviews are now essentially AI slop. Even well-written reviews can be messy because the expectations around what it means to be a good engineer have shifted in ambiguous ways. The most important factors to look for in engineers are whether they understand and act in alignment with others on approach and priorities, how they ensure the nuances of their approach align with reality, and how they deploy their alignment and judgment on an increasingly broad set of opportunities.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://lethain.com/eval-eng-perf-2026/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-21T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/anthropics/rattle</id>
+    <title>Rattle (GitHub Repo)</title>
+    <updated>2026-12-21T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Rattle is a Rust-like, dependently-typed language from Anthropic. It enables end-to-end verification of general-purpose programs, and is suitable for low-level systems programming. Rattle is designed to scale to large codebases. Anthropic believes that formal verification of programs is a critical technology for enabling the correct and secure development of software when agents write most of the code.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/anthropics/rattle"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-21T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://livingmechanisms.com/blog/piaf-in-shenzhen</id>
+    <title>My first hardware project in Shenzhen (5 minute read)</title>
+    <updated>2026-12-21T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Thibault Mathian attended Mushenzhen, a month-long hardware event in China, to explore possibilities outside of software. He decided to go through the whole process of making a consumer project during his time at the event, using AI to vibe code the whole project. The resulting product was an air quality monitor with an e-ink display. With no previous experience, Mathian designed a custom PCB and a case CNC machined out of aluminum. This post recounts the two-week-long project.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://livingmechanisms.com/blog/piaf-in-shenzhen/"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://news.ycombinator.com/item?id=50977627&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Ask HN: What are your predictions for 2027? (Hacker News Thread)</title>
+    <updated>2026-12-21T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Every year, Hacker News has a thread where commenters make predictions about what will happen in the next year in tech. Next year's predictions center around the fields of mathematics, AI, and robotics, with many expecting it to be a year of breakthroughs. Previous years' prediction threads are available.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://news.ycombinator.com/item?id=50977627&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents</id>
+    <title>How to influence your coworker's agents (4 minute read)</title>
+    <updated>2026-12-21T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Build the right patterns in the codebase, freeze existing violations with a lint rule, point the lint rule at the right behavior, and sweep through violations and clean them up.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.sitongpeng.com/writing/how-to-influence-your-coworkers-agents"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.alexhyett.com/newsletter/smart-engineers-are-going-to-be-needed</id>
+    <title>Smart engineers are going to be needed (11 minute read)</title>
+    <updated>2026-12-21T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Companies and developers can protect against the upcoming wave of AI-assisted cyberattacks by building bigger and smarter teams, going static or offline, and developing smaller communities.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.alexhyett.com/newsletter/smart-engineers-are-going-to-be-needed"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.natemeyvis.com/fictional-software</id>
+    <title>Fictional software (5 minute read)</title>
+    <updated>2026-12-21T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Too often, features are designed for fictional people that only exist in design documents.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.natemeyvis.com/fictional-software/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.luap.info/llms-wont-kill-saas-or-developers.html</id>
+    <title>LLMs Won't Kill SaaS. Or Developers (9 minute read)</title>
+    <updated>2026-12-21T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI changes how people use software, but it doesn't change why people pay for it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.luap.info/llms-wont-kill-saas-or-developers.html"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://addyo.substack.com/p/testing-for-coding-agents</id>
+    <title>Testing for coding agents (14 minute read)</title>
+    <updated>2026-12-21T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The most effective way to improve agent performance is to create an automated validation loop to check its work so that it can self-correct.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://addyo.substack.com/p/testing-for-coding-agents"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html</id>
+    <title>It's already too late (3 minute read)</title>
+    <updated>2026-12-21T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Intellectual property and complexity are no longer moats in the new economy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-21"&gt;TLDR · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.wsj.com/business/retail/nyc-council-passes-law-that-changes-how-amazon-delivers-packages-6c7a2b80?st=BQ74bA&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
     <title>NYC Council Passes Law That Changes How Amazon Delivers Packages (5 minute read)</title>

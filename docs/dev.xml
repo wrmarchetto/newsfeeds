@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-18T11:00:00+00:00</updated>
+  <updated>2026-12-21T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://modulovalue.com/blog/bugs-in-a-verified-parser</id>
+    <title>Three bugs in Anthropic's verified Rattle parser (4 minute read)</title>
+    <updated>2026-12-21T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's new Rust-like language Rattle has a formally verified parser, yet the author found three valid-looking programs it wrongly rejects. The parser provably matches its grammar specification, but the spec mishandles cases like a hint before a char literal. Formal verification proves a parser follows its spec, not that the spec says what its authors meant.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://modulovalue.com/blog/bugs-in-a-verified-parser/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-21T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</id>
+    <title>A 17-year-old macOS bug (14 minute read)</title>
+    <updated>2026-12-21T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;While patching certificate bundles on macOS CI runners, Astral engineers hit git errors caused by /etc/ssl/cert.pem appearing empty. The cause was install -C, which copies file flags from the source even when contents are identical, clearing the compressed flag on transparently compressed files. The bug has lurked in macOS since HFS compression arrived in 2009.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-21T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://colinhacks.com/essays/typescript-content-mappers</id>
+    <title>TypeScript's new Content Mapper API is a big deal (9 minute read)</title>
+    <updated>2026-12-21T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;TypeScript 7.1 adds Content Mappers, a first-party compiler plugin system that lets TypeScript type-check non-JS files like SQL, TOML, and Vue directly. Edits propagate into importing files immediately with no generated .d.ts files or background watchers. It replaces years of fragile LSP workarounds for dev tools.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://colinhacks.com/essays/typescript-content-mappers"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-21T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://craftbettersoftware.com/p/2026-the-end-of-coding-by-hand</id>
+    <title>2026: The End of Coding by Hand (6 minute read)</title>
+    <updated>2026-12-21T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Coding agents crossed a threshold this year, with the author saying he stopped reviewing their work line by line after Anthropic's Opus 4.8 release. Big tech is building automated software factories while hiring for general engineering stalls, and demand grows for engineers who build AI agents. His advice for 2027 is to become an AI agent engineer, aim for ambitious solo projects, and build an audience, since taste and distribution matter more once code is cheap to copy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://craftbettersoftware.com/p/2026-the-end-of-coding-by-hand"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-21T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</id>
+    <title>Don't Pay Claude API Rates (5 minute read)</title>
+    <updated>2026-12-21T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Comparing Anthropic's API pricing against Artificial Analysis benchmark scores shows that almost every Claude model is beaten on both cost and intelligence by rivals. Only Claude Fable 5.2 sits on the Pareto frontier by narrowly taking the top score. For developers paying out of pocket, cheaper frontier models deliver far better value per task.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-21T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a</id>
+    <title>Which Programming Language Is Best for Claude Code? (7 minute read)</title>
+    <updated>2026-12-21T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;There was little hard data on whether static or dynamic languages work better with AI coding agents, so the author had Claude Code build a simplified Git in 13 languages, 20 runs each. Ruby, Python, and JavaScript were the fastest, cheapest, and most stable, while statically typed languages were roughly 1.4 to 2.6 times slower and costlier. The task was small and started from scratch, so the results may not hold for large existing codebases, and the author notes typing could pay off at scale.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://dev.to/mame/which-programming-language-is-best-for-claude-code-508a"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-21T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/PostHog/tastelab</id>
+    <title>TasteLab (GitHub Repo)</title>
+    <updated>2026-12-21T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Coding agents often build UI before the person knows what they want, which leads to rework. PostHog's TasteLab is a local web interface and MCP server where an agent sends HTML sketches, copy variants, or questions, and you rate, edit, and draw on them in your browser before any production code is written. Your structured feedback goes back to the agent, and it works with Claude Code, Codex, Cursor, and other MCP clients.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/PostHog/tastelab"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-21T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://luxir.org/</id>
+    <title>Luxir (Website)</title>
+    <updated>2026-12-21T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Created by Apache Solr co-author Yonik Seeley, Luxir is an open-source native search engine that combines full-text, vector, and faceted search with analytics. It runs as a single zero-GC binary using SIMD paths, memory-mapped segments, and a work-stealing scheduler. Developers can start indexing NDJSON and querying over plain HTTP without defining a schema first.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://luxir.org/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-21T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://sshu.sh/</id>
+    <title>SSHush (Website)</title>
+    <updated>2026-12-21T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SSHush is an open-source, policy-aware macOS SSH agent built for workflows with coding agents like Claude Code, Codex, and Cursor. Before signing a request, it displays the full process chain, target server, and repository so you can approve access via Touch ID for a scoped session. It works with standard keys, Secure Enclave, and YubiKeys.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://sshu.sh/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-21T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://quin.fyi/posts/what-code-looks-like.html</id>
+    <title>What code looks like when you're blind (7 minute read)</title>
+    <updated>2026-12-21T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A completely blind systems programmer explains how he reads and mentally models source code using NVDA at roughly 910 words per minute. His screen reader skips most punctuation while playing pitch-shifted tones to convey indentation depth on every line. In his head, individual expressions appear as braille rather than visual text.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://quin.fyi/posts/what-code-looks-like.html"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft-3ae</id>
+    <title>The Pulse: Anthropic &amp; Microsoft teaming up to stop capable open models? (7 minute read)</title>
+    <updated>2026-12-21T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Open models are taking a growing share of AI spending, which threatens closed-model labs like Anthropic and OpenAI. The author argues those labs and Microsoft are backing regulation such as the TRACE bill, which would require identity checks for people downloading or uploading models on US platforms like Hugging Face and GitHub. If it passes, US startups, inference providers, and open-model tools would face more friction, while Chinese open models could gain ground in other markets.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft-3ae"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://fin.ai/blog/building-the-react-future-inside-the-ember-app</id>
+    <title>Building the React future we want, inside the Ember app we have (10 minute read)</title>
+    <updated>2026-12-21T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Fin had a roughly 2-million-line Ember app that 30 product teams shipped to daily, so a full rewrite to React was not realistic. They defined the React end state first, embedded React pages inside Ember as shadow-DOM "islands" with a small event bridge, and made React the default for new work. Agents later sped up the migration, and about 360 engineers now ship React code, with more React than Ember in the codebase and over four React PRs merged for every Ember one.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://fin.ai/blog/building-the-react-future-inside-the-ember-app"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://paul.koeck.dev/writeups/gemini-chat-titles</id>
+    <title>How I Got a Live Feed of Everyone's Gemini Chat Titles (5 minute read)</title>
+    <updated>2026-12-21T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Omitting the user-ID filter on Gemini's Punctual WebChannel watch endpoint let an unauthenticated client stream live chat titles belonging to other users until Google patched it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://paul.koeck.dev/writeups/gemini-chat-titles"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh</id>
+    <title>GitLab.com Now Supports Post-Quantum SSH Keys (4 minute read)</title>
+    <updated>2026-12-21T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;GitLab.com now supports ML-DSA post-quantum SSH keys with OpenSSH 10.6+, allowing developers to protect Git over SSH against future quantum attacks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/lymvista/DeskDive</id>
+    <title>DeskDive (GitHub Repo)</title>
+    <updated>2026-12-21T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An open-source Rust desktop alternative to OpenAI Skydive under 14 MB with sub-6 ms screen capture, multi-model support, and stdio MCP integration.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/lymvista/DeskDive"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/Bndrwe/bob</id>
+    <title>Bob (GitHub Repo)</title>
+    <updated>2026-12-21T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A single-file, zero-dependency Python 3D modeling, lighting, and path-tracing engine built specifically for AI agents.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-21"&gt;TLDR Dev · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/Bndrwe/bob"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://siddhantkhare.com/writing/what-happens-after-an-agent-pull-request-merges</id>
     <title>What Happens After an Agent Pull Request Merges (17 minute read)</title>

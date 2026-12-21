@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/hardware.xml</id>
   <title>TLDR Hardware</title>
-  <updated>2026-12-18T11:00:00+00:00</updated>
+  <updated>2026-12-21T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,116 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16</id>
+    <title>Propellant Leak Pushes Starship's First Double-Catch Attempt to Monday (4 minute read)</title>
+    <updated>2026-12-21T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A ground-side methane propellant leak scrubbed Sunday's launch of Starship Flight 16, which pairs Block 3 Super Heavy Booster 23 with Ship 43. The plan is for the booster to fly back to the Starbase tower about 6.5 minutes after liftoff, and catching both would be the first full recovery of an orbital-class rocket. On Flight 15, the ship was caught, but the booster was lost over the Gulf, so this flight holds more propellant in reserve for the booster's return.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-21T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.usnews.com/news/politics/articles/2026-12-20/us-senate-passes-export-control-legislation-amid-nvidia-concerns</id>
+    <title>Senate Unanimously Passes Chip Export Bills in the Wake of the Nvidia Scandal (3 minute read)</title>
+    <updated>2026-12-21T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Senate cleared an export-control package without objection early Sunday that folds in three bills: the AI Overwatch Act, the Chip Security Act, and the MATCH Act. Together they would give Congress oversight of advanced chip export decisions, restrict overseas sales of high-end chipmaking tools, and require restricted chips to carry a security mechanism that guards against diversion. The House is expected to vote Monday, and if it doesn't pass before the new Congress is seated in January, the Senate has to start over.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.usnews.com/news/politics/articles/2026-12-20/us-senate-passes-export-control-legislation-amid-nvidia-concerns"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-21T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot</id>
+    <title>Atlas Hits 98% Completion in Hyundai Pilot but Runs at Half Production Speed (7 minute read)</title>
+    <updated>2026-12-21T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;In a week-long pilot at Hyundai's Georgia Metaplant, Boston Dynamics' Atlas read orders from the plant's MES system, then picked, scanned, and loaded four variants of a pillar cover onto dollies, completing 98% of sequences. At 1 to 2 minutes per part, it averaged about 30 parts an hour against the roughly 60 the line needs, and needed a natural-language nudge about every 20 minutes. Its control stack runs a 50 Hz whole-body RL controller and a 5 Hz on-robot action model, with a cloud planner built on Gemini ER.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.therobotreport.com/boston-dynamics-targets-2x-speed-improvement-after-atlas-pilot/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-21T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</id>
+    <title>AMD's Venice SoC: Navigating the Data Canals (8 minute read)</title>
+    <updated>2026-12-21T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AMD's Venice SoC doubles the memory bandwidth over Turin and introduces dual IO dies, each handling 800 GB/s. The 9996 model achieves 1.42 TB/s read bandwidth with 32-core Zen 6c CCDs offering four links, while the 9686F hits 1.25 TB/s with three links. The NPS2 mode boosts performance, with the 9996 gaining 7% in integer and 14% in floating-point tasks, solidifying Venice as a leader in measured memory bandwidth against competitors like Intel and AWS Graviton5.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-21T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://journals.aps.org/prxquantum/accepted/10.1103/2dpj-3nsv</id>
+    <title>Rhenium Films Push Transmon Qubits to 407 µs Lifetimes (18 minute read)</title>
+    <updated>2026-12-21T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A lot of superconducting qubit loss comes from the native oxide that grows on metal films, but rhenium barely oxidizes. Yale's Schoelkopf group built transmons from rhenium on sapphire that averaged an internal quality factor of 9.1 million, on par with the best tantalum devices. The best qubit reached 13 million, with a 407 µs relaxation time at about 5 GHz. Measured surface losses for rhenium came out comparable to tantalum's, which makes rhenium a real alternative for longer-lived qubits.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://journals.aps.org/prxquantum/accepted/10.1103/2dpj-3nsv"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-21T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.eurekalert.org/news-releases/1156413</id>
+    <title>Penn State Grows Edge Contacts That Wire Three Stacked 2D Transistor Channels at Once (4 minute read)</title>
+    <updated>2026-12-21T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;In a 2D transistor, contacts normally sit on top of the atomically thin channel and eat up area. Penn State researchers instead grew contacts along the edges of the sheets, getting a cleaner metal-semiconductor interface than physical vapor deposition gives. In the proof of concept, a single contact reached the edges of three stacked WSe₂ sheets separated by insulators, and 200 planar transistors made with the method worked. This points to a way of wiring vertically stacked channels for 3D chips.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.eurekalert.org/news-releases/1156413"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-21T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html</id>
+    <title>China Plans 100 Humanoid Robot Standards by 2028 (3 minute read)</title>
+    <updated>2026-12-21T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;China's MIIT and eight other government departments issued guidelines for a national humanoid robot standards system, targeting at least 100 key standards by 2028. The framework has six modules: foundational standards, brain-inspired and intelligent computing, limbs and components, complete robots and systems, applications, and safety and ethics. Common specs for parts, testing, and safety are meant to help that lead turn into an interoperable supply chain.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://digitimes.com/news/a20261218VL222/robot-2028-miit-2026-it.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare</id>
+    <title>A Kill Switch for AI Chips Is a Security Nightmare (5 minute read)</title>
+    <updated>2026-12-21T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The US government plans to mandate a kill switch in AI chips to deactivate them in blacklisted territories, which security experts and Nvidia oppose due to potential hacking vulnerabilities. Nvidia's alternative, Fleet Intelligence, tracks chip usage without a kill switch, aligning with their policy against such built-in controls. Critics argue that these controls weaken infrastructure, with historical examples like the Clipper Chip highlighting potential exploitation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wired.com/story/a-kill-switch-for-ai-chips-is-a-security-nightmare/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html</id>
+    <title>Nvidia Halts China Shipments of AI Chips It's Still Allowed to Sell (3 minute read)</title>
+    <updated>2026-12-21T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia told Chinese customers it's pausing the L20, RTX Pro 5000, and RTX Pro 6000D, all of which comply with US export rules, and cancelled small December shipments of the new RTX Pro 5500, in a market that brought in $11.05 billion last quarter.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/12/15/nvidia-halts-china-shipments-of-ai-chips-that-comply-with-us-export-rules-sources-say.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/security/post-quantum-security-on-android</id>
+    <title>Pixel 11's Titan M3 Ships Post-Quantum Secure Boot From ROM (4 minute read)</title>
+    <updated>2026-12-21T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google's Tensor G6 and Titan M3 are among the first mobile chipsets to verify boot with NIST-standardized post-quantum signatures starting in ROM, part of Google's push to finish its PQC migration by 2029.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/security/post-quantum-security-on-android/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.eweek.com/news/oracle-openai-abilene-stargate-campus</id>
+    <title>Oracle Finishes OpenAI's Abilene Stargate Campus Ahead of Schedule (3 minute read)</title>
+    <updated>2026-12-21T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Oracle's eight-building Abilene campus, the flagship site of OpenAI's Stargate program, is now fully delivered with 455,000 Nvidia GB200 GPUs across 832 MW of IT load, while Oracle's Stargate sites in New Mexico and Wisconsin are still waiting on permits.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-21"&gt;TLDR Hardware · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:50+00:00</published>
+  </entry>
   <entry>
     <id>http://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-First-Quarter-of-Fiscal-2027/default.aspx</id>
     <title>Micron Posts $63.6B Quarter, Up 366% Year Over Year (4 minute read)</title>

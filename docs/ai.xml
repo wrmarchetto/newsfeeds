@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-12-18T11:00:00+00:00</updated>
+  <updated>2026-12-21T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium</id>
+    <title>Gemini Helium (7 minute read)</title>
+    <updated>2026-12-21T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google has released Gemini Helium, a fast, low-cost model built for high-volume workloads, coding, and multi-step tasks. It scored 55 on the Artificial Analysis Intelligence Index at its highest thinking setting, tying Opus 5.5.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-21T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://research.meta.ai/blog/muse-glimmer-1-5</id>
+    <title>Meta's Muse Glimmer 1.5 (4 minute read)</title>
+    <updated>2026-12-21T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Muse Glimmer 1.5 is an open 30-billion-parameter model for coding and agent tasks that runs on a single consumer GPU. Meta calls it the best model of its size that can run locally. The company has also open-sourced muse-inference, an engine for running the model on a Mac or PC.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://research.meta.ai/blog/muse-glimmer-1-5"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-21T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/introducing-gpt-live-1-2</id>
+    <title>GPT-Live-1.2 with Full-Duplex Video (7 minute read)</title>
+    <updated>2026-12-21T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;GPT-Live-1.2 is a voice model from OpenAI that can listen, speak, and see through a camera or shared screen at the same time. It matched or beat every other tested model on four of five video benchmarks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openai.com/index/introducing-gpt-live-1-2/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-21T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://plicara.ai/essays/bitter-lesson-still-upon-us</id>
+    <title>The bitter lesson is still upon us (42 minute read)</title>
+    <updated>2026-12-21T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The shelf life of current engineering efforts is very short, and the bitter lesson keeps cutting it shorter. Generality pays off because nobody knows where the technology is heading. Investing heavily in specialized systems at the frontier is close to pointless. Stabilization only shows after it has happened, and there are no signs that the technology has stabilized yet.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://plicara.ai/essays/bitter-lesson-still-upon-us/"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-21T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/how-we-built-intelligent-ui</id>
+    <title>How OpenAI built streamed Intelligent UI inside ChatGPT (18 minute read)</title>
+    <updated>2026-12-21T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI built Intelligent UI so ChatGPT can answer with an interface designed for that answer, after Markdown proved limited to text and inline HTML proved too slow to generate and awkward inside mobile apps. The model composes each interface from low-level components in JSX, with interactivity through JavaScript, and a new server-side compiler, client runtime, and platform-native renderers turn it into an answer that streams as it is written.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openai.com/index/how-we-built-intelligent-ui/"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-21T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html</id>
+    <title>Mistral 5 Architecture Notes (8 minute read)</title>
+    <updated>2026-12-21T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Mistral has released two models in its new Mistral 5 series, Mistral 5 Flash (422B-A24B) and a smaller Mistral 5 Nano (95B-A7B). The two architectures are similar to Nemotron 3.5 Super VL, but with a few interesting tweaks, which makes sense as Mistral and Nvidia's Nemotron team pretrained the models together. This post explores the model architectures and tests their performance.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://sebastianraschka.com/blog/2026/mistral-5-architecture-notes.html"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-21T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://research.nvidia.com/labs/nemotron/nemotron-cascade-3</id>
+    <title>Nemotron-Labs Cascade-3 (1 minute read)</title>
+    <updated>2026-12-21T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nemotron-Labs Cascade-3 is an open 30-billion-parameter model from Nvidia built to power coding agents. Nvidia trained it on nearly 1 million coding environments and tasks, from software engineering to cybersecurity.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://research.nvidia.com/labs/nemotron/nemotron-cascade-3/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-21T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thinkingmachines.ai/news/tinkerbench</id>
+    <title>TinkerBench: Measuring Agent Performance on Fine-Tuning Tasks (4 minute read)</title>
+    <updated>2026-12-21T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;On Thinking Machines' new TinkerBench, the best AI agents fine-tuned small models to improve task performance by 30% on average. The fine-tuned models complete the task at just 1% of a frontier model's running cost.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thinkingmachines.ai/news/tinkerbench/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-21T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/news/expanding-safeguards-ai-research</id>
+    <title>Expanding our safeguards on AI research (11 minute read)</title>
+    <updated>2026-12-21T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic plans to expand safeguards on the use of Claude for AI research. It will block research on pretraining starting with its next Opus model. The measure is designed to keep models from advancing substantially beyond the capabilities of Claude Opus 5.5. The change will not target coding and machine-learning work on models other than LLMs, and any blocks will be visible to the user. Users will be able to continue blocked work on earlier Claude models when blocks are applied.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.anthropic.com/news/expanding-safeguards-ai-research"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://urlahmed.com/2026/12/21/the-risk-of-discoveries-spreading</id>
+    <title>The Risk of Discoveries Spreading (30 minute read)</title>
+    <updated>2026-12-21T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic claims it is restricting the use of Claude for pre-training research due to the risk of discoveries spreading. Generations of scientists have gone to extraordinary lengths to make it possible for a result published in the morning to be put to use halfway around the world by the afternoon. Much of the world's digital infrastructure consists of public goods built by people for other people. Claude itself owes its existence to discoveries spreading.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://urlahmed.com/2026/12/21/the-risk-of-discoveries-spreading/"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-21T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.com/changelog/proxy-for-self-hosted-claude-code</id>
+    <title>Self-Hosted Agent Proxy for Claude Code (1 minute read)</title>
+    <updated>2026-12-21T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's new Agent Proxy lets self-hosted Claude Code sessions reach internal services without holding credentials, adding them only to approved requests.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.com/changelog/proxy-for-self-hosted-claude-code"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026</id>
+    <title>The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over ℚ (1 minute read)</title>
+    <updated>2026-12-21T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI has proved that for every elliptic curve E/Q, the rank of E(Q) equals the order of vanishing of L(E,s) at 1.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/openai/math/tree/82134501e62799757b9ca899d24403885c3dd1bf/preprints/The-rank-conjecture-of-Birch-and-Swinnerton-Dyer-for-elliptic-curves-over-Q-December-19-2026"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.conspicuouscognition.com/p/what-did-you-think-the-singularity</id>
+    <title>What Did You Think the Singularity Would Look Like? (32 minute read)</title>
+    <updated>2026-12-21T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The singularity will arrive as the traversal of a series of frontiers, barriers, and limits.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.conspicuouscognition.com/p/what-did-you-think-the-singularity"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=WFjcnA&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrai</id>
+    <title>OpenAI Reverses Summer Safety Shake-Up After Researcher Clashes (5 minute read)</title>
+    <updated>2026-12-21T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI's chief research officer, Mark Chen, will resume direct oversight of the company's safety teams, in a reversal of a decision made earlier in the summer.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/ai/openai-reverses-summer-safety-shake-up-after-researcher-clashes-0773f45a?st=WFjcnA&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrai"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://singularity-index.org/</id>
+    <title>Singularity Index (Website)</title>
+    <updated>2026-12-21T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Singularity Index is a website that aims to capture the statistics that track our progress in the singularity process.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://singularity-index.org/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://threadreaderapp.com/thread/2134011578966216936.html</id>
+    <title>Neel Nanda resigned from Google today (5 minute read)</title>
+    <updated>2026-12-21T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nanda ran the interpretability team for 3 years, and they don't think that the field is on track to solve AI safety or interpretability in time.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-21"&gt;TLDR AI · 2026-12-21 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://threadreaderapp.com/thread/2134011578966216936.html"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-21T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://mistral.ai/news/mistral-5</id>
     <title>Mistral 5. Nano and Flash (8 minute read)</title>
