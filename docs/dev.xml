@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-21T11:00:00+00:00</updated>
+  <updated>2026-12-22T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone</id>
+    <title>Working on Servo and improving the web platform for everyone (5 minute read)</title>
+    <updated>2026-12-22T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;While investigating Servo's Speedometer performance, Igalia found that calling focus() on an already focused element redid layout and scrolling. Other browsers skip that work, but Servo was following the HTML spec, so Igalia fixed Servo and updated the spec to match real browsers. The change cut one benchmark suite's time by 54%.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-22T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly</id>
+    <title>Beating hardware-accelerated encryption with plain old WebAssembly (9 minute read)</title>
+    <updated>2026-12-22T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;WebAssembly has no AES instructions, so encrypting in it seemed doomed to lose to native WebCrypto AES-GCM. Yet on Bunny CDN's Deno runtime, the HiAE cipher in WebAssembly encrypted large messages 1.8 to 2.9 times faster than hardware-accelerated AES-256-GCM. One reason is that WebCrypto always returns a new buffer, and allocating it can take almost as long as the encryption.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-22T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines</id>
+    <title>How Should We line-clamp Not-lines? (6 minute read)</title>
+    <updated>2026-12-22T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The prefixed -webkit-line-clamp is becoming the standard line-clamp property, but it is unclear how it should treat content that is not a line of text. Eric Meyer asks whether a horizontal rule, a block image, or lines inside a table should count toward the clamp point, and where the ellipsis should go if they do.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-22T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and</id>
+    <title>Benchmarks are a good filter and a bad decision (10 minute read)</title>
+    <updated>2026-12-22T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A benchmark score measures the model, its harness, and the grader together, while production uses only the model with your own setup. The author describes an upgrade that passed every internal eval yet hurt engagement, because the new model asked more follow-up questions. Use leaderboards to shortlist models, then test on your own traffic.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-22T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tangenteffect.com/posts/the-chefs-won</id>
+    <title>The Chefs Won: Why AI Made Generalists the Winners in Engineering (8 minute read)</title>
+    <updated>2026-12-22T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Hiring and promotions long rewarded specialists who knew one language or layer of the stack deeply, while generalists were undervalued. AI changed that, since models now hold every recipe and engineers increasingly direct agents across the stack. GitHub data shows developers started over 40% of pull requests with an agent in September, up from 17% in March.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tangenteffect.com/posts/the-chefs-won/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-22T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude</id>
+    <title>Your product is a feature of Claude. It doesn't have to be (9 minute read)</title>
+    <updated>2026-12-22T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;PostHog compares Claude and ChatGPT to Walmart, where software sits on someone else's shelf and popular products risk being copied as store brands like Claude Design. Its advice is to show up in many AI apps and directories, keep your tool footprint small, and become the brand people ask for by name.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-22T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</id>
+    <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Website)</title>
+    <updated>2026-12-22T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, upgraded models for coding, analysis, and design, priced the same as their predecessors. Opus 5.6 checks its work more carefully and is better at vision and spatial tasks, while Sonnet 5.6 becomes the default on Claude's Free plan. Safeguards redirect some biology, cybersecurity, cryptography, and LLM pretraining requests to earlier models.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-22T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bun.com/blog/bun-v1.5</id>
+    <title>Bun 1.5 (Website)</title>
+    <updated>2026-12-22T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Bun 1.5 adds bun compile, which turns TypeScript and JavaScript, npm packages included, into a native executable ahead of time. A compiled Express server starts 3.5 times faster than on Bun's JIT and uses 39% less memory. The release also adds a built-in type checker, linter, and formatter.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://bun.com/blog/bun-v1.5"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-22T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://antigravity.google/blog/antigravity-mobile</id>
+    <title>Google Antigravity on Android and iOS (2 minute read)</title>
+    <updated>2026-12-22T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google Antigravity, Google's hub for managing coding agents, is now a native app on Android and iOS. You can start remote agents without a laptop, or pair with the desktop app or CLI to steer builds running on your workstation. Push notifications fire only when an agent is blocked or finished.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://antigravity.google/blog/antigravity-mobile/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-22T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.euhe.eu/posts/your-5g-router-is-two-computers</id>
+    <title>Your 5G router is two computers. The one you can't see is running Linux from 2010 (8 minute read)</title>
+    <updated>2026-12-22T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;After unpacking the firmware of 13 cellular router families, the author found that every one he could open hides a second Linux computer inside its modem. On a TP-Link Archer MR200, the half you log into runs Linux 2.6.36 from 2010, and the hidden modem usually keeps its shipped firmware. Newer 5G routers have the same problem.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.euhe.eu/posts/your-5g-router-is-two-computers/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-22T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer</id>
+    <title>LeaderboardCoup: 9,100 malicious skills on skills.sh deliver a Windows infostealer (15 minute read)</title>
+    <updated>2026-12-22T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;JFrog found about 9,100 malicious skills for coding agents, including thousands of fakes pushed to the top of the skills.sh Hot list. Each skill tells the agent to run a script on install that drops a Windows infostealer stealing browser passwords, cookies, and wallet data. The campaign was still active at publication.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-22T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics</id>
+    <title>AI and the Infinite Beach of Mathematics (12 minute read)</title>
+    <updated>2026-12-22T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;In a guest post on Terence Tao's blog, mathematician Adam Larios reflects on AI solving the Navier-Stokes Millennium Prize Problem, comparing it to lifting a giant rock on the beach of mathematics. He argues the result is informative and that AI came from mathematics rather than invading it. He isn't worried about the field, believing the beach of mathematics is infinite.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-22T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://pi.dev/roam</id>
+    <title>Pi Roam (Website)</title>
+    <updated>2026-12-22T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Pi Roam brings the Pi CLI's flexibility to a desktop app and the browser, where people can build coding agents or shared apps together, with roles controlling what each person can do.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://pi.dev/roam"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/HiveForensics-AI/knolo-core</id>
+    <title>Knolo (GitHub Repo)</title>
+    <updated>2026-12-22T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Knolo lets one AI agent pack knowledge into a portable file that another agent can mount locally and check against a content digest, without needing a vector database.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/HiveForensics-AI/knolo-core"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/Leonxlnx/cinetic</id>
+    <title>Cinetic (GitHub Repo)</title>
+    <updated>2026-12-22T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cinetic is a motion design skill that helps a coding agent turn a brief into a launch film, feature demo, or explainer, and gives you the code to edit it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/Leonxlnx/cinetic"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://words.filippo.io/yubikey-agent-pqc</id>
+    <title>yubikey-agent, Now with Post-Quantum SSH Keys (6 minute read)</title>
+    <updated>2026-12-22T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;yubikey-agent v0.2.0 supports post-quantum SSH keys on current YubiKey 4/5 and upcoming YubiKey 6 devices, and helps you pick the best key each server supports.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-22"&gt;TLDR Dev · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://words.filippo.io/yubikey-agent-pqc/"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://modulovalue.com/blog/bugs-in-a-verified-parser</id>
     <title>Three bugs in Anthropic's verified Rattle parser (4 minute read)</title>

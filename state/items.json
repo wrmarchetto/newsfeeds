@@ -20,6 +20,7 @@
   "ai/2026-12-17": "2026-12-17T16:38:32+00:00",
   "ai/2026-12-18": "2026-12-18T16:16:37+00:00",
   "ai/2026-12-21": "2026-12-21T19:50:05+00:00",
+  "ai/2026-12-22": "2026-12-22T17:34:39+00:00",
   "dev/2026-11-24": "2026-11-24T20:40:55+00:00",
   "dev/2026-11-25": "2026-11-25T19:57:17+00:00",
   "dev/2026-11-26": "2026-11-26T19:38:35+00:00",
@@ -40,6 +41,7 @@
   "dev/2026-12-17": "2026-12-17T16:38:30+00:00",
   "dev/2026-12-18": "2026-12-18T16:16:35+00:00",
   "dev/2026-12-21": "2026-12-21T19:50:03+00:00",
+  "dev/2026-12-22": "2026-12-22T17:34:37+00:00",
   "hardware/2026-11-25": "2026-11-25T19:57:21+00:00",
   "hardware/2026-11-27": "2026-11-27T19:29:27+00:00",
   "hardware/2026-11-30": "2026-11-30T23:25:58+00:00",
@@ -71,7 +73,8 @@
   "tech/2026-12-16": "2026-12-16T19:56:08+00:00",
   "tech/2026-12-17": "2026-12-17T16:38:27+00:00",
   "tech/2026-12-18": "2026-12-18T16:16:32+00:00",
-  "tech/2026-12-21": "2026-12-21T19:50:01+00:00"
+  "tech/2026-12-21": "2026-12-21T19:50:01+00:00",
+  "tech/2026-12-22": "2026-12-22T17:34:35+00:00"
  },
  "items": [
   {
@@ -5213,6 +5216,456 @@
    "summary_html": "<div class=\"newsletter-html\">Oracle's eight-building Abilene campus, the flagship site of OpenAI's Stargate program, is now fully delivered with 455,000 Nvidia GB200 GPUs across 832 MW of IT load, while Oracle's Stargate sites in New Mexico and Wisconsin are still waiting on permits.</div>",
    "title": "Oracle Finishes OpenAI's Abilene Stargate Campus Ahead of Schedule (3 minute read)",
    "url": "https://www.eweek.com/news/oracle-openai-abilene-stargate-campus/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together",
+   "issue_date": "2026-12-22",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Muse Network allows agents to interact with agents owned by trusted people to accomplish tasks. It can coordinate with other people's agents to coordinate plans and share information. Meta has implemented measures to maintain user control and protection. Muse Network is now available in the Muse app and will be rolling out to WhatsApp soon.</div>",
+   "title": "Meta launches Muse Network, letting users' personal AI agents work together (2 minute read)",
+   "url": "https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution",
+   "issue_date": "2026-12-22",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6, keeping prices flat while improving benchmark performance across agentic coding, legal analysis, healthcare, and robotics. The AI lab has also debuted Claude 3D Builds, a tool that turns prompts and sketches into physics-tested, real-world 3D-printable designs, in beta. Usage limits will be doubled across paid tiers during the holidays. The company has rolled out stricter safeguards and updated version 2 of Claude's constitution, explicitly rewriting alignment rules for autonomous multi-agent swarms.</div>",
+   "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution (20 minute read)",
+   "url": "https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16",
+   "issue_date": "2026-12-22",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">SpaceX successfully caught the Super Heavy booster used to launch Starship for its 16th test flight. The vehicle flew back to the launch tower after it separated from the upper stage, and the launch tower's chopstick arms captured the booster as it hovered mid-air just a few minutes after liftoff. SpaceX will attempt a recovery of the Starship vehicle as well. A video of the booster being captured is available in the article.</div>",
+   "title": "SpaceX recovers Super Heavy booster in its second Starship double catch attempt (3 minute read)",
+   "url": "https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show",
+   "issue_date": "2026-12-22",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">AI for drug discovery promises to cut the time and costs associated with bringing new therapies to market. Investors are optimistic, with several startups raising hundreds of millions at valuations in the billions before running trials or proving the efficacy of their models. AI biotechs believe that they can eliminate years of very costly wet-lab research through automation and create new drugs by the boatload. VCs and founders insist that these tools are delivering results behind the veil of corporate secrecy.</div>",
+   "title": "Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations & Valuations Are Sky-High (7 minute read)",
+   "url": "https://www.newcomer.co/p/drug-discovery-startups-aim-to-show"
+  },
+  {
+   "edition": "tech",
+   "id": "https://github.com/githubnext/pdd-kit",
+   "issue_date": "2026-12-22",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Proof-Driven Development Kit (PDD Kit) makes formal verification practical for software engineers. It gives coding agents the skills and tools to specify, prove, and ship verified software. Agents help developers describe what their code should do and turns that description into logical rules, then it writes proofs that the code satisfies these rules and runs a verifier to check them. It also adds these checks to CI, so the code keeps following the rules as it changes.</div>",
+   "title": "PDD Kit (GitHub Repo)",
+   "url": "https://github.com/githubnext/pdd-kit"
+  },
+  {
+   "edition": "tech",
+   "id": "https://news.ycombinator.com/item?id=50993690&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-22",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">AI has changed the way companies work, but nothing seems to have changed. There aren't any big tech company products that have been significantly improved in the last year. This may be because there's still a lot that hasn't been released, or maybe legacy compatibility is slowing everything down. One thing that's definitely changed is people's ability to create their own tools that they would have otherwise paid for.</div>",
+   "title": "Ask HN: So, where is all the improvement? (Hacker News Thread)",
+   "url": "https://news.ycombinator.com/item?id=50993690&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://borischerny.com/ai/2026/12/21/software-singularity.html",
+   "issue_date": "2026-12-22",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">We are getting to the point where software is becoming faster to build than to plan. A small team can now do an order of magnitude more work, faster, and tackle harder problems that were inaccessible in the past for small teams without the right education or experience. This only requires machines that can turn ideas into working software faster than humans can decide what comes next, not machines smarter than humans. It is the first evidence of a general singularity in the making.</div>",
+   "title": "We are entering the software singularity (11 minute read)",
+   "url": "https://borischerny.com/ai/2026/12/21/software-singularity.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.startingfromnix.com/p/what-living-in-san-francisco-feels?amp%3Butm_medium=web&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-22",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">San Francisco is a city rife with internal contradictions. It has always been a place to incubate dreams, and this year, it has been feeling weirder, more hyperbolic, and more excessive than ever before. It certainly feels like a gold rush has hit the city. This post shares some observations on what it's like to be in San Francisco right now.</div>",
+   "title": "San Francisco and the AI gold rush: what it feels like living here (14 minute read)",
+   "url": "https://www.startingfromnix.com/p/what-living-in-san-francisco-feels?amp%3Butm_medium=web&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists",
+   "issue_date": "2026-12-22",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Specialist models are faster, cheaper, and they cover any output gaps that leading models may have.</div>",
+   "title": "Specialist Models in the Age of Generalists (8 minute read)",
+   "url": "https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists"
+  },
+  {
+   "edition": "tech",
+   "id": "https://tomtunguz.com/security-saves-saas",
+   "issue_date": "2026-12-22",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Packaged AI SaaS secures a codebase once and spreads the big across thousands of customers.</div>",
+   "title": "Security Saves SaaS? (4 minute read)",
+   "url": "https://tomtunguz.com/security-saves-saas"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-22",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft have all posted job openings for energy traders, contract negotiators, and engineers in recent weeks.</div>",
+   "title": "AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs (5 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-22",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Google says the number of search queries it receives is growing at the fastest rate it has seen in five years, but an increasing share of users aren't clicking on the ads that appear in search results.</div>",
+   "title": "Google's AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business (7 minute read)",
+   "url": "https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+   "issue_date": "2026-12-22",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">This post showcases projects completed with Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Carbon.</div>",
+   "title": "Machines I Built in My Sleep (16 minute read)",
+   "url": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html",
+   "issue_date": "2026-12-22",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Nvidia shares are down more than 40% since reaching a record in October.</div>",
+   "title": "Nvidia CEO Jensen Huang vows to work \u2018tirelessly' to regain trust. Here's his holiday letter to employees (5 minute read)",
+   "url": "https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone",
+   "issue_date": "2026-12-22",
+   "position": 0,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">While investigating Servo's Speedometer performance, Igalia found that calling focus() on an already focused element redid layout and scrolling. Other browsers skip that work, but Servo was following the HTML spec, so Igalia fixed Servo and updated the spec to match real browsers. The change cut one benchmark suite's time by 54%.</div>",
+   "title": "Working on Servo and improving the web platform for everyone (5 minute read)",
+   "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly",
+   "issue_date": "2026-12-22",
+   "position": 1,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">WebAssembly has no AES instructions, so encrypting in it seemed doomed to lose to native WebCrypto AES-GCM. Yet on Bunny CDN's Deno runtime, the HiAE cipher in WebAssembly encrypted large messages 1.8 to 2.9 times faster than hardware-accelerated AES-256-GCM. One reason is that WebCrypto always returns a new buffer, and allocating it can take almost as long as the encryption.</div>",
+   "title": "Beating hardware-accelerated encryption with plain old WebAssembly (9 minute read)",
+   "url": "https://00f.net/2026/12/21/beating-hardware-accelerated-encryption-with-plain-old-webassembly/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines",
+   "issue_date": "2026-12-22",
+   "position": 2,
+   "section": "Articles & Tutorials",
+   "summary_html": "<div class=\"newsletter-html\">The prefixed -webkit-line-clamp is becoming the standard line-clamp property, but it is unclear how it should treat content that is not a line of text. Eric Meyer asks whether a horizontal rule, a block image, or lines inside a table should count toward the clamp point, and where the ellipsis should go if they do.</div>",
+   "title": "How Should We line-clamp Not-lines? (6 minute read)",
+   "url": "https://meyerweb.com/eric/thoughts/2026/12/21/how-should-we-line-clamp-not-lines/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and",
+   "issue_date": "2026-12-22",
+   "position": 3,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">A benchmark score measures the model, its harness, and the grader together, while production uses only the model with your own setup. The author describes an upgrade that passed every internal eval yet hurt engagement, because the new model asked more follow-up questions. Use leaderboards to shortlist models, then test on your own traffic.</div>",
+   "title": "Benchmarks are a good filter and a bad decision (10 minute read)",
+   "url": "https://efficientagent.substack.com/p/benchmarks-are-a-good-filter-and"
+  },
+  {
+   "edition": "dev",
+   "id": "https://tangenteffect.com/posts/the-chefs-won",
+   "issue_date": "2026-12-22",
+   "position": 4,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">Hiring and promotions long rewarded specialists who knew one language or layer of the stack deeply, while generalists were undervalued. AI changed that, since models now hold every recipe and engineers increasingly direct agents across the stack. GitHub data shows developers started over 40% of pull requests with an agent in September, up from 17% in March.</div>",
+   "title": "The Chefs Won: Why AI Made Generalists the Winners in Engineering (8 minute read)",
+   "url": "https://tangenteffect.com/posts/the-chefs-won/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude",
+   "issue_date": "2026-12-22",
+   "position": 5,
+   "section": "Opinions & Advice",
+   "summary_html": "<div class=\"newsletter-html\">PostHog compares Claude and ChatGPT to Walmart, where software sits on someone else's shelf and popular products risk being copied as store brands like Claude Design. Its advice is to show up in many AI apps and directories, keep your tool footprint small, and become the brand people ask for by name.</div>",
+   "title": "Your product is a feature of Claude. It doesn't have to be (9 minute read)",
+   "url": "https://newsletter.posthog.com/p/your-product-is-a-feature-of-claude"
+  },
+  {
+   "edition": "dev",
+   "id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "issue_date": "2026-12-22",
+   "position": 6,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, upgraded models for coding, analysis, and design, priced the same as their predecessors. Opus 5.6 checks its work more carefully and is better at vision and spatial tasks, while Sonnet 5.6 becomes the default on Claude's Free plan. Safeguards redirect some biology, cybersecurity, cryptography, and LLM pretraining requests to earlier models.</div>",
+   "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6 (Website)",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "edition": "dev",
+   "id": "https://bun.com/blog/bun-v1.5",
+   "issue_date": "2026-12-22",
+   "position": 7,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Bun 1.5 adds bun compile, which turns TypeScript and JavaScript, npm packages included, into a native executable ahead of time. A compiled Express server starts 3.5 times faster than on Bun's JIT and uses 39% less memory. The release also adds a built-in type checker, linter, and formatter.</div>",
+   "title": "Bun 1.5 (Website)",
+   "url": "https://bun.com/blog/bun-v1.5"
+  },
+  {
+   "edition": "dev",
+   "id": "https://antigravity.google/blog/antigravity-mobile",
+   "issue_date": "2026-12-22",
+   "position": 8,
+   "section": "Launches & Tools",
+   "summary_html": "<div class=\"newsletter-html\">Google Antigravity, Google's hub for managing coding agents, is now a native app on Android and iOS. You can start remote agents without a laptop, or pair with the desktop app or CLI to steer builds running on your workstation. Push notifications fire only when an agent is blocked or finished.</div>",
+   "title": "Google Antigravity on Android and iOS (2 minute read)",
+   "url": "https://antigravity.google/blog/antigravity-mobile/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://blog.euhe.eu/posts/your-5g-router-is-two-computers",
+   "issue_date": "2026-12-22",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">After unpacking the firmware of 13 cellular router families, the author found that every one he could open hides a second Linux computer inside its modem. On a TP-Link Archer MR200, the half you log into runs Linux 2.6.36 from 2010, and the hidden modem usually keeps its shipped firmware. Newer 5G routers have the same problem.</div>",
+   "title": "Your 5G router is two computers. The one you can't see is running Linux from 2010 (8 minute read)",
+   "url": "https://blog.euhe.eu/posts/your-5g-router-is-two-computers/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer",
+   "issue_date": "2026-12-22",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">JFrog found about 9,100 malicious skills for coding agents, including thousands of fakes pushed to the top of the skills.sh Hot list. Each skill tells the agent to run a script on install that drops a Windows infostealer stealing browser passwords, cookies, and wallet data. The campaign was still active at publication.</div>",
+   "title": "LeaderboardCoup: 9,100 malicious skills on skills.sh deliver a Windows infostealer (15 minute read)",
+   "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics",
+   "issue_date": "2026-12-22",
+   "position": 11,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">In a guest post on Terence Tao's blog, mathematician Adam Larios reflects on AI solving the Navier-Stokes Millennium Prize Problem, comparing it to lifting a giant rock on the beach of mathematics. He argues the result is informative and that AI came from mathematics rather than invading it. He isn't worried about the field, believing the beach of mathematics is infinite.</div>",
+   "title": "AI and the Infinite Beach of Mathematics (12 minute read)",
+   "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/"
+  },
+  {
+   "edition": "dev",
+   "id": "https://pi.dev/roam",
+   "issue_date": "2026-12-22",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Pi Roam brings the Pi CLI's flexibility to a desktop app and the browser, where people can build coding agents or shared apps together, with roles controlling what each person can do.</div>",
+   "title": "Pi Roam (Website)",
+   "url": "https://pi.dev/roam"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/HiveForensics-AI/knolo-core",
+   "issue_date": "2026-12-22",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Knolo lets one AI agent pack knowledge into a portable file that another agent can mount locally and check against a content digest, without needing a vector database.</div>",
+   "title": "Knolo (GitHub Repo)",
+   "url": "https://github.com/HiveForensics-AI/knolo-core"
+  },
+  {
+   "edition": "dev",
+   "id": "https://github.com/Leonxlnx/cinetic",
+   "issue_date": "2026-12-22",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Cinetic is a motion design skill that helps a coding agent turn a brief into a launch film, feature demo, or explainer, and gives you the code to edit it.</div>",
+   "title": "Cinetic (GitHub Repo)",
+   "url": "https://github.com/Leonxlnx/cinetic"
+  },
+  {
+   "edition": "dev",
+   "id": "https://words.filippo.io/yubikey-agent-pqc",
+   "issue_date": "2026-12-22",
+   "position": 15,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">yubikey-agent v0.2.0 supports post-quantum SSH keys on current YubiKey 4/5 and upcoming YubiKey 6 devices, and helps you pick the best key each server supports.</div>",
+   "title": "yubikey-agent, Now with Post-Quantum SSH Keys (6 minute read)",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "issue_date": "2026-12-22",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic released Claude Opus 5.6 and Claude Sonnet 5.6, two models for coding, analysis, and design, at the same prices as their predecessors. Opus 5.6 scored 65 on the Artificial Analysis Intelligence Index, ahead of GPT-6.3 Astra's 61. Certain biology, cybersecurity, cryptography, and LLM pretraining requests are redirected to earlier models.</div>",
+   "title": "Claude Opus 5.6 and Claude Sonnet 5.6 (18 minute read)",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openai.com/index/voyager",
+   "issue_date": "2026-12-22",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI Voyager is a program that gives companies and researchers access to the next major leaps in AI capabilities. It aims to help partners achieve transformative results in their most transformative projects. The program will give partners access to emerging AI capabilities and work alongside them to develop entirely new ones. The first model available through the program is GPT-Ada, which has shown transformative potential across chip design, kernel optimization, software engineering, animation and game development, robotics, physical engineering, forecasting and quantitative research, cosmology, and particle physics.</div>",
+   "title": "OpenAI Voyager (22 minute read)",
+   "url": "https://openai.com/index/voyager/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openai.com/index/introducing-gpt-6-2-cyber",
+   "issue_date": "2026-12-22",
+   "position": 2,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI released GPT-6.2 Cyber, its strongest model for finding software exploits and patching the bugs behind them, even without source code. It outscored Google's Gemini Titanium on a benchmark of attacks on known Chrome flaws.</div>",
+   "title": "GPT-6.2 Cyber (9 minute read)",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openai.com/index/gpt-ada-physics",
+   "issue_date": "2026-12-22",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Two preprints describe physicists using GPT-Ada, the first Voyager model, on problems the field had pursued for decades. One derives the simplest model yet of an accelerating universe in M-theory, calculating the contribution of quantum fluctuations with unusual precision, and the other simulates Standard Model particles over time without unwanted particles distorting the run. OpenAI frames both as evidence that the model contributes to open theoretical work rather than only to engineering tasks.</div>",
+   "title": "GPT-Ada helps physicists make progress on decades-old problems (5 minute read)",
+   "url": "https://openai.com/index/gpt-ada-physics/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.anthropic.com/news/updating-claudes-constitution",
+   "issue_date": "2026-12-22",
+   "position": 4,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic published v2 of Claude's constitution, rebuilt around the interplay of Claude's role and character instead of v1's four ranked values, with safety still the highest priority. It adds a section on autonomous multi-agent work, directing Claude to refuse to join illicit behavior by other agents and report it to a human, and to become \"safely passive\" if it believes its principal hierarchy has been compromised. The version also replaces v1's dual newspaper test and senior-employee heuristic with a single \"exemplary professional test\", and drops the word corrigibility.</div>",
+   "title": "Updating Claude's constitution (11 minute read)",
+   "url": "https://www.anthropic.com/news/updating-claudes-constitution"
+  },
+  {
+   "edition": "ai",
+   "id": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups",
+   "issue_date": "2026-12-22",
+   "position": 5,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Enabling reasoning substantially improves model ability, unlocking correct answers that otherwise would be effectively unreachable. This may be because introducing new tokens gives the model more chances to create the patterns it needs to find the right facts through rewording or adding entities which can trigger the lookup. This could explain prompt engineering, how giving semantically similar instructions can impact how well the retrieval circuit works for the right information.</div>",
+   "title": "LLMs do Lossy Lookups (5 minute read)",
+   "url": "https://ianbarber.blog/2026/12/21/llms-do-lossy-lookups/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "issue_date": "2026-12-22",
+   "position": 6,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Kimi K3.2 Flash is a model focused on speed and efficiency. It has a 1M context window and native support for image and video outputs. The model delivers strong performance across coding, reasoning, and agentic tasks. It is now available in Kimi Work, Kimi Code, Kimi.ai, and the Kimi app. API access will be rolled out in the coming weeks.</div>",
+   "title": "Kimi K3.2 Flash (5 minute read)",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openrouter.ai/blog/announcements/tee-encrypted-inference",
+   "issue_date": "2026-12-22",
+   "position": 7,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">OpenRouter now offers encrypted inference, which keeps AI providers from reading the prompts they process. Adding :tee to a model's name limits requests to providers running it on isolated hardware.</div>",
+   "title": "Encrypted Inference on OpenRouter (3 minute read)",
+   "url": "https://openrouter.ai/blog/announcements/tee-encrypted-inference/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "issue_date": "2026-12-22",
+   "position": 8,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Amazon will surface Alexa shopping recommendations inside Instinct's app and text agent, its first shopping partnership with an external AI platform after blocking dozens of outside agents. The integration stops short of letting Instinct buy on a shopper's behalf, sending users to Amazon's site or app to complete the purchase, and recommendations may include Amazon ads. The deal reverses a stance that included suing Perplexity last November and citing bad pricing and delivery data from external agents as a reason to keep them out.</div>",
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents (3 minute read)",
+   "url": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html"
+  },
+  {
+   "edition": "ai",
+   "id": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system",
+   "issue_date": "2026-12-22",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Earendil announced Pi Roam, which lets multiple users build, share, and run agents on the Pi harness, alongside a $25 million seed round led by USV, Accel, and Balderton. Co-founder Armin Ronacher describes Pi Roam as an agentic operating system that can reprogram itself into one-off tools, such as a shared glyph editor or a live game boost, with separate roles and permissions inside the space. Pi Durable is already being downloaded 2.4 million times a week. The company sells paid inference and services through Radius while keeping the software open source.</div>",
+   "title": "Earendil releases Pi Roam, an open source agentic operating system (6 minute read)",
+   "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten",
+   "issue_date": "2026-12-22",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Chinese developers are tuning models around the limits of domestic chips as US export curbs tighten.</div>",
+   "title": "Chinese AI developers tailor models to domestic chips as US curbs tighten (1 minute read)",
+   "url": "https://www.scmp.com/tech/tech-war/article/3378811/chinese-ai-developers-tailor-models-domestic-chips-us-curbs-tighten"
+  },
+  {
+   "edition": "ai",
+   "id": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together",
+   "issue_date": "2026-12-22",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Meta launched Muse Network, which lets people's Muse agents work together to compare calendars, plan trips, and handle follow-ups.</div>",
+   "title": "Meta's Muse Network (3 minute read)",
+   "url": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://antigravity.google/blog/antigravity-mobile",
+   "issue_date": "2026-12-22",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Google Antigravity now enables developers to build locally or remotely, watch live progress, and guide agents in real time on mobile devices.</div>",
+   "title": "Introducing Google Antigravity on Android and iOS (2 minute read)",
+   "url": "https://antigravity.google/blog/antigravity-mobile/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://arxiv.org/abs/2612.32598",
+   "issue_date": "2026-12-22",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Surge-RSI is a benchmark where AI agents are given 12 hours and a metered $10,000 to post-train a released production model, Inkling 2 Small, for one of four professional-work benchmarks, with the balance also paying for a teacher and grader model.</div>",
+   "title": "Surge-RSI: Benchmarking Frontier Models as Post-Training Researchers (2 minute read)",
+   "url": "https://arxiv.org/abs/2612.32598"
+  },
+  {
+   "edition": "ai",
+   "id": "https://cimeister.github.io/blog/in-scaling-we-trust",
+   "issue_date": "2026-12-22",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The machine learning community has made remarkable progress through scaling, relying on simple functions to inform its most consequential decisions, but it is still stumbling over some of the most basic problems in statistical modeling when trying to use them.</div>",
+   "title": "In Scaling We Trust? (140 minute read)",
+   "url": "https://cimeister.github.io/blog/in-scaling-we-trust/"
   }
  ]
 }

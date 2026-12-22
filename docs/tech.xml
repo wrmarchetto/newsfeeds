@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-21T11:00:00+00:00</updated>
+  <updated>2026-12-22T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together</id>
+    <title>Meta launches Muse Network, letting users' personal AI agents work together (2 minute read)</title>
+    <updated>2026-12-22T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Muse Network allows agents to interact with agents owned by trusted people to accomplish tasks. It can coordinate with other people's agents to coordinate plans and share information. Meta has implemented measures to maintain user control and protection. Muse Network is now available in the Muse app and will be rolling out to WhatsApp soon.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together/"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-22T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution</id>
+    <title>Anthropic launches Claude Opus 5.6 and Sonnet 5.6 at flat API prices, debuts Claude 3D Builds and new multi-agent Constitution (20 minute read)</title>
+    <updated>2026-12-22T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic has launched Claude Opus 5.6 and Claude Sonnet 5.6, keeping prices flat while improving benchmark performance across agentic coding, legal analysis, healthcare, and robotics. The AI lab has also debuted Claude 3D Builds, a tool that turns prompts and sketches into physics-tested, real-world 3D-printable designs, in beta. Usage limits will be doubled across paid tiers during the holidays. The company has rolled out stricter safeguards and updated version 2 of Claude's constitution, explicitly rewriting alignment rules for autonomous multi-agent swarms.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://venturebeat.com/technology/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-at-flat-api-prices-debuts-claude-3d-builds-and-new-multi-agent-constitution"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-22T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16</id>
+    <title>SpaceX recovers Super Heavy booster in its second Starship double catch attempt (3 minute read)</title>
+    <updated>2026-12-22T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SpaceX successfully caught the Super Heavy booster used to launch Starship for its 16th test flight. The vehicle flew back to the launch tower after it separated from the upper stage, and the launch tower's chopstick arms captured the booster as it hovered mid-air just a few minutes after liftoff. SpaceX will attempt a recovery of the Starship vehicle as well. A video of the booster being captured is available in the article.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.engadget.com/2353604/spacex-recovers-super-heavy-booster-flight-16/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-22T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.newcomer.co/p/drug-discovery-startups-aim-to-show</id>
+    <title>Drug Discovery Startups Aim to Show How AI Can Save Lives. Expectations &amp; Valuations Are Sky-High (7 minute read)</title>
+    <updated>2026-12-22T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI for drug discovery promises to cut the time and costs associated with bringing new therapies to market. Investors are optimistic, with several startups raising hundreds of millions at valuations in the billions before running trials or proving the efficacy of their models. AI biotechs believe that they can eliminate years of very costly wet-lab research through automation and create new drugs by the boatload. VCs and founders insist that these tools are delivering results behind the veil of corporate secrecy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.newcomer.co/p/drug-discovery-startups-aim-to-show"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-22T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/githubnext/pdd-kit</id>
+    <title>PDD Kit (GitHub Repo)</title>
+    <updated>2026-12-22T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Proof-Driven Development Kit (PDD Kit) makes formal verification practical for software engineers. It gives coding agents the skills and tools to specify, prove, and ship verified software. Agents help developers describe what their code should do and turns that description into logical rules, then it writes proofs that the code satisfies these rules and runs a verifier to check them. It also adds these checks to CI, so the code keeps following the rules as it changes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/githubnext/pdd-kit"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-22T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://news.ycombinator.com/item?id=50993690&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Ask HN: So, where is all the improvement? (Hacker News Thread)</title>
+    <updated>2026-12-22T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI has changed the way companies work, but nothing seems to have changed. There aren't any big tech company products that have been significantly improved in the last year. This may be because there's still a lot that hasn't been released, or maybe legacy compatibility is slowing everything down. One thing that's definitely changed is people's ability to create their own tools that they would have otherwise paid for.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://news.ycombinator.com/item?id=50993690&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-22T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://borischerny.com/ai/2026/12/21/software-singularity.html</id>
+    <title>We are entering the software singularity (11 minute read)</title>
+    <updated>2026-12-22T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;We are getting to the point where software is becoming faster to build than to plan. A small team can now do an order of magnitude more work, faster, and tackle harder problems that were inaccessible in the past for small teams without the right education or experience. This only requires machines that can turn ideas into working software faster than humans can decide what comes next, not machines smarter than humans. It is the first evidence of a general singularity in the making.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://borischerny.com/ai/2026/12/21/software-singularity.html"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-22T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.startingfromnix.com/p/what-living-in-san-francisco-feels?amp%3Butm_medium=web&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>San Francisco and the AI gold rush: what it feels like living here (14 minute read)</title>
+    <updated>2026-12-22T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;San Francisco is a city rife with internal contradictions. It has always been a place to incubate dreams, and this year, it has been feeling weirder, more hyperbolic, and more excessive than ever before. It certainly feels like a gold rush has hit the city. This post shares some observations on what it's like to be in San Francisco right now.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.startingfromnix.com/p/what-living-in-san-francisco-feels?amp%3Butm_medium=web&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-22T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists</id>
+    <title>Specialist Models in the Age of Generalists (8 minute read)</title>
+    <updated>2026-12-22T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Specialist models are faster, cheaper, and they cover any output gaps that leading models may have.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.tanayj.com/p/specialist-models-in-the-age-of-generalists"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://tomtunguz.com/security-saves-saas</id>
+    <title>Security Saves SaaS? (4 minute read)</title>
+    <updated>2026-12-22T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Packaged AI SaaS secures a codebase once and spreads the big across thousands of customers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://tomtunguz.com/security-saves-saas"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>AI Giants Are Rushing to Recruit Energy Experts to Meet Massive Power Needs (5 minute read)</title>
+    <updated>2026-12-22T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia, Oracle, Anthropic, OpenAI, Alphabet, Amazon, and Microsoft have all posted job openings for energy traders, contract negotiators, and engineers in recent weeks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-21/amazon-nvidia-among-tech-firms-competing-to-hire-energy-experts-for-ai-boom?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5NzkxODgzNywiZXhwIjoxNzk4NTIzNjM3LCJhcnRpY2xlSWQiOiJUUUU3WURLR1pBSjEwMCIsImJjb25uZWN0SWQiOiJBOEExRDhFQTI5OTc0OTRGQTQ1QUE2REJBMjAwNTM3MSJ9.sZ5beMJs_WCp7wkLPZZomUD6kbbFtz0fMLUVm95P-Nc&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Google's AI-Powered Answers Are Squeezing Its Cash-Cow Ad Business (7 minute read)</title>
+    <updated>2026-12-22T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google says the number of search queries it receives is growing at the fastest rate it has seen in five years, but an increasing share of users aren't clicking on the ads that appear in search results.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/ai/googles-ai-powered-answers-are-squeezing-its-cash-cow-ad-business-45cd1bc1?st=e3AemU&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep</id>
+    <title>Machines I Built in My Sleep (16 minute read)</title>
+    <updated>2026-12-22T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This post showcases projects completed with Claude Opus 5.6, GPT-6.3 Astra, and Gemini 4 Carbon.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html</id>
+    <title>Nvidia CEO Jensen Huang vows to work ‘tirelessly' to regain trust. Here's his holiday letter to employees (5 minute read)</title>
+    <updated>2026-12-22T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia shares are down more than 40% since reaching a record in October.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-22"&gt;TLDR · 2026-12-22 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.cnbc.com/2026/12/21/nvidia-jensen-huang-holiday-letter-employees-trust.html"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-22T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://tej.as/blog/who-controls-ai</id>
     <title>Who Controls AI? (21 minute read)</title>
