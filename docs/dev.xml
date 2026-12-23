@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/dev.xml</id>
   <title>TLDR Dev</title>
-  <updated>2026-12-22T11:00:00+00:00</updated>
+  <updated>2026-12-23T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.gradiated.com/library/train-your-own-decision-model</id>
+    <title>You probably want to train your own decision model (7 minute read)</title>
+    <updated>2026-12-23T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Decision models now account for 21% of OpenRouter requests by skipping token decoding and reading normalized probabilities over choice letters right after prefill. PostHog's Gradiated team trained linden-1 from a Gemma 4 31B base to outperform Jev in one day. Adding a small trainable head on a frozen base lets teams train specialized classifiers with 500 or more labeled examples.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.gradiated.com/library/train-your-own-decision-model/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-23T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://lovable.dev/blog/every-preview-runs-on-oj</id>
+    <title>Every Lovable preview now runs on OJ (9 minute read)</title>
+    <updated>2026-12-23T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Lovable finished migrating every app preview from Vite to OJ, its open-source Rust-native dev server, which now builds Lovable itself. OJ embeds V8 and the Deno runtime in one binary, cutting a running app from six processes to two. During rollout, the team tracked how often its coding agent's vent tool flagged dev-server friction.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://lovable.dev/blog/every-preview-runs-on-oj"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-23T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby</id>
+    <title>Ruby 4.1 Is the Most Memory Efficient Version of Ruby (8 minute read)</title>
+    <updated>2026-12-23T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Shopify's Ruby team reports that Ruby 4.1.0-preview2 uses 96MB on railsbench, saving 18.4MB over Ruby 4.0 and setting a memory record back to Ruby 1.8. The gains come from 12 finer GC slot sizes, smaller instruction sequences, and dynamic array-table hash sizing. Fixing forever-incrementing JIT counters also lets 96% of instruction sequences share copy-on-write memory across workers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://railsatscale.com/2026-12-19-ruby-4-1-is-the-most-memory-efficient-version-of-ruby/"/>
+    <category term="TLDR Dev"/>
+    <category term="Articles &amp; Tutorials"/>
+    <published>2026-12-23T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://davidgu.dev/prodbench</id>
+    <title>I Audited 36 Apps Across 6 AI Coding Platforms. Which Held Up? (17 minute read)</title>
+    <updated>2026-12-23T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An audit of 36 full-stack apps across Claude Code, Codex CLI, Cursor CLI, Lovable, Replit, and Base44 found zero one-shot apps safe to host. Even after each platform's built-in security check and a fix prompt, only 1 of 36 passed. Claude Code and Codex shipped roughly half as many bugs as the other four platforms, with almost no critical flaws.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://davidgu.dev/prodbench/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-23T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://rakyll.org/factory</id>
+    <title>An agent-run software company (12 minute read)</title>
+    <updated>2026-12-23T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Jaana Dogan simulated a nine-agent software company where technical lead agents could propose, build, and review projects alongside assigned product work. Across 44 releases, the agents shipped 29 developer tools but only 15 products, nearly twice as many internal tools as user-facing apps. Technical leads initiated 93.2% of all releases, often building tooling for friction they hit themselves.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://rakyll.org/factory/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-23T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers</id>
+    <title>My challenge to everyone making TLA+ model checkers (6 minute read)</title>
+    <updated>2026-12-23T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The number of TLA+ model checkers jumped from two to 22 in 2026 as coding agents hill-climbed on speed by differential testing against TLC. Faster clones are less exciting because they still cannot verify features TLC lacks. Builders should tackle unsupported capabilities like hidden-variable refinement, real numbers, real-time specs, and broader temporal equations.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://buttondown.com/hillelwayne/archive/my-challenge-to-everyone-making-tla-model-checkers/"/>
+    <category term="TLDR Dev"/>
+    <category term="Opinions &amp; Advice"/>
+    <published>2026-12-23T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openrouter.ai/blog/announcements/verified-zdr</id>
+    <title>Introducing Verified ZDR on OpenRouter (4 minute read)</title>
+    <updated>2026-12-23T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenRouter launched Verified ZDR, a free zero-data-retention tier taking effect December 24 for providers passing a quarterly independent source-code audit or Stripe's vendor security assessment. Modal is the first independently audited provider, while Google Vertex, Amazon Bedrock, and OpenAI qualify through Stripe's assessment. OpenRouter also now sends scheduled canary probes across all 1,436 endpoints on 88 providers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openrouter.ai/blog/announcements/verified-zdr/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-23T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://aurorasilicon.org/</id>
+    <title>Aurora Silicon (Website)</title>
+    <updated>2026-12-23T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Aurora Silicon released its beta, bringing open-source Linux support to Apple Silicon Macs from M1 through M6 and the A18 Pro MacBook Neo. The installer supports Omarchy alongside Fedora, Arch Linux ARM, Debian, NixOS, and Ubuntu with working display, GPU, Vulkan 1.4, Touch ID, audio, camera, and Wi-Fi. The project is also developing native Windows drivers for Apple Silicon.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://aurorasilicon.org/"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-23T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client</id>
+    <title>Introducing @platformatic/fast-s3 (9 minute read)</title>
+    <updated>2026-12-23T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Platformatic released @platformatic/fast-s3, an undici-based S3 client for Node.js 22.19+ supporting all 115 operations from @aws-sdk/client-s3 with matching parameters and results. For small objects, it runs 6 to 8 times faster than the official AWS SDK and uses 5 to 8 times less CPU. At 1,000 requests per second, client CPU drops from 13% of a core to under 2.5%.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.platformatic.dev/platformatic-fast-s3-nodejs-client"/>
+    <category term="TLDR Dev"/>
+    <category term="Launches &amp; Tools"/>
+    <published>2026-12-23T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web</id>
+    <title>Victory! New York Governor Vetoes Threat to the Open Web (3 minute read)</title>
+    <updated>2026-12-23T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;New York Governor Kathy Hochul vetoed the Stealth Crawler Protection Act, which would have barred automated tools from gathering public web data without disclosing operator identity and purpose. EFF and 17 civil rights groups warned the bill swept far beyond AI scraping. Allowing publishers to block anonymous crawlers would have chilled independent journalism, security research, and lawful public-interest archiving.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.eff.org/deeplinks/2026/12/victory-ny-gov-hochul-vetoes-threat-open-web"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks</id>
+    <title>Lessons from the front lines: Defending against AI-powered cyber attacks (12 minute read)</title>
+    <updated>2026-12-23T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Cloudflare reports a 3,000% jump in incident response calls since December 1 as attackers point agentic frameworks at non-production sites, APIs, and stolen tokens. To counter adaptive attacks, Cloudflare launched an Autonomous WAF in closed beta analyzing zone traffic every 10 minutes against its baseline. It also open-sourced a security-audit skill and moved its post-quantum target from 2029 to 2027.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</id>
+    <title>How we got Gemini back to the frontier (5 minute read)</title>
+    <updated>2026-12-23T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google DeepMind VP Melvin Johnson explains how the team rebuilt Gemini's coding data, post-training recipe, and evals after agentic coding gaps. More than 100,000 Google engineers now run agent-first workflows feeding daily blind-test failures into training tasks. Compared to Gemini Carbon, Gemini Neon cut under-service by 43% and overreach by 13%, while Gemini Helium uses over 40% fewer output tokens.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"/>
+    <category term="TLDR Dev"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/openhackai/OpenHack</id>
+    <title>OpenHack (GitHub Repo)</title>
+    <updated>2026-12-23T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;An open-source TypeScript pentest harness for running automated security tests against web apps and APIs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/openhackai/OpenHack"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/Jakubantalik/transitions.dev</id>
+    <title>transitions.dev (GitHub Repo)</title>
+    <updated>2026-12-23T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A UI motion agent and library of 43+ crafted frontend transitions packaged as a skill for coding workflows.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/Jakubantalik/transitions.dev"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/NVIDIA/NOCA</id>
+    <title>NOCA (GitHub Repo)</title>
+    <updated>2026-12-23T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;NVIDIA Open Computer Agent is a Python computer-use agent and CLI for running desktop, browser, and terminal workflows on isolated target machines.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/NVIDIA/NOCA"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/kalil0321/reverse-api-engineer</id>
+    <title>reverse-api-engineer (GitHub Repo)</title>
+    <updated>2026-12-23T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A tool that reverse engineers any website into a typed API client for use with Claude Code, Codex, Cursor, and OpenCode.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-23"&gt;TLDR Dev · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/kalil0321/reverse-api-engineer"/>
+    <category term="TLDR Dev"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone</id>
     <title>Working on Servo and improving the web platform for everyone (5 minute read)</title>
@@ -1549,175 +1709,5 @@
     <category term="TLDR Dev"/>
     <category term="Quick Links"/>
     <published>2026-12-09T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://tabishapps.com/blog/lazy-loading-images-test</id>
-    <title>Lazy loading images tested: loading=lazy saved 44% of data, a script saved 78% (8 minute read)</title>
-    <updated>2026-12-08T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The author loaded one 24-photo gallery five ways in Chrome. Native loading="lazy" cut first-load image data by 44%, but without width and height it saved nothing and caused a 0.31 layout shift. A small script that loads images 200 px early cut data by 78% and made LCP 2.3 times faster on slow 4G.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://tabishapps.com/blog/lazy-loading-images-test"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-12-08T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments</id>
-    <title>What if your SVG could take arguments? (8 minute read)</title>
-    <updated>2026-12-08T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;An SVG used in an img tag or a CSS background-image can't be styled from the page. Link parameters change that by passing CSS environment variables into the external SVG. Support is early, with Firefox Nightly ahead and WebKit and Chromium still working on it.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-12-08T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css</id>
-    <title>You can delete that transitionend listener with CSS (4 minute read)</title>
-    <updated>2026-12-08T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Animating a dialog closed usually takes a transitionend listener, plus a cancel listener because Escape skips it. This post replaces that with CSS: @starting-style for the entry animation, and display and overlay transitions with allow-discrete for the exit. Entry animations work in all current browsers, but the full fade-out only works in Chrome and Edge.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Articles &amp;amp; Tutorials&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://allthingssmitty.com/2026/12/07/you-can-delete-that-transitionend-listener-with-css"/>
-    <category term="TLDR Dev"/>
-    <category term="Articles &amp; Tutorials"/>
-    <published>2026-12-08T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html</id>
-    <title>In Defence of Lockfiles (5 minute read)</title>
-    <updated>2026-12-08T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Andrew Nesbitt agrees that upgrading dependencies regularly is a good idea, but he defends lockfiles as one of the best features package managers have. He says they give you identical installs across servers and CI jobs, safe rollbacks, hotfixes, and a record of every version change. His main point is that he wants to decide when his dependencies change.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://nesbitt.io/2026/12/07/in-defence-of-lockfiles.html"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-12-08T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://seangoedecke.com/relentless-positivity-in-big-tech-companies</id>
-    <title>Relentless positivity in big tech companies (6 minute read)</title>
-    <updated>2026-12-08T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The relentless positivity in big tech is a cultural norm, a political tactic, and a survival strategy. Staying positive gives opponents in a political fight nothing to latch onto and looks calm to senior leaders. It doesn't mean giving in, since a positive "no" lets you concede less ground.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://seangoedecke.com/relentless-positivity-in-big-tech-companies/"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-12-08T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://varoa.net/2026/12/07/are-your-tests-slop.html</id>
-    <title>Are your tests slop? (6 minute read)</title>
-    <updated>2026-12-08T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Coding agents can push code coverage to 90-95%, but coverage doesn't show whether a test would catch a bug. This team used mutation testing, which injects small code changes and checks whether the tests fail. Agents cut the surviving mutants from 566 to 110, but the extra Go tests took 11,938 lines.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Opinions &amp;amp; Advice&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://varoa.net/2026/12/07/are-your-tests-slop.html"/>
-    <category term="TLDR Dev"/>
-    <category term="Opinions &amp; Advice"/>
-    <published>2026-12-08T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</id>
-    <title>Copilot Fusion: #1 among coding agents, at one-third the cost (8 minute read)</title>
-    <updated>2026-12-08T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;GitHub Copilot Fusion is now generally available on all Copilot plans. For every turn of a coding task, it decides which models to use, how they work together, and how hard each one thinks. GitHub says Fusion Max ranks first on the Artificial Analysis Coding Agent Index at about a third of the cost of Claude Code with Claude Opus 5.5.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-12-08T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client</id>
-    <title>Stream a Vercel Sandbox desktop to your browser or chat client (3 minute read)</title>
-    <updated>2026-12-08T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Vercel Labs released screen-relay, an open-source tool that streams the desktop of a Vercel Sandbox to your browser or chat client. You can control the remote desktop yourself, watch an agent control it, or work alongside the agent in the sandbox.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Launches &amp;amp; Tools&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://vercel.com/changelog/stream-a-vercel-sandbox-desktop-to-your-browser-or-chat-client"/>
-    <category term="TLDR Dev"/>
-    <category term="Launches &amp; Tools"/>
-    <published>2026-12-08T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.report-uri.com/attackers-arent-removing-your-csp-theyre-editing-it</id>
-    <title>Attackers Aren't Removing Your CSP, They're Editing It (7 minute read)</title>
-    <updated>2026-12-08T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A Magecart card-skimmer kit on Magento stores leaves the Content Security Policy in place and adds its own hosts to it. Report URI found 62 infected stores where the attacker had modified the CSP. It advises keeping a known-good copy of your CSP and alerting when a host or directive is added.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.report-uri.com/attackers-arent-removing-your-csp-theyre-editing-it"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-08T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives</id>
-    <title>GitHub needs collective moderation primitives (6 minute read)</title>
-    <updated>2026-12-08T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;GitHub has a spam problem driven by LLM-mediated pull requests. A ban only covers one account or organization, so a banned spammer can open spam PRs on other organizations he belongs to. GitHub should provide ways for maintainers to share moderation decisions and apply them across repositories at once.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-08T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://fig.blue/posts/they-are-vibecoding-in-the-field</id>
-    <title>They are vibecoding in the field (2 minute read)</title>
-    <updated>2026-12-08T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;At the Reef Futures conference, the author found reef conservationists using AI agents to build their own software, like coral health tagging systems. Many have no coding experience and little support. He expects this to spread, and says engineers should go to their users before those users build something good enough themselves.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://fig.blue/posts/they-are-vibecoding-in-the-field/"/>
-    <category term="TLDR Dev"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-08T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/bikeshaving/termdom</id>
-    <title>termdom (GitHub Repo)</title>
-    <updated>2026-12-08T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;TermDOM renders a real DOM with CSS, including flexbox, grid, and tables, in the terminal using ANSI escape sequences, so you can build terminal apps with plain HTML and CSS.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/bikeshaving/termdom"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://heydonworks.com/article/the-command-element</id>
-    <title>The command element (4 minute read)</title>
-    <updated>2026-12-08T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Functional menus shouldn't copy desktop application menus, and a labeled list of buttons is better than the ARIA role="menu" pattern or the obsolete command element.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://heydonworks.com/article/the-command-element"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/wakujs/waku/releases/tag/v1.0.0-rc.6</id>
-    <title>Waku v1.0.0-rc.6 (1 minute read)</title>
-    <updated>2026-12-08T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This Waku release candidate improves security, routing, and stability ahead of v1.0, and includes breaking removals of rerenderRoute, notFound, redirect, and the build-ID mismatch callbacks.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/wakujs/waku/releases/tag/v1.0.0-rc.6"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/pithings/unkernel</id>
-    <title>unkernel (GitHub Repo)</title>
-    <updated>2026-12-08T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A real Linux kernel compiled to WebAssembly that boots to a shell in under a second, now on Linux 7.3.8 with faster multi-CPU boot in the v0.3.0 release from December 7.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/pithings/unkernel"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/antithesishq/bombadil</id>
-    <title>Bombadil (GitHub Repo)</title>
-    <updated>2026-12-08T10:59:45+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Antithesis' open-source property-based testing tool drives Chrome through random clicks, typing, and navigation, and a write-up shows its default checks finding a bug in 32 seconds.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/antithesishq/bombadil"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:45+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.materia-ui.com/</id>
-    <title>Materia-UI: A Final Fantasy VII UI component library (1 minute read)</title>
-    <updated>2026-12-08T10:59:44+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A React 19 component library that recreates the 1997 PlayStation Final Fantasy VII UI, with 45 shadcn-style components, 6 classic window themes, and bundled Web Audio menu sound effects.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/dev/2026-12-08"&gt;TLDR Dev · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.materia-ui.com/"/>
-    <category term="TLDR Dev"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:44+00:00</published>
   </entry>
 </feed>

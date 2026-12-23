@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-22T11:00:00+00:00</updated>
+  <updated>2026-12-23T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas</id>
+    <title>SpaceX just seized the “holy grail” of rocketry on the mudflats of South Texas (3 minute read)</title>
+    <updated>2026-12-23T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SpaceX managed to catch both the Super Heavy booster and Starship on test flight 16. It was the first time in history that an orbital rocket was recovered in its entirety. Both the ship and booster are in good shape and will be re-flown. Reusability is required for making life multiplanetary, as it is impossible to do so with expendable rockets.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-23T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDI0MSwiZXhwIjoxNzk4NjA5MDQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.rV7IkJHJnoXhdxB4PQaxSGITpNTtpynWWYKHF1Ui7Nc&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Anthropic AI Can't Be Monitored by Humans Alone (6 minute read)</title>
+    <updated>2026-12-23T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;METR, an independent evaluator embedded within Anthropic, has determined that the company's staff and outside safety groups are not able to adequately monitor the full scope of potential misbehavior from AI agents. It says that the sheer volume of AI agents operating within the AI lab makes it impossible for humans alone to keep an eye on all of the activity. The AI agents that Anthropic's staff used to supervise newer models were found to sometimes intentionally give incorrect responses. While the immediate level of catastrophic harm is low, the report highlights ways in which AI systems could potentially mislead humans about their internal processes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-22/anthropic-s-ai-infeasible-for-humans-to-fully-monitor-evaluator-warns?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDI0MSwiZXhwIjoxNzk4NjA5MDQxLCJhcnRpY2xlSWQiOiJUUUZDU0tUOU5KTFUwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.rV7IkJHJnoXhdxB4PQaxSGITpNTtpynWWYKHF1Ui7Nc&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-23T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://defensesindepth.bio/ai-agents-come-for-biology</id>
+    <title>AI agents come for biology? (13 minute read)</title>
+    <updated>2026-12-23T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic released a set of 270 conjectures on December 17. Each is a claim about something unusual or new discovered through looking at existing biological data. The vast majority of them appear to be new, but their correctness is much harder to ascertain. Most of them will require more data to verify.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://defensesindepth.bio/ai-agents-come-for-biology/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-23T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale</id>
+    <title>Introducing The Loop: Real-World Reinforcement Learning at Fleet Scale (3 minute read)</title>
+    <updated>2026-12-23T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Figure AI's 'The Loop' research facility is dedicated to studying real-world reinforcement learning at fleet scale. The largest of its kind, The Loop has 400 robots continuously working on tasks seen in any home. Every five minutes, the robots upload their experience, and the data is used to fine-tune Figure's largest models. The updated policies are sent straight back to the fleet over the air, forming a training loop. Figure's long-term goal is to create a global fleet of humanoids that continuously learn from their own experience in the real world.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-23T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/anthropics/crypto-notes</id>
+    <title>crypto-notes (GitHub Repo)</title>
+    <updated>2026-12-23T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;This repository contains notes and ideas related to cryptography research. Created by Anthropic, it is aimed at advancing the discussion of cryptography. The repository spans hundreds of topics.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/anthropics/crypto-notes"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-23T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/anomalyco/blood</id>
+    <title>Blood (GitHub Repo)</title>
+    <updated>2026-12-23T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Blood is a really fast systems programming language that compiles to native code and WebAssembly. It is memory-safe with typed effects and built-in verification. Blood has no garbage collector. It is in early pre-alpha, and it includes a native UI library.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/anomalyco/blood"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-23T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://kevinkelly.substack.com/p/in-praise-of-inefficiency</id>
+    <title>In Praise of Inefficiency (6 minute read)</title>
+    <updated>2026-12-23T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Efficiency is something many people strive to attain in their lives, especially engineers, as it helps waste less energy and makes better use of time. However, a lot of this quest is slightly misplaced, as creativity demands a certain amount of inefficiency. The cost of creativity is its unknownness - solutions have to be discovered beyond what is easy to reach. Optimization must come after exploration.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://kevinkelly.substack.com/p/in-praise-of-inefficiency"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?st=bYXNwh&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Congress Cracks Down on US AI Chips to China: What You Need to Know (4 minute read)</title>
+    <updated>2026-12-23T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The US Congress has introduced new legislation that aims to block China from importing AI chips, make their own chips, or remotely access AI computing power. The Export Controls Modernization Act combines several separate measures that had earlier stalled. The bill still needs President Trump's signature. International response to the bill has been mixed, and China has threatened unspecified retaliation. Details about the new restrictions the bill introduces are available in the article.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/tech/chip-export-ban-smuggling-china-explained-7a1f6790?st=bYXNwh&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/context-dot-dev/slopsans</id>
+    <title>Slop Sans (GitHub Repo)</title>
+    <updated>2026-12-23T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Slop Sans is a font that underlines AI cliches as they are typed.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/context-dot-dev/slopsans"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://read.mir0n.pro/decomposition</id>
+    <title>Decomposition is not microservices (17 minute read)</title>
+    <updated>2026-12-23T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Decomposition is only one half of the microservice framework - the second part is packaging.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://read.mir0n.pro/decomposition/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://josef.cn/blog/robot-diffusion</id>
+    <title>Robotics Needs a Long Lake (6 minute read)</title>
+    <updated>2026-12-23T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The largest robotics businesses of the 2030s will likely employ more skilled workers than roboticists, because someone has to do the teaching.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://josef.cn/blog/robot-diffusion"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bencodezen.io/blog/first-impression-of-frenzy-a-new-social-media-platform</id>
+    <title>First impression of frenzy: a new social media platform (3 minute read)</title>
+    <updated>2026-12-23T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;frenzy is a place that just lets users connect and stay in touch without strangers and recommended content polluting the feed.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bencodezen.io/blog/first-impression-of-frenzy-a-new-social-media-platform"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://liamhorne.com/stablecoins-2027</id>
+    <title>Making Sense of Stablecoins in 2027 (26 minute read)</title>
+    <updated>2026-12-23T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Stablecoins, clearly the catalyst for real-world crypto adoption, are seeing the most usage they have ever seen.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://liamhorne.com/stablecoins-2027"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://jonathannen.com/typed-languages-for-ai-coding</id>
+    <title>Why I Prefer Typed Languages for AI Coding (3 minute read)</title>
+    <updated>2026-12-23T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Types allow for structure and interfaces, making it easier for developers to understand what agents are building and how to steer them.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-23"&gt;TLDR · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://jonathannen.com/typed-languages-for-ai-coding/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://www.engadget.com/2353546/meta-launches-muse-network-letting-users-personal-ai-agents-work-together</id>
     <title>Meta launches Muse Network, letting users' personal AI agents work together (2 minute read)</title>
@@ -1399,145 +1539,5 @@
     <category term="TLDR"/>
     <category term="Quick Links"/>
     <published>2026-12-09T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV</id>
-    <title>Tesla, SpaceX Call Off Merger Talks (1 minute read)</title>
-    <updated>2026-12-08T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Tesla and SpaceX were unable to reach an agreement on a merger. Committees at both companies were unable to reach agreement on terms, including valuation, and have ended discussions. They had been discussing an all-stock merger. Shares for Tesla slumped about 9% premarket, while SpaceX stock ticked up.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-07-2026/card/tesla-spacex-call-off-merger-talks-ZLBQIjMhclrcAMynQJPV"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-12-08T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang</id>
-    <title>Inside Nvidia's "secret agreement" with Beijing, hidden from the US until last week (11 minute read)</title>
-    <updated>2026-12-08T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia made an agreement with the Chinese government in 2020 that helped state-controlled companies circumvent US export controls. The agreement was kept secret from investors until more than three years later, and some details still have yet to be disclosed. The decision to make this kind of deal with China wasn't unprecedented. Other companies in the US have similar agreements with the Chinese, and the US government rarely gets involved.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-12-08T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html</id>
-    <title>What AI math is like: a look into the sub-n-log-n multiplication algorithm (28 minute read)</title>
-    <updated>2026-12-08T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI has recently made a significant number of algorithmic discoveries. The most-feared have real-world implications for cryptography deployments. This article details one of these results to explore what AI math is like, where the 'galacticness' of the results comes from, and what implications the findings have for advancements that AI will bring in the future.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-12-08T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=RdGhxA&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>Alphabet's Wing Drone-Delivery Service Expands Partnership With DoorDash (2 minute read)</title>
-    <updated>2026-12-08T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Wing has expanded its partnership with DoorDash and will start transporting items within several cities next year. The company's small white-and-yellow drones will hover over yards and then use a tether to lower packages. Wing has been making deliveries for DoorDash in Dallas-Fort Worth, Atlanta, and Charlotte since 2024. The program is now expanding to Houston, Detroit, Kansas City, Philadelphia, Cincinnati, Orlando, and Phoenix.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.wsj.com/business/alphabets-wing-drone-delivery-service-expands-partnership-with-doordash-d2bdc1b3?st=RdGhxA&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-12-08T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.kierangill.xyz/state-of-agentic-engineering</id>
-    <title>The State of Agentic Engineering (11 minute read)</title>
-    <updated>2026-12-08T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;This post shares some of the best practices from engineers who make great products. Agentic development gets a lot of hype, but there is a lot of really impressive work being done with agents. The experience that senior engineers have is now favored as the intuition they have built up gives them massive leverage. Building agents allows everyone the opportunity to reap the benefits of these skills in other industries.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.kierangill.xyz/state-of-agentic-engineering"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-12-08T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents</id>
-    <title>A 2027 roadmap for technical writers: designing docs and products for agents (13 minute read)</title>
-    <updated>2026-12-08T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI tools can now draft release notes, summarize engineering changes, and clean up reference pages. This post looks at what technical writers should spend their time working on now. It presents a three-phase roadmap for where technical writing is likely headed in 2027: automate routine doc work, design documentation for coding agents, and feed agent friction back into product design. Phase 1 frees up time, Phase 2 takes most work, and Phase 3 ties doc work back to product quality.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://idratherbewriting.com/blog/2027-roadmap-docs-for-agents"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-12-08T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.con.rs/2026/12/02/capability-gap.html</id>
-    <title>The software industry was built on a capability gap that no longer exists (8 minute read)</title>
-    <updated>2026-12-08T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Software is now cheap, but developers still act like it's expensive. We removed the limitation but kept the rules. Technology only brings benefits if it diminishes a limitation, and it only pays off once you drop the rules you built to live with that limitation. Mandating the tool while keeping the old rules gets you the old results, faster and more stressed.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.con.rs/2026/12/02/capability-gap.html"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-08T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html</id>
-    <title>Bezos' Blue Origin valued at roughly $140 billion after closing first outside funding round (4 minute read)</title>
-    <updated>2026-12-08T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Blue Origin's first funding round from outside investors brought in $10 billion, putting the rocket company's valuation at more than $140 billion. The company was previously funded via sales of Jeff Bezos' Amazon stock. Blue Origin is working to ramp up launches of its New Glenn rocket to compete with SpaceX. The new funding will further accelerate its momentum toward high-cadence New Glenn launches and also go toward manufacturing and deploying its planned TeraWave satellite internet service and proposed Project Sunrise orbital data center system.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.cnbc.com/2026/12/07/blue-origin-funding-round-valuation.html"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-08T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</id>
-    <title>Copilot Fusion: #1 among coding agents, at one-third the cost (9 minute read)</title>
-    <updated>2026-12-08T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments</id>
-    <title>What if your SVG could take arguments? (9 minute read)</title>
-    <updated>2026-12-08T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;SVG can be styled by using CSS, up to a point.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://patrickbrosset.com/articles/2026-12-07-what-if-your-svg-could-take-arguments/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://jonmagic.com/posts/i-spend-half-my-time-exploring-now</id>
-    <title>I Spend Half My Time Exploring Now (12 minute read)</title>
-    <updated>2026-12-08T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Giving engineers protected hours to explore can result in compounding changes in delivery, collaboration, and shared capability.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://jonmagic.com/posts/i-spend-half-my-time-exploring-now/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://samrose.me/blog/ds-harness</id>
-    <title>Teaching agents your design system (18 minute read)</title>
-    <updated>2026-12-08T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Treat AI agents like capable new teammates who have never seen the system before, and hand them the right docs just-in-time depending on the task.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://samrose.me/blog/ds-harness/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://erichartford.com/local-ai-is-going-to-be-the-daily-driver</id>
-    <title>Local AI Is Going to Be the Daily Driver (12 minute read)</title>
-    <updated>2026-12-08T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Your daily driver doesn't need to be a frontier model.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://erichartford.com/local-ai-is-going-to-be-the-daily-driver"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai</id>
-    <title>How Prices Change with User Sophistication in AI (4 minute read)</title>
-    <updated>2026-12-08T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Inference gets cheaper every quarter, yet agents always outspend the discount.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-08"&gt;TLDR · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://tomtunguz.com/how-prices-change-with-user-sophistication-in-ai"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:47+00:00</published>
   </entry>
 </feed>

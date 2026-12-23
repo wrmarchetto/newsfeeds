@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-12-22T11:00:00+00:00</updated>
+  <updated>2026-12-23T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,166 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://metr.org/blog/2026-12-22-anthropic-control-assessment</id>
+    <title>Independent Assessment of Anthropic's Agent Control and Monitoring Systems (4 hour read)</title>
+    <updated>2026-12-23T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic embedded two METR researchers between October 8 and December 11 to assess whether internal agents could get away with serious harm without being stopped by security and oversight measures. The researchers had access to a wide variety of internal data and the ability to inject attack trajectories into Anthropic's production end-to-end monitoring pipeline. On completion of the assessment, they believe that, if motivated to do so, Anthropic's internal agents (as of November) could plausibly seriously undermine internal agent oversight and future model development without getting caught. Such sabotage could meaningfully increase future catastrophic risks from model development.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://metr.org/blog/2026-12-22-anthropic-control-assessment/"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-23T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDg1NiwiZXhwIjoxNzk4NjA5NjU2LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.TVaf4JpTOxowLfLw_0suZXl8bdoVUnervGZpa_sRPgI&amp;amp%3Butm_source=tldrai</id>
+    <title>China's Scrappy AI Industry Rewires for a World Without Nvidia Chips (9 minute read)</title>
+    <updated>2026-12-23T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;US export controls are forcing Chinese companies to adapt by doing more with less. The country's edge is in making technology run leaner and work harder. Chinese developers are redesigning models and training systems to run on domestic alternatives. The industry is also betting on products that don't depend on technical breakthroughs or massive training budgets.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-22/china-s-scrappy-ai-industry-rewires-for-a-world-without-nvidia-chips?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODAwNDg1NiwiZXhwIjoxNzk4NjA5NjU2LCJhcnRpY2xlSWQiOiJUUTVYSjJUOTZPU0cwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.TVaf4JpTOxowLfLw_0suZXl8bdoVUnervGZpa_sRPgI&amp;amp%3Butm_source=tldrai"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-23T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://epoch.ai/data-insights/laptop-open-models-eci-gap</id>
+    <title>Laptop-sized open models match frontier 11 months later (2 minute read)</title>
+    <updated>2026-12-23T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Open models that fit on a 48GB MacBook Pro catch up with leading AI systems in about 11 months on average. They come closest in coding and science reasoning and lag furthest on recalling facts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://epoch.ai/data-insights/laptop-open-models-eci-gap"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-23T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.vals.ai/research/hand-built-language-model</id>
+    <title>A Language Model Built by Hand (14 minute read)</title>
+    <updated>2026-12-23T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A team of 200 AI agents running OpenAI's GPT-Ada wrote a 100-million-parameter language model by hand in 73 hours, with no training. The model predicts Wikipedia text better than common compression programs and aced its arithmetic tests.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.vals.ai/research/hand-built-language-model"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-23T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.primeintellect.ai/pretraining</id>
+    <title>INTELLECT-5-mini: Automating Pretraining Research (12 minute read)</title>
+    <updated>2026-12-23T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;INTELLECT-5-mini is an 87-billion-parameter language model that Prime Intellect trained from scratch in five and a half days. AI agents ran many of the experiments, and one kept the training cluster running without human help.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.primeintellect.ai/pretraining"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-23T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.anthropic.com/research/oss-scanner-dec-2026</id>
+    <title>OSS Scanner: early results and updates (5 minute read)</title>
+    <updated>2026-12-23T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic's free, opt-in OSS Scanner has enrolled 594 open-source projects since October, and maintainers have patched 21,337 issues it reported. Anthropic says models have improved at writing patches worth merging, not only at finding bugs, and points to Claude Mythos Preview as evidence that models can now chain vulnerabilities together. It ties the results to its Cyber Verification Program and to the patch rates it is tracking.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.anthropic.com/research/oss-scanner-dec-2026"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-23T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson</id>
+    <title>How we got Gemini back to the frontier (6 minute read)</title>
+    <updated>2026-12-23T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google has been shipping new models at a fast clip since October. Paid Google AI Ultra subscriptions have more than doubled since Gemini Argon, Carbon, Hydrogen, and Neon began rolling out, and Gemini app usage has hit all-time highs. This post features an interview with Melvin Johnson, the VP leading Gemini post-training at Google DeepMind, where he discusses how his team builds reliable, safe agents, tests with 100,000 Google engineers, and uses daily feedback to stay at the frontier.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-23T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/openai-safety-cases-update</id>
+    <title>An update on OpenAI's approach to safety cases (12 minute read)</title>
+    <updated>2026-12-23T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI has started requiring safety cases for novel research workloads since the Hugging Face incident. Every research job that involves inference must be covered by an approved safety case before it can run. The company uses a system to track model workloads across its research infrastructure that automatically enforces the requirement. Rolling out safety cases came at a high cost to the speed of research. This post looks at how OpenAI has put safety cases into practice and what the AI lab has learned so far.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openai.com/index/openai-safety-cases-update"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks</id>
+    <title>Anthropic's New AI Research Data Looks Remarkably Similar to OpenAI and Google's (5 minute read)</title>
+    <updated>2026-12-23T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI and Anthropic have now both published reports on how AI is changing research. The industry now has real-world data about the length of tasks that AI can accomplish inside OpenAI, Google DeepMind, and Anthropic. The data is remarkably similar between all three companies, and it is very different from traditional METR benchmarks and forecasts. It shows that the AI self-improvement feedback loop still needs to be much stronger for self-sustaining RSI.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.rameznaam.com/p/anthropics-new-ai-research-data-looks"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://mistral.ai/news/mistral-discovery</id>
+    <title>Mistral Discovery (7 minute read)</title>
+    <updated>2026-12-23T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Mistral Discovery is a research team that uses open models to tackle hard problems in physics, math, and materials science.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://mistral.ai/news/mistral-discovery/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad</id>
+    <title>Cognition brings Devin to the iPhone and iPad (3 minute read)</title>
+    <updated>2026-12-23T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;A developer can now start a coding session from a phone, get pinged when Devin needs attention, then review and merge the pull request without opening a computer.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://fireworks.ai/blog/flex-spot-generally-available</id>
+    <title>Fireworks makes Flex and Spot inference generally available (4 minute read)</title>
+    <updated>2026-12-23T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Fireworks Flex and Spot, two inference modes for background and always-on agents, feature cost cuts of up to 75% and free cached input on DeepSeek V4.1 Flash 1214 Flex.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://fireworks.ai/blog/flex-spot-generally-available"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway</id>
+    <title>Vercel AI Gateway adds batch processing in beta (2 minute read)</title>
+    <updated>2026-12-23T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AI Gateway now handles batch processing in beta for asynchronous text jobs such as evaluations, classification, and bulk extraction.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence</id>
+    <title>Hardening neural networks for space (5 minute read)</title>
+    <updated>2026-12-23T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Two Berkeley astronomers describe what happens to models where the hardware is hard to protect: a high-energy particle flips bits in memory and silently changes a model's weights and behavior.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:47+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents</id>
+    <title>DeepMind puts a security agent in front of agent actions (5 minute read)</title>
+    <updated>2026-12-23T10:59:46+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Google DeepMind shared an early assessment of a built-in oversight agent that inspects what an agent is about to do before it runs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/security-oversight-ai-agents/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:46+00:00</published>
+  </entry>
+  <entry>
+    <id>https://claude.com/changelog/projects-can-message-each-other</id>
+    <title>Claude projects can now message each other (2 minute read)</title>
+    <updated>2026-12-23T10:59:45+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;On Pro, Max and Ultra plans, a Claude project can now message your other projects, a feature in beta across the Claude apps.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-23"&gt;TLDR AI · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://claude.com/changelog/projects-can-message-each-other"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:45+00:00</published>
+  </entry>
   <entry>
     <id>https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6</id>
     <title>Claude Opus 5.6 and Claude Sonnet 5.6 (18 minute read)</title>
@@ -1519,145 +1679,5 @@
     <category term="TLDR AI"/>
     <category term="Quick Links"/>
     <published>2026-12-09T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra</id>
-    <title>OpenAI routes some Codex users to GPT 6.3 Astra (3 minute read)</title>
-    <updated>2026-12-08T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI is routing some Codex users to an unannounced model, referred to as "Astra Next," which is faster and more token-efficient than GPT-6.2 Astra. Testing shows Astra Next completes tasks 30-50% faster, attributed mainly to token efficiency.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.testingcatalog.com/openai-routes-some-codex-users-to-gpt-6-3-astra/"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-12-08T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cohere.com/blog/transcribe-2</id>
-    <title>Cohere Transcribe 2 (6 minute read)</title>
-    <updated>2026-12-08T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Cohere released Transcribe 2 and Transcribe 2 Nano, two open-weight speech recognition models under Apache 2.0. Transcribe 2 has the lowest English word error rate of any open-weight model as of December, according to Cohere.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://cohere.com/blog/transcribe-2"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-12-08T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://cursor.com/changelog/multiplayer-slack</id>
-    <title>Grok Build Launches Multiplayer Agents (2 minute read)</title>
-    <updated>2026-12-08T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Grok Build, formerly Cursor, made its Cloud Agents multiplayer by default. Anyone can mention @Build in tools such as Slack, GitHub, and Jira, and teammates can add context or steer the agent while it works.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://cursor.com/changelog/multiplayer-slack"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-12-08T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://benjamintodd.org/p/verifiable-tasks</id>
-    <title>“Unverifiable” tasks won't stop AI progress (26 minute read)</title>
-    <updated>2026-12-08T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;There is rapid progress across the board in many tasks people think of as unverifiable. A few kinds of tasks may be improving more slowly than others, but probably still fast. Verifiability is just a matter of degree - the standard techniques still work, they just take longer. Four more years of existing trends would likely create superhuman AI at many difficult-to-verify tasks, and that could happen a lot faster with the discovery of more efficient learning algorithms.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://benjamintodd.org/p/verifiable-tasks"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-12-08T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://siddhantkhare.com/writing/nine-strange-things-qwen4-did</id>
-    <title>Nine strange things Qwen4 did on one rented GPU (14 minute read)</title>
-    <updated>2026-12-08T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Qwen4 demonstrates inconsistency and counting issues in LLM runs despite using the same input at temperature 0, notably failing to provide consistent summaries or accurate article counts. Sparse attention and block order changes starting from token 2,052 lead to different model responses due to floating-point addition errors affecting expert paths. Despite memory optimizations with quantization, Chinese language outputs show more significant variances, and efforts to fix determinism only partially succeeded, particularly when prefix caching is involved.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://siddhantkhare.com/writing/nine-strange-things-qwen4-did"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-12-08T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost</id>
-    <title>Copilot Fusion: #1 Among Coding Agents (9 minute read)</title>
-    <updated>2026-12-08T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;GitHub's Copilot Fusion picks the models, workflow, and reasoning effort for every turn of a coding task. Its Max setting ranks first on the Artificial Analysis Coding Agent Index, at about a third of the cost per task of Claude Code with Opus 5.5.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-12-08T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/facebookresearch/Mini-Frontier-Lab</id>
-    <title>Meta's Mini-Frontier-Lab (GitHub Repo)</title>
-    <updated>2026-12-08T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Mini-Frontier-Lab is a Meta benchmark that tests whether AI agents can do the work of training language models. It has 29 tasks that cover building a model, from training to serving.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/facebookresearch/Mini-Frontier-Lab"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-12-08T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://vllm.ai/blog/2026-12-07-sleep-whole-gpu</id>
-    <title>vLLM Sleep Now Gives the Trainer the Whole GPU, Leaving Just 3 MiB (19 minute read)</title>
-    <updated>2026-12-08T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;vLLM, in partnership with NVIDIA and Alibaba Cloud, optimizes GPU memory usage by reducing the retained memory during sleep from 16,730 MiB to 3 MiB. This improvement allows trainers to fully utilize GPU resources for training, significantly speeding up wake times compared to restarts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://vllm.ai/blog/2026-12-07-sleep-whole-gpu"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-12-08T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://interoperable-context.org/letter</id>
-    <title>Interoperable Context (4 minute read)</title>
-    <updated>2026-12-08T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Interoperable context gives customers the freedom to share their information across the AI tools they choose. It benefits everyone and promotes greater choice across the AI ecosystem. Interoperable context can be made available to different agents through common formats and protocols. The growing adoption of standards such as MCP, AGENTS.md, Agent Skills, and Agent Plugins suggests that interoperable context is both possible and useful.&lt;/div&gt;&lt;div&gt;&lt;a class="underline" href="https://tldr.tech/community/t/a-new-standards-initiative-from-notion-microsoft-openai-et-al-for-shar" rel="noopener noreferrer" target="_blank"&gt;Discuss on TLDR →&lt;/a&gt;&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://interoperable-context.org/letter"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-08T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion</id>
-    <title>Why I worry about superhuman AI persuasion (28 minute read)</title>
-    <updated>2026-12-08T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI manipulation and social influence are reasonably likely to significantly exceed peak human levels in the near future. Superhuman AI manipulation is a key capability in many of the earliest and most probable routes to an AI takeover. It could also be bad for many other reasons. For example, it could lead people to believe false things. We should take significantly more actions to reduce, mitigate, and counteract the effects of superhuman AI manipulation.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://newsletter.forethought.org/p/why-i-worry-about-superhuman-ai-persuasion"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-08T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date</id>
-    <title>Grok 4.8 teaser hints at December 9 release date (4 minute read)</title>
-    <updated>2026-12-08T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Elon Musk described Grok 4.8 as a 2.5T model built with a new C++ software stack, indicating substantial improvements over Grok 4.7.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.testingcatalog.com/grok-4-8-teaser-hints-at-december-9-release-date/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://aneeshers.github.io/live-imitation</id>
-    <title>Live Imitation: Robot Learning in Minutes (12 minute read)</title>
-    <updated>2026-12-08T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Live imitation learns from scratch, with no offline stages, and can quickly learn from interventions.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://aneeshers.github.io/live-imitation/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://ddkang.substack.com/p/formally-verified-zdr-ai-inference</id>
-    <title>Formally Verified ZDR AI Inference (18 minute read)</title>
-    <updated>2026-12-08T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Providers such as OpenAI, Anthropic, Fireworks AI, and MiniMax offer 'zero data retention', but users still have no evidence that the software handling their requests enforces the policy.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://ddkang.substack.com/p/formally-verified-zdr-ai-inference"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.happywan.com/</id>
-    <title>HappyWan (Website)</title>
-    <updated>2026-12-08T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;HappyWan is a video generator that creates 45-second, 1080p videos in 21:9.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-08"&gt;TLDR AI · 2026-12-08 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.happywan.com/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-08T10:59:47+00:00</published>
   </entry>
 </feed>

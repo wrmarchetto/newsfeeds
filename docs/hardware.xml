@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/hardware.xml</id>
   <title>TLDR Hardware</title>
-  <updated>2026-12-21T11:00:00+00:00</updated>
+  <updated>2026-12-23T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,126 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade</id>
+    <title>Nvidia Names an Interim Operating Team as S&amp;P Cuts Its Rating Over Oversight (4 minute read)</title>
+    <updated>2026-12-23T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;S&amp;amp;P cut Nvidia's long-term credit rating one notch, from AA to AA-, citing "deficiencies in executive oversight." It kept a negative outlook while export-control investigations continue. The same day, Jensen Huang said on the No Priors podcast that Nvidia now has an interim operating team covering sales, supply chain, and finance, but he won't name an heir. Nvidia will also keep ownership of systems sold to buyers it doubts.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thenextweb.com/news/jensen-huang-succession-plan-no-priors-nvidia-sp-downgrade"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-23T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight</id>
+    <title>SpaceX Catches Both Starship Stages for the First Full Recovery of an Orbital Rocket (4 minute read)</title>
+    <updated>2026-12-23T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SpaceX's Flight 16 successfully recovered both halves of Starship. Booster 23 became the first V3 Super Heavy caught by the tower, about 6.5 minutes after launch, even though one of its three center engines failed to light for the landing burn. Ship 43 deployed 24 Starlink V3 satellites, made 14 orbits, and dropped into the tower arms 22.5 hours after liftoff. Starship moves to Florida's LC-39A in 2027, and SpaceX plans its first ship-to-ship propellant transfer for spring.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Headlines and Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.scientificamerican.com/article/spacex-catches-the-entire-starship-on-flight-16-sparking-a-new-era-for-spaceflight/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Headlines and Launches"/>
+    <published>2026-12-23T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html</id>
+    <title>AMD EPYC 9006 SP8 server CPUs now in production (7 minute read)</title>
+    <updated>2026-12-23T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;AMD says its EPYC 9006 SP8 server CPUs are in production, with the lead 128-core part ready and partner platforms shipping in the first half of 2027. The Zen 6 line runs 8 to 128 cores at 130W to 400W, carries up to 128 PCIe Gen 6 lanes per socket, and supports DDR5-8000 or MRDIMM-12800, which AMD puts at up to 33% more peak memory bandwidth per socket than EPYC 9005 on DDR5-6400. AMD pitches a dual-socket 9746 at up to 50% more performance per server dollar than a dual Xeon 6980P, and markets the thread density for CPU-based agent sandboxes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.amd.com/en/blogs/2026/amd-epyc--9006-sp8-server-cpus-now-in-production.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-23T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale</id>
+    <title>Figure's "Loop" Runs Real-World RL Across 400 Humanoids Under One Roof (4 minute read)</title>
+    <updated>2026-12-23T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Figure built a facility where 400 of its humanoids wash dishes and load dishwashers around the clock. Every five minutes, each robot uploads its successes and failures to a shared store. Figure fine-tunes its largest models on that data and pushes the updated policies back over the air. Groups of robots can A/B test learning algorithms and reward schemes, and the identical stations give enough statistical power to separate real gains from noise.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Engineering and Applications&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.figure.ai/news/introducing-the-loop-real-world-reinforcement-learning-at-fleet-scale"/>
+    <category term="TLDR Hardware"/>
+    <category term="Engineering and Applications"/>
+    <published>2026-12-23T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal</id>
+    <title>Roman's Coronagraph Dims Starlight 10 Million Times During Commissioning (4 minute read)</title>
+    <updated>2026-12-23T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Roman Space Telescope's coronagraph suppressed starlight by more than a factor of 10 million, clearing its minimum success threshold while the telescope is still in commissioning. Two golf-ball-sized deformable mirrors, each with about 1,600 pistons, were shaped after launch to correct optical flaws. The team then rotated the spacecraft so leftover glare moves while planets stay fixed, and subtracted the glare in processing. That's about 100x better than Hubble, enough for Jupiter-sized planets. Earth-like worlds need about 10 billion.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://science.nasa.gov/blogs/roman/2026/12/22/nasas-roman-coronagraph-achieves-key-goal"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-23T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking</id>
+    <title>TSMC reportedly explores 3D memory foundry role through capacitorless designs and vertical stacking (3 minute read)</title>
+    <updated>2026-12-23T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nvidia and other customers have reportedly asked TSMC to assess making 3D DRAM, with the evaluation led by K.C. Hsu, the former Micron Taiwan chairman now running advanced packaging at TSMC. The work targets memory stacked directly on logic through TSMC's SoIC platform rather than standalone memory products, using vertical stacking and capacitorless designs that sidestep deep-trench scaling. TSMC's own roadmap puts 3D DRAM at 115x and 3D SRAM at 830x the aggregate bandwidth of an eight-stack HBM3 package by 2029, with 3D DRAM under 1 pJ per bit.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Research and Prototypes&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.trendforce.com/news/2026/12/21/news-tsmc-reportedly-explores-3d-memory-foundry-role-through-capacitorless-designs-and-vertical-stacking/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Research and Prototypes"/>
+    <published>2026-12-23T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus</id>
+    <title>Matmul-Free LLM Runs at 2.5 W on Intel's Loihi 2 Neuromorphic Chip (4 minute read)</title>
+    <updated>2026-12-23T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;UC Santa Cruz researchers built a language model with no matrix multiplication and ran it on Intel's Loihi 2 neuromorphic hardware. Generating 1,000 tokens, it ran at 99.7 tokens per second and 25.1 mJ per token, about 2.5 W. Against Transformer baselines on edge GPUs, the Nature Computational Science paper reports 5x the throughput at 28x less energy. It builds on the team's earlier ternary-weight design, which replaces multiplies with additions.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.tomshardware.com/tech-industry/artificial-intelligence/researchers-develop-energy-efficient-llm-that-cuts-energy-use-96-percent-and-uses-only-2-5-watts-to-produce-100-words-per-second-approach-ditches-matrix-multiplication-for-simpler-arithmetic-without-ai-gpus"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act</id>
+    <title>ASML Warns MATCH Act Servicing Curbs Could Put Its IP at Risk in China (3 minute read)</title>
+    <updated>2026-12-23T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Congress passed the MATCH Act, which bans DUV immersion lithography exports to China and requires licenses to service scanners already installed there. ASML says the vote doesn't immediately change its operations, since implementation involves negotiations between governments. Its bigger worry is losing the right to service installed tools, which it says could expose its IP and worsen chip shortages. China was about a third of ASML's 2025 revenue. ASML still plans to add 30% more DUV immersion capacity in 2027.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://investor.asml.com/news-releases/news-release-details/asml-statement-match-act"/>
+    <category term="TLDR Hardware"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-23T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania</id>
+    <title>Amazon Plans 12 X-Energy SMRs at Vistra's Beaver Valley Nuclear Plant (3 minute read)</title>
+    <updated>2026-12-23T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Twelve helium-cooled Xe-100 reactors would add up to 960 MW beside Beaver Valley's two existing reactors, and Amazon is also seeking a 20-year contract for their roughly 1.8 GW.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.powermag.com/x-energy-smrs-touted-for-amazon-vistra-nuclear-project-in-pennsylvania/"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start</id>
+    <title>Phison Ships Post-Quantum Crypto in Mainstream PCIe 5.0 SSD Controllers (2 minute read)</title>
+    <updated>2026-12-23T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Phison's E28 and E37T controllers are now in mass production and use NIST's ML-DSA and ML-KEM post-quantum algorithms to verify firmware signatures. The E37T also supports post-quantum secure boot.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.tomshardware.com/pc-components/ssds/phison-adds-post-quantum-cryptography-to-its-mainstream-e28-and-e37t-pcie-5-0-ssd-controllers-now-in-mass-production-pcie-6-0-x3-enterprise-controller-gets-it-from-the-start"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html</id>
+    <title>Intel CEO Says One Customer Committed Nearly $2.2B to Crescent Island (3 minute read)</title>
+    <updated>2026-12-23T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Lip-Bu Tan says a second hyperscaler is expected to follow for Intel's LPDDR5X-based inference GPU, and Intel is already checking whether it can meet demand when the chip ramps in 2027.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.digitimes.com/news/a20261222PD227/intel-ceo-market-production-nvidia.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html</id>
+    <title>AMD Runs 763B-Parameter DeepSeek V4.1 Flash on One Ryzen AI Max+ PRO 495 (2 minute read)</title>
+    <updated>2026-12-23T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The model's 196B-parameter Engram lookup table is read deterministically, so AMD keeps it on an NVMe SSD and still reaches 32 tokens per second with 192 GB of unified memory.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/hardware/2026-12-23"&gt;TLDR Hardware · 2026-12-23 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html"/>
+    <category term="TLDR Hardware"/>
+    <category term="Quick Links"/>
+    <published>2026-12-23T10:59:49+00:00</published>
+  </entry>
   <entry>
     <id>https://spaceflightnow.com/2026/12/20/live-coverage-spacex-attempts-full-rocket-recovery-with-starship-flight-16</id>
     <title>Propellant Leak Pushes Starship's First Double-Catch Attempt to Monday (4 minute read)</title>
