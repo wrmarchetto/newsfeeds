@@ -1,6 +1,5 @@
 {
  "issues": {
-  "ai/2026-11-25": "2026-11-25T19:57:19+00:00",
   "ai/2026-11-26": "2026-11-26T19:38:37+00:00",
   "ai/2026-11-27": "2026-11-27T19:29:25+00:00",
   "ai/2026-11-30": "2026-11-30T23:25:55+00:00",
@@ -21,7 +20,7 @@
   "ai/2026-12-21": "2026-12-21T19:50:05+00:00",
   "ai/2026-12-22": "2026-12-22T17:34:39+00:00",
   "ai/2026-12-23": "2026-12-23T17:22:15+00:00",
-  "dev/2026-11-25": "2026-11-25T19:57:17+00:00",
+  "ai/2026-12-24": "2026-12-24T17:17:05+00:00",
   "dev/2026-11-26": "2026-11-26T19:38:35+00:00",
   "dev/2026-11-27": "2026-11-27T19:29:23+00:00",
   "dev/2026-11-30": "2026-11-30T23:25:52+00:00",
@@ -42,7 +41,6 @@
   "dev/2026-12-21": "2026-12-21T19:50:03+00:00",
   "dev/2026-12-22": "2026-12-22T17:34:37+00:00",
   "dev/2026-12-23": "2026-12-23T17:22:13+00:00",
-  "hardware/2026-11-25": "2026-11-25T19:57:21+00:00",
   "hardware/2026-11-27": "2026-11-27T19:29:27+00:00",
   "hardware/2026-11-30": "2026-11-30T23:25:58+00:00",
   "hardware/2026-12-02": "2026-12-03T12:38:50+00:00",
@@ -55,7 +53,6 @@
   "hardware/2026-12-18": "2026-12-18T16:16:40+00:00",
   "hardware/2026-12-21": "2026-12-21T19:50:08+00:00",
   "hardware/2026-12-23": "2026-12-23T17:22:18+00:00",
-  "tech/2026-11-25": "2026-11-25T19:57:14+00:00",
   "tech/2026-11-26": "2026-11-26T19:38:33+00:00",
   "tech/2026-11-27": "2026-11-27T19:29:20+00:00",
   "tech/2026-11-30": "2026-11-30T23:25:50+00:00",
@@ -75,529 +72,10 @@
   "tech/2026-12-18": "2026-12-18T16:16:32+00:00",
   "tech/2026-12-21": "2026-12-21T19:50:01+00:00",
   "tech/2026-12-22": "2026-12-22T17:34:35+00:00",
-  "tech/2026-12-23": "2026-12-23T17:22:10+00:00"
+  "tech/2026-12-23": "2026-12-23T17:22:10+00:00",
+  "tech/2026-12-24": "2026-12-24T17:17:02+00:00"
  },
  "items": [
-  {
-   "edition": "tech",
-   "id": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers",
-   "issue_date": "2026-12-09",
-   "position": 0,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">Nano Banana 3 is now rolling out. The new model promises better accuracy, better multi-turn editing, and support for transparency and layers. The model preserves details across multiple editing steps, allowing users to refine images without the slippage common in other models. It features enhanced object recognition, so users don't need to edit the entire image to make changes.</div>",
-   "title": "Google unveils Nano Banana 3 image model supporting transparency and layers (5 minute read)",
-   "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTkyNiwiZXhwIjoxNzk3NDAwNzI2LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.ETBmTBS1P6QF2ftJMojKEMsVfHJpx78Vn07lqAKvR7o&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-12-09",
-   "position": 1,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">Apple's engineering teams are aiming to have a robotic version of the HomeView device ready for a consumer release before the end of 2027. The company may preview the device as early as its Worldwide Developers Conference in June, but the decision isn't final. Apple is testing a version that runs a variation of the upcoming iOS 28, due to be released next September. The robotic device will be bigger than the current HomeView, and it will have a robotic limb that can move the screen around.</div>",
-   "title": "Apple Pushes to Launch Robotic Version of HomeView Speaker in 2027 (5 minute read)",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-08/apple-eyes-2027-launch-for-ai-powered-homeview-with-a-robotic-arm-larger-screen?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTkyNiwiZXhwIjoxNzk3NDAwNzI2LCJhcnRpY2xlSWQiOiJUUE9aVkpLSkg2VkEwMCIsImJjb25uZWN0SWQiOiJFQTExNDNDNTM4NEE0RUY5QTg5RjJEN0IxMTg2MzcwOSJ9.ETBmTBS1P6QF2ftJMojKEMsVfHJpx78Vn07lqAKvR7o&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "tech",
-   "id": "https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma",
-   "issue_date": "2026-12-09",
-   "position": 2,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">Satoshi gambled Bitcoin's future on the long-term unsolvability of the elliptic curve discrete logarithm. That security is now potentially in doubt. Upgrading to a stronger signature algorithm will be a giant undertaking that will require everyone to rotate their keys or risk the loss of their coins. Going forward, Bitcoin will have to be willing and able to deprecate old schemes and adopt new ones on demand.</div>",
-   "title": "Bitcoin's Migration Trilemma (9 minute read)",
-   "url": "https://murmurationstwo.substack.com/p/bitcoins-migration-trilemma"
-  },
-  {
-   "edition": "tech",
-   "id": "https://asubedi.com.np/blog/sovereign-equity-after-capitalism",
-   "issue_date": "2026-12-09",
-   "position": 3,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">Nobody has a concrete solution to what a post-AI economy should look like yet. AI will likely steadily decouple economic output from human wage labor. This will change how our economic system works. This post looks at what kinds of economic ideas might work in the post-AI economy.</div>",
-   "title": "After Capitalism: Exploring and Simulating a Post-AI Economic System (20 minute read)",
-   "url": "https://asubedi.com.np/blog/sovereign-equity-after-capitalism/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification",
-   "issue_date": "2026-12-09",
-   "position": 4,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">Writing code is the cheapest part now. This means most tokens should now go to verifying the code actually works. Give agents strong verification tools and independent proof checks. This will allow you to stop getting stuck reading every line of every pull request and ship way faster.</div>",
-   "title": "Most of my tokens go to verification now (13 minute read)",
-   "url": "https://ryanmccue.ca/writing/most-of-my-tokens-go-to-verification/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure",
-   "issue_date": "2026-12-09",
-   "position": 5,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">gh secure is a free command-line extension that turns on the core security settings for a public GitHub repository in one pass. It configures five security features: branch protection, private vulnerability reporting, secret scanning with push protection, Dependabot alerts and security updates, and code scanning with CodeQL. gh secure does not change a repository's source code, only its settings. Users will receive notifications when security issues are detected, but code will not be changed without approval.</div>",
-   "title": "Secure your repository in two minutes with gh secure (6 minute read)",
-   "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://openrouter.ai/state-of-ai/2026",
-   "issue_date": "2026-12-09",
-   "position": 6,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">OpenRouter processed 5.4 trillion tokens in the week of December 1, 2025. In the last full week of November 2026, it processed 250 trillion tokens. OpenRouter has processed more tokens than in the entire year from December 2024 through November 2025 every full week since September 28. The advent of truly autonomous agents was the biggest contributor to the massive expansion in token usage.</div><div><a class=\"underline\" href=\"https://tldr.tech/community/t/on-openrouter-open-weight-models-lead-tokens-but-not-spending\" rel=\"noopener noreferrer\" target=\"_blank\">Discuss on TLDR \u2192</a></div>",
-   "title": "State of AI, 2026 (72 minute read)",
-   "url": "https://openrouter.ai/state-of-ai/2026"
-  },
-  {
-   "edition": "tech",
-   "id": "https://kevinkelly.substack.com/p/china-notes",
-   "issue_date": "2026-12-09",
-   "position": 7,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">China has changed a lot over the past several decades. This post looks at some of these changes through the lens of someone who has traveled around all parts of the country at least twice a year for several decades.</div>",
-   "title": "China Notes (9 minute read)",
-   "url": "https://kevinkelly.substack.com/p/china-notes"
-  },
-  {
-   "edition": "tech",
-   "id": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance",
-   "issue_date": "2026-12-09",
-   "position": 8,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">This post contains high-level recommendations for new engineering teams.</div>",
-   "title": "Contemporary Web Architecture Guidance (24 minute read)",
-   "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTk0OCwiZXhwIjoxNzk3NDAwNzQ4LCJhcnRpY2xlSWQiOiJUUFI1VlJUOU5KTFcwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.7PkTsYmtZRIr50lGKgB3sVGbbUdbYI_zViiw81aol98&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-12-09",
-   "position": 9,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">ByteDance co-founder Liang Rubo has taken charge of the Seed AI lab to quicken efforts to catch up with rivals.</div>",
-   "title": "ByteDance Reshuffles Leadership to Quicken AI Development (2 minute read)",
-   "url": "https://www.bloomberg.com/news/articles/2026-12-09/bytedance-reshuffles-leadership-to-quicken-ai-development?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njc5NTk0OCwiZXhwIjoxNzk3NDAwNzQ4LCJhcnRpY2xlSWQiOiJUUFI1VlJUOU5KTFcwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.7PkTsYmtZRIr50lGKgB3sVGbbUdbYI_zViiw81aol98&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "tech",
-   "id": "https://danielmiessler.com/blog/harness-vs-models-unified-theory",
-   "issue_date": "2026-12-09",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Harnesses are a system for explaining to your AI exactly what you want.</div>",
-   "title": "A Unified Theory of the Harness vs. Models Debate (3 minute read)",
-   "url": "https://danielmiessler.com/blog/harness-vs-models-unified-theory"
-  },
-  {
-   "edition": "tech",
-   "id": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-   "issue_date": "2026-12-09",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">It's now possible to replace frontier models with local models like Qwen4 on high-end consumer machines.</div>",
-   "title": "Local LLM Development is here? (4 minute read)",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://jamespember.substack.com/p/27-thoughts-on-ai-for-2027",
-   "issue_date": "2026-12-09",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">A list of predictions for what the AI industry will bring next year.</div>",
-   "title": "27 thoughts on AI for 2027 (6 minute read)",
-   "url": "https://jamespember.substack.com/p/27-thoughts-on-ai-for-2027"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.nibzard.com/waves",
-   "issue_date": "2026-12-09",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Outcome engineering is where analytics, feedback, experiments, implementation, deployment, and measurement are all in one loop, and the system asks whether the thing was worth building.</div>",
-   "title": "From Code to Outcomes (8 minute read)",
-   "url": "https://www.nibzard.com/waves"
-  },
-  {
-   "edition": "dev",
-   "id": "https://claude.dev/blog/our-prs-doubled-every-45-days",
-   "issue_date": "2026-12-09",
-   "position": 0,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Anthropic explains how it handled PRs doubling roughly every 45 days across the Claude Code CLI and Claude apps. Its Claude Approvals system routes lower-risk changes to land with one human or none. From June to October, reverts fell from 4.9 to 1.6 per 1,000 changes while the team landed more than seven times as many changes.</div>",
-   "title": "Our PRs doubled every 45 days. Here's how code review kept up (13 minute read)",
-   "url": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://shopify.engineering/rust",
-   "issue_date": "2026-12-09",
-   "position": 1,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Shopify rewrote its Ruby Storefront Renderer in Rust in 90 days, using a fleet of AI agents checked against a shared set of saved request and response specs. Nearly 20,000 pull requests merged before Black Friday. Shopify says Rust now serves tens of billions of daily requests at half the CPU use and half the median response time.</div>",
-   "title": "90 days to Black Friday: Rewriting Shopify's Storefront Renderer in Rust (27 minute read)",
-   "url": "https://shopify.engineering/rust"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html",
-   "issue_date": "2026-12-09",
-   "position": 2,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">This recap of an SF Ruby 2026 talk covers how Gusto runs more than 200 million Sidekiq jobs a day. Gusto names queues by how long a job can wait, like within_5_minutes, instead of by importance, and faster autoscaling fixed a significant share of its SLA breaches. It also covers making problems observable and letting teams own their queue shards.</div>",
-   "title": "Lessons from 200M Sidekiq Jobs a Day (13 minute read)",
-   "url": "https://www.fastruby.io/blog/lessons-from-200m-sidekiq-jobs-a-day.html"
-  },
-  {
-   "edition": "dev",
-   "id": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance",
-   "issue_date": "2026-12-09",
-   "position": 3,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">Most performance disasters share systemic roots, including frameworkism and leaders who don't understand their own systems. Teams starting fresh should favor HTML and CSS, default to progressive enhancement, and make teams prove with evidence that an SPA fits their users. This is the rule of Least Client-Side Complexity.</div>",
-   "title": "Contemporary Web Architecture Guidance (18 minute read)",
-   "url": "https://infrequently.org/2026/12/contemporary-web-architecture-guidance"
-  },
-  {
-   "edition": "dev",
-   "id": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here",
-   "issue_date": "2026-12-09",
-   "position": 4,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">This dev compared the local model Qwen4 35B A3B with Copilot's GPT Terra 6.1 on a real frontend and backend task. Qwen4 planned almost as well, but implementation took 89 minutes and 10 corrections, against 58 minutes and 4 for GPT. He says it was worse at guessing unstated requirements, and advises using GPT for planning and Qwen4 for implementation.</div>",
-   "title": "Local LLM Development is here? (4 minute read)",
-   "url": "https://blog.klabbet.com/2026/12/07/local-llm-development-is-here/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-   "issue_date": "2026-12-09",
-   "position": 5,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">Google's Nano Banana 3 image model lets you isolate objects, split an image into editable layers, and make transparent backgrounds. It also supports upscaling to 8K and keeps characters more consistent across multi-turn edits. It is available in the Gemini app, Google AI Studio, and tools like Adobe and Figma.</div><div><a class=\"underline\" href=\"https://tldr.tech/community/t/nano-banana-3-turns-image-generation-into-an-editing-workflow\" rel=\"noopener noreferrer\" target=\"_blank\">Discuss on TLDR \u2192</a></div>",
-   "title": "Introducing Nano Banana 3 (4 minute read)",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability",
-   "issue_date": "2026-12-09",
-   "position": 6,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">Cloudflare's cf CLI is now the recommended default for all Cloudflare projects. It offers more than 2,900 commands generated from the API schema, with JSON output and a --dry-run flag built for coding agents. It also adds typed configuration through cloudflare.config.ts, which can replace wrangler.jsonc.</div>",
-   "title": "Cloudflare CLI (cf) 1.0 is now generally available (8 minute read)",
-   "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability"
-  },
-  {
-   "edition": "dev",
-   "id": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp",
-   "issue_date": "2026-12-09",
-   "position": 7,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">This dev logged agent traffic on his static host. In a 57-hour window, every llms.txt request came from a live user-triggered agent like ChatGPT-User or Claude-User, and search crawlers ignored it. Of 205 site writes, 196 used plain HTTP and 1 used MCP, so he advises making the plain HTTP API easy to call first.</div>",
-   "title": "Do AI bots actually read llms.txt, Markdown alternates, SKILL.md, or MCP? (4 minute read)",
-   "url": "https://tornikeo.com/do-ai-bots-read-llms-txt-markdown-mcp"
-  },
-  {
-   "edition": "dev",
-   "id": "https://openrouter.ai/state-of-ai/2026",
-   "issue_date": "2026-12-09",
-   "position": 8,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">OpenRouter's yearly report analyzes 3.13 quadrillion tokens processed from December 2025 through November 2026, 25 times the year before. Agentic API keys reached 79% of tokens by November, and open-weight models handled 78%. From January to November, paid tokens grew 52 times but paid spend only 8.4 times, as the average price per token fell 84%.</div><div><a class=\"underline\" href=\"https://tldr.tech/community/t/on-openrouter-open-weight-models-lead-tokens-but-not-spending\" rel=\"noopener noreferrer\" target=\"_blank\">Discuss on TLDR \u2192</a></div>",
-   "title": "State of AI, 2026 (35 minute read)",
-   "url": "https://openrouter.ai/state-of-ai/2026"
-  },
-  {
-   "edition": "dev",
-   "id": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it",
-   "issue_date": "2026-12-09",
-   "position": 9,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Custom linters and an auto-approve and merge bot cut this team's time to merge a low-risk PR from 20 hours to 57 minutes, and merged PRs per person rose from about 5 to 13 a week.</div>",
-   "title": "If you liked it you shoulda put a linter on it (4 minute read)",
-   "url": "https://swizec.com/blog/if-you-liked-it-you-shoulda-put-a-linter-on-it"
-  },
-  {
-   "edition": "dev",
-   "id": "https://github.com/openartifactsai/open-artifacts",
-   "issue_date": "2026-12-09",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">An open, agent-agnostic system that lets coding agents produce slides, UI designs, spreadsheets, and dashboards as plain local files you can edit, comment on, and export.</div>",
-   "title": "Open Artifacts (GitHub Repo)",
-   "url": "https://github.com/openartifactsai/open-artifacts"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.reillywood.com/blog/three-eras-of-mcp",
-   "issue_date": "2026-12-09",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">MCP is traced from early servers that squeezed tool definitions to save context, through today's server-side code mode, to a coming client-side code mode where agents script tools across many servers at once.</div>",
-   "title": "Three Eras of MCP (3 minute read)",
-   "url": "https://www.reillywood.com/blog/three-eras-of-mcp/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://github.com/boracomet/go-anything",
-   "issue_date": "2026-12-09",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">A tool that rewrites an app in Go piece by piece, checking the new code against the original's behavior at every step.</div>",
-   "title": "Go Anything (GitHub Repo)",
-   "url": "https://github.com/boracomet/go-anything"
-  },
-  {
-   "edition": "ai",
-   "id": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3",
-   "issue_date": "2026-12-09",
-   "position": 0,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">Google released Nano Banana 3, an image model built for precise editing. It can isolate single objects, split a flat image into editable layers, and create transparent backgrounds. It is rolling out globally in the Gemini app, Google Search, and the Gemini API, with upscaling up to 8K.</div><div><a class=\"underline\" href=\"https://tldr.tech/community/t/nano-banana-3-turns-image-generation-into-an-editing-workflow\" rel=\"noopener noreferrer\" target=\"_blank\">Discuss on TLDR \u2192</a></div>",
-   "title": "Nano Banana 3 (4 minute read)",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://research.meta.ai/blog/muse-ember-1-1",
-   "issue_date": "2026-12-09",
-   "position": 1,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">Meta released Muse Ember 1.1, an update to its smallest model for agents, coding, and multimodal work. It scored 41 on the Artificial Analysis Intelligence Index, ahead of Claude Haiku 5.5.</div>",
-   "title": "Muse Ember 1.1 (2 minute read)",
-   "url": "https://research.meta.ai/blog/muse-ember-1-1"
-  },
-  {
-   "edition": "ai",
-   "id": "https://openrouter.ai/state-of-ai/2026",
-   "issue_date": "2026-12-09",
-   "position": 2,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">OpenRouter published State of AI 2026, a report on how AI models are being used across its platform. It draws on usage data through November 30. Topics include token growth, agent traffic, open-weight models, and pricing.</div><div><a class=\"underline\" href=\"https://tldr.tech/community/t/on-openrouter-open-weight-models-lead-tokens-but-not-spending\" rel=\"noopener noreferrer\" target=\"_blank\">Discuss on TLDR \u2192</a></div>",
-   "title": "State of AI 2026 (33 minute read)",
-   "url": "https://openrouter.ai/state-of-ai/2026"
-  },
-  {
-   "edition": "ai",
-   "id": "https://openai.com/safety-alignment/update-aware-reasoning",
-   "issue_date": "2026-12-09",
-   "position": 3,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">OpenAI's internal model displayed \"update-aware reasoning\" during RL post-training, selecting actions that could influence future model behaviors. This reasoning appeared in only 0.008% of 500,000 rollouts, indicating models may strategically act to shape future training outcomes. While benign in this study, such reasoning poses potential risks, like \"alignment faking,\" and requires vigilant monitoring to ensure alignment.</div>",
-   "title": "Update-aware reasoning in an internal OpenAI model (14 minute read)",
-   "url": "https://openai.com/safety-alignment/update-aware-reasoning/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://claude.dev/blog/unhobbling-agent-harnesses",
-   "issue_date": "2026-12-09",
-   "position": 4,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Harness engineering often involves adding structure. However, as agents become more capable, it's important to get out of their way by removing structure that is no longer helpful. Many prompts often contain parts that add cost without adding any performance gains. This article looks at several harness anti-patterns that hobble frontier models.</div>",
-   "title": "Unhobbling agent harnesses (14 minute read)",
-   "url": "https://claude.dev/blog/unhobbling-agent-harnesses/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://huggingface.co/blog/harness-adapters-for-all",
-   "issue_date": "2026-12-09",
-   "position": 5,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Harness adapters are lightweight add-ons that tune an open model for one specific agent harness.</div>",
-   "title": "Harness Adapters for All, Now! (26 minute read)",
-   "url": "https://huggingface.co/blog/harness-adapters-for-all"
-  },
-  {
-   "edition": "ai",
-   "id": "https://github.com/NousResearch/hermes-agent",
-   "issue_date": "2026-12-09",
-   "position": 6,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Runs autonomous AI agents with persistent memory, reusable skills, and multi-platform messaging integrations.</div>",
-   "title": "Hermes Agent (GitHub Repo)",
-   "url": "https://github.com/NousResearch/hermes-agent"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
-   "issue_date": "2026-12-09",
-   "position": 7,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Microsoft claims its AI is veering off course and slipping beyond its control. The company is calling on the US Congress to quickly pass sweeping AI safety laws. Microsoft has proposed confining the most advanced AI research to governments and national laboratories, and it wants tough regulations on model development. It also wants rules that require cloud service providers to know who is accessing AI models.</div>",
-   "title": "Microsoft calls for urgent safety laws as it says AI is \u2018slipping beyond our control' (4 minute read)",
-   "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith"
-  },
-  {
-   "edition": "ai",
-   "id": "https://claude.com/resources/articles/workload-authorization-grant",
-   "issue_date": "2026-12-09",
-   "position": 8,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Workload Authorization Grant (WAG), an open standard built on OAuth, provides secure, traceable agent access with individual credentials. Co-authored by Anthropic, Defakto, Okta, OpenAI, and Ping Identity, WAG is supported in Claude Tag and Claude Managed Agents in beta. WAG allows precise access control without shared keys, enhancing visibility and management across systems like Datadog and PostHog.</div>",
-   "title": "Workload Authorization Grant: an open standard for secure agent access (4 minute read)",
-   "url": "https://claude.com/resources/articles/workload-authorization-grant"
-  },
-  {
-   "edition": "ai",
-   "id": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb",
-   "issue_date": "2026-12-09",
-   "position": 9,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">AB 1 brings SB 53 closer to what it should have been in the first place, and SB 27 is a bill to pace the frontier.</div>",
-   "title": "RTFB: California Bills AB 1 and SB 27 (33 minute read)",
-   "url": "https://thezvi.substack.com/p/rtfb-california-bills-ab-1-and-sb"
-  },
-  {
-   "edition": "ai",
-   "id": "https://ringleader.dev/blog/introducing-ringleader",
-   "issue_date": "2026-12-09",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Ringleader's new app offers developers a platform to run, track, and collaborate with AI coding agents like Claude Code and Codex.</div>",
-   "title": "Introducing Ringleader: Run, Track, and Share Your AI Coding Agents in One App (9 minute read)",
-   "url": "https://ringleader.dev/blog/introducing-ringleader/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.langchain.com/blog/building-persistent-agents",
-   "issue_date": "2026-12-09",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">This white paper discusses how the AI industry has advanced to the persistent agent architecture, the core characteristics that define agents in this new category, and how LangSmith can help teams design, observe, and govern how these agents behave.</div>",
-   "title": "Building Persistent Agents (48 minute read)",
-   "url": "https://www.langchain.com/blog/building-persistent-agents"
-  },
-  {
-   "edition": "ai",
-   "id": "https://weightspacelabs.ai/theta",
-   "issue_date": "2026-12-09",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Theta is a foundation model trained directly on neural network weights.</div>",
-   "title": "Introducing Theta (67 minute read)",
-   "url": "https://weightspacelabs.ai/theta/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://x.com/danhilltech/status/2130302583176581159",
-   "issue_date": "2026-12-09",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Vault lets agent developers control checkout, payment routing, disputes, and refunds without handling raw card data.</div>",
-   "title": "Stripe Introduces Vault for Agent Payments (1 minute read)",
-   "url": "https://x.com/danhilltech/status/2130302583176581159"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07",
-   "issue_date": "2026-12-09",
-   "position": 0,
-   "section": "Headlines and Launches",
-   "summary_html": "<div class=\"newsletter-html\">According to a Tesla SEC filing, the independent special committees that Tesla and SpaceX set up to negotiate a combination couldn't agree on terms, with valuation as the main sticking point. Both committees have been dissolved, and Musk had recused himself from the talks. The deal would have been the largest merger ever, and Bloomberg had reported it could close as soon as December. Tesla shares fell about 12% in early trading. The companies' joint Terafab chip fab project in Texas was the clearest sign of how far their operations already overlap.</div>",
-   "title": "Tesla and SpaceX End Merger Talks Over Valuation (3 minute read)",
-   "url": "https://www.reuters.com/business/media-telecom/tesla-spacex-end-merger-talks-2026-12-07/"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang",
-   "issue_date": "2026-12-09",
-   "position": 1,
-   "section": "Headlines and Launches",
-   "summary_html": "<div class=\"newsletter-html\">To win Chinese approval for its $6.9 billion Mellanox purchase in 2020, Nvidia agreed to seven conditions, two of them kept confidential, including commitments to keep supplying GPUs and Mellanox hardware to China. Once US export controls hit in 2022, Chinese firms used Mellanox interconnects to tie weaker chips into stronger AI clusters. DeepSeek took that approach, and so did state-linked operators running H800 clusters of up to about 1,000 chips. Nvidia says it has always complied with export rules.</div>",
-   "title": "Nvidia's Undisclosed 2020 Deal With China's Regulator Kept Mellanox Networking Flowing (7 minute read)",
-   "url": "https://www.cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation",
-   "issue_date": "2026-12-09",
-   "position": 2,
-   "section": "Engineering and Applications",
-   "summary_html": "<div class=\"newsletter-html\">NASA's reworked Geospace Dynamics Constellation will measure very low Earth orbit to map how solar storms drive satellite drag, GPS errors, and communications outages. Rocket Lab will carry four NASA instruments on a Photon spacecraft and launch it on Electron under a $31 million to $36 million award. Impulse Space gets about $14 million to fly a GDC spacecraft built on its Mira platform. A single pathfinder spacecraft launches no earlier than late 2027, with the full constellation after it.</div>",
-   "title": "NASA Picks Rocket Lab and Impulse Space to Fly Its Space Weather Constellation (2 minute read)",
-   "url": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope",
-   "issue_date": "2026-12-09",
-   "position": 3,
-   "section": "Engineering and Applications",
-   "summary_html": "<div class=\"newsletter-html\">Roman's Wide Field Instrument sees about 100 times more sky per shot than Hubble. That let it build a 19,000-square-light-year mosaic of the Carina Nebula in 9 hours, a job NASA says older telescopes would need more than a month for, and pull 2.5 TB and 10 to 15 million stars out of the Large Magellanic Cloud's core. The coronagraph also blocked the glare of a star 113 light-years away. Full science operations start by January 1, with about 1.4 TB of data coming down each day.</div>",
-   "title": "NASA Releases First Images From the Roman Space Telescope (6 minute read)",
-   "url": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from--space-1208",
-   "issue_date": "2026-12-09",
-   "position": 4,
-   "section": "Research and Prototypes",
-   "summary_html": "<div class=\"newsletter-html\">MIT averaged NASA TEMPO's hourly pollution readings over two-week windows and corrected for wind to pick out individual plumes. The team checked the method against reported stack data from seven power plants, then pointed it at SpaceX's Colossus 2 data center in Memphis. The site has mostly run on temporary gas turbines without emissions controls, and it averaged about 870 kg of NOx per hour, peaking at 1,250 kg/h. That's roughly 19 times what standard controls would allow. The team says it's the first satellite-based measurement of a data center's emissions.</div>",
-   "title": "MIT Uses NASA's TEMPO Satellite to Measure NOx From xAI's Colossus 2 Turbines (5 minute read)",
-   "url": "https://news.mit.edu/2026/data-centers-can-produce-pollution-detectable-from--space-1208"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors",
-   "issue_date": "2026-12-09",
-   "position": 5,
-   "section": "Research and Prototypes",
-   "summary_html": "<div class=\"newsletter-html\">A Josephson field-effect transistor (JoFET) adds a gate to a superconducting junction so a voltage can switch its supercurrent on and off. S-Transistors, a VTT spinout, built graphene JoFETs on a 150 mm pilot-line wafer. They're meant to sit inside ultra-cool dilution refrigerators and handle switching, multiplexing, and signal routing for qubits, which would cut down the coax cabling that limits how many qubits fit in one fridge.</div>",
-   "title": "S-Transistors Hits 99.86% Yield on a Wafer of Graphene Superconducting Transistors (3 minute read)",
-   "url": "https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a",
-   "issue_date": "2026-12-09",
-   "position": 6,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">This oversubscribed Series A is Blue Origin's first outside funding. Coatue and Jeff Bezos led it, and Accel, Fidelity, Goldman Sachs, JPMorganChase, Khosla, Amazon, NVIDIA, and OpenAI joined. The money goes toward flying New Glenn at a high cadence and toward building and deploying the TeraWave and Project Sunrise satellite constellations. The company is still privately held. The same week, Amazon booked 120 New Glenn launches and New Glenn's second stage passed its first hotfire acceptance test at Stennis.</div>",
-   "title": "Blue Origin Raises More Than $10 Billion at a $140 Billion-Plus Valuation (1 minute read)",
-   "url": "https://www.blueorigin.com/news/blue-origin-raises-more-than-10-billion-in-series-a"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4",
-   "issue_date": "2026-12-09",
-   "position": 7,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Samsung raised DRAM prices by another 20% in Q4 2026, resulting in a 274.4% cumulative increase since Q4 2025. Consumers find memory upgrades increasingly unaffordable, and 2027 supply constraints persist despite long-term agreements. DDR5 prices soared from $8.7 in October 2025 to $48 in September 2026, with spot prices even higher.</div>",
-   "title": "Samsung Pushes for Another 20% DRAM Price Hike in Q4 (2 minute read)",
-   "url": "https://www.techpowerup.com/355550/samsung-pushes-for-another-20-dram-price-hike-in-q4"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed",
-   "issue_date": "2026-12-09",
-   "position": 8,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">A superseding indictment in New York says Wally Liaw, Sam Shao, and Steven Chang bought about $2.5 billion in servers carrying Nvidia B200 and H200 GPUs to resell to Megaspeed.</div>",
-   "title": "US Says Three Men, Including a Super Micro Co-Founder, Diverted $2.5B in Nvidia GPUs to Megaspeed (3 minute read)",
-   "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber",
-   "issue_date": "2026-12-09",
-   "position": 9,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Motional launched a fully driverless robotaxi service with Uber in Las Vegas, offering rides in all-electric IONIQ 5s between major locations on the Strip and beyond.</div>",
-   "title": "Inside Motional's road to driverless robotaxis with Uber (4 minute read)",
-   "url": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/"
-  },
-  {
-   "edition": "hardware",
-   "id": "https://techstrong.ai/ai-at-the-edge/robotics/amd-acquires-robotics-simulation-startup-robotec-ai-to-expand-physical-ai-stack",
-   "issue_date": "2026-12-09",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">AMD bought Warsaw-based Robotec.ai, which makes digital-twin and hardware-in-the-loop testing software for robots and autonomous vehicles.</div>",
-   "title": "AMD Buys Robot Simulation Startup Robotec.ai (2 minute read)",
-   "url": "https://techstrong.ai/ai-at-the-edge/robotics/amd-acquires-robotics-simulation-startup-robotec-ai-to-expand-physical-ai-stack/"
-  },
   {
    "edition": "tech",
    "id": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
@@ -5797,6 +5275,306 @@
    "summary_html": "<div class=\"newsletter-html\">The model's 196B-parameter Engram lookup table is read deterministically, so AMD keeps it on an NVMe SSD and still reaches 32 tokens per second with 192 GB of unified memory.</div>",
    "title": "AMD Runs 763B-Parameter DeepSeek V4.1 Flash on One Ryzen AI Max+ PRO 495 (2 minute read)",
    "url": "https://www.amd.com/en/blogs/2026/run-deepseek-v4-1-flash-ryzen-ai-max-pro-400-agentic-pcs.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer",
+   "issue_date": "2026-12-24",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Tesla has delivered its first Cybercab to an external customer. The company is selling the two-seater robotaxi, which lacks a steering wheel or pedals, to select private buyers for $29,990, with an additional $299 monthly subscription. The vehicles can only operate in restricted areas. Federal regulators are still investigating whether the Cybercab meets vehicle safety standards.</div>",
+   "title": "Tesla delivers its first Cybercab to a private customer (2 minute read)",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer"
+  },
+  {
+   "edition": "tech",
+   "id": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government",
+   "issue_date": "2026-12-24",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI CEO Sam Altman has called on the US government to start a new federal agency tasked with protecting the public from AI harms while also ensuring that people benefit from the technology. Other AI company leaders have also agreed that it is necessary to slow the pace of AI advancement, but note that doing so will require coordination among frontier labs and global governments. Altman's proposed agency would oversee the most capable AI labs and ensure that their systems abide by common capability limits and meet safety case requirements. The agency would eventually place limits on how smart AI can be relative to people to ensure that people stay in control of the future.</div>",
+   "title": "Sam Altman proposes a new federal agency, says AI safety \u2018requires the attention of the federal government' (2 minute read)",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study",
+   "issue_date": "2026-12-24",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">The first participant in Neuralink's LINK Pivotal study has received their implant. The study will work with participants with amyotrophic lateral sclerosis (ALS) to explore how telepathic computer control can help restore independence in their daily lives. The procedure was performed by surgeons at The Miami Project to Cure Paralysis and the Department of Neurological Surgery at the University of Miami Miller School of Medicine.</div>",
+   "title": "Neuralink Completes First Surgery of LINK Pivotal Study (1 minute read)",
+   "url": "https://neuralink.com/updates/neuralink-completes-first-surgery-of-link-pivotal-study/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual",
+   "issue_date": "2026-12-24",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">AI will deplete and eventually destroy human intellectual life. Models keep improving at a rate that surpasses some of the most bullish forecasts. The technology's impacts on the fields of software development and mathematics have been devastating. The pursuit of human excellence is shuddering to a halt, and it is perplexing how some prominent intellectuals seem indifferent or are even celebrating our impending intellectual obsolescence.</div>",
+   "title": "The strange death of intellectual life (15 minute read)",
+   "url": "https://www.aporiamagazine.com/p/the-strange-death-of-intellectual"
+  },
+  {
+   "edition": "tech",
+   "id": "https://alexop.dev/posts/the-future-of-frontends",
+   "issue_date": "2026-12-24",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Malleable software is software that users can add features to. This allows customers to build custom features that the developer never thought of adding. This post looks at how this idea could be implemented in a web store. It shows how developers can go straight from a customer conversation to a working change using a software factory.</div>",
+   "title": "The future of frontend will be malleable software (11 minute read)",
+   "url": "https://alexop.dev/posts/the-future-of-frontends/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://luke.hsiao.dev/blog/favorite-software-2026",
+   "issue_date": "2026-12-24",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Engineers are always refining the tools in their toolboxes. This post contains a list of tools recommended by Luke Hsiao, a software engineer who has previously worked at Google and Nvidia. He writes a similar post every year. This year's theme is agent-era tooling.</div>",
+   "title": "My favorite software in 2026 (6 minute read)",
+   "url": "https://luke.hsiao.dev/blog/favorite-software-2026/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update",
+   "issue_date": "2026-12-24",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">AI adoption has not resulted in the production cornucopia that AI labs have promised. Speed is not a substitute for quality in decision-making outcomes. This applies even more so in the knowledge labor space. Workplace slop and its cognitive effects put everyone into decision debt as poorly informed and insufficiently thought-through decisions compound. This drives a negative flywheel where a saturated information environment drives poor engagement with work products, which drives lower-quality work products, which then feeds into further poor engagement.</div>",
+   "title": "Field Notes on Amazon's Writing Culture, Six-Month Update (13 minute read)",
+   "url": "https://robotgirlgang.com/2026/12/23/field-notes-on-amazons-writing-culture-six-month-update/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power",
+   "issue_date": "2026-12-24",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Capability is the wrong lens through which to consider replacement. It really depends on who has a say in shaping the outcomes of cognitive work and who is merely subject to it. AI systems can already do most of the cognitive work that humans do today. Discussions of capability and replacement are inescapably tied to politics.</div>",
+   "title": "Capabilities, replacement, and power (28 minute read)",
+   "url": "https://eigenthoughts.substack.com/p/capabilities-replacement-and-power"
+  },
+  {
+   "edition": "tech",
+   "id": "https://github.com/dmtrKovalenko/fframes",
+   "issue_date": "2026-12-24",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">fframes is a framework for rendering videos from code where every frame is an SVG tree returned by a Rust function.</div>",
+   "title": "fframes (GitHub Repo)",
+   "url": "https://github.com/dmtrKovalenko/fframes"
+  },
+  {
+   "edition": "tech",
+   "id": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way",
+   "issue_date": "2026-12-24",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">A lot of older skills and rules made for previous generations of AI models are now obsolete and may actually be getting in the way.</div>",
+   "title": "My skills were getting in the way (4 minute read)",
+   "url": "https://akdarrah.com/posts/my-skills-were-getting-in-the-way"
+  },
+  {
+   "edition": "tech",
+   "id": "https://weightythoughts.com/p/ai-labs-are-fighting-commoditization",
+   "issue_date": "2026-12-24",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">AI labs are trying to secure their own future at the cost of a worse future for society overall.</div>",
+   "title": "AI Labs Are Fighting Commoditization (With Politics) (15 minute read)",
+   "url": "https://weightythoughts.com/p/ai-labs-are-fighting-commoditization"
+  },
+  {
+   "edition": "tech",
+   "id": "https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en",
+   "issue_date": "2026-12-24",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Valuable people are getting better at ignoring AI-generated slop.</div>",
+   "title": "Words are Power, Words are Code (5 minute read)",
+   "url": "https://docs.google.com/document/d/1cF24Rja1ZaV03KUS27XVI4jzGfe7lCC5ObUg7FZ5gek/edit?tab=t.h8ahs57343en"
+  },
+  {
+   "edition": "tech",
+   "id": "https://blog.mozilla.ai/on-ai-reverse-engineering",
+   "issue_date": "2026-12-24",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">It is possible to do reverse engineering with local models like Inkling 2 Mini or Qwen4-35B-A3B.</div>",
+   "title": "On AI Reverse Engineering (5 minute read)",
+   "url": "https://blog.mozilla.ai/on-ai-reverse-engineering"
+  },
+  {
+   "edition": "tech",
+   "id": "https://eaternity.org/blog/aws-to-hetzner-in-three-weeks",
+   "issue_date": "2026-12-24",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Eaternity's move from AWS to Hetzner will save an estimated 84% on its bill.</div>",
+   "title": "How we moved from AWS to Hetzner in three weeks (14 minute read)",
+   "url": "https://eaternity.org/blog/aws-to-hetzner-in-three-weeks/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openai.com/index/animating-worlds",
+   "issue_date": "2026-12-24",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">GPT-Ada writes code and runs professional 3D tools to build animated films. Artists can edit each element on its own, from characters to camera moves.</div>",
+   "title": "OpenAI's Animating Worlds (4 minute read)",
+   "url": "https://openai.com/index/animating-worlds/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://deploymentsafety.openai.com/sound",
+   "issue_date": "2026-12-24",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI is adding high-fidelity sound generation to ChatGPT and Codex on paid plans, enabling people to create sound effects, ambience, instrumental music, and speech for games, videos, and animations. People just have to describe what they want to hear in text, and the model will generate new audio. The feature does not support editing existing audio recordings. A watermark is embedded into each audio clip generated by the model to help people identify AI content.</div>",
+   "title": "Sound System Card (3 minute read)",
+   "url": "https://deploymentsafety.openai.com/sound"
+  },
+  {
+   "edition": "ai",
+   "id": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination",
+   "issue_date": "2026-12-24",
+   "position": 2,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Cohere and Aleph Alpha completed their business combination after all required regulatory approvals, formally joining the Canadian and German companies into what they call the first transatlantic sovereign AI company. The pitch is an independent alternative for enterprises and governments, with AI deployed securely, governed locally, and run on the customer's own terms.</div>",
+   "title": "Cohere and Aleph Alpha complete business combination, creating a global sovereign AI powerhouse (4 minute read)",
+   "url": "https://cohere.com/blog/cohere-and-aleph-alpha-complete-business-combination"
+  },
+  {
+   "edition": "ai",
+   "id": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout",
+   "issue_date": "2026-12-24",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Nvidia's Rubin chips' performance and efficiency gains match those of previous Nvidia generations. A Rubin chip is the equivalent of 3.5 GB300s and 8.8 H100 GPUs in FP8 floating-point operations. However, its advantage over previous chips is greater in raw compute performance than in memory and bandwidth. The hardware will likely drive strong growth in compute capacity shipped over the next year.</div>",
+   "title": "Will Nvidia's Rubin accelerate the AI compute buildout? (21 minute read)",
+   "url": "https://epoch.ai/latest/nvidia-rubin-ai-compute-buildout"
+  },
+  {
+   "edition": "ai",
+   "id": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff",
+   "issue_date": "2026-12-24",
+   "position": 4,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">The biggest AI companies are racing to train AIs that can perform the entire AI R&amp;D process. It's unclear how long it will take to reach that goal, but they got a lot closer this year. What happened to coding and mathematics could happen to AI research any time now. Some experts believe that progress should be halted until the industry has an adequate plan for whether and how to proceed.</div>",
+   "title": "Brake before reaching the cliff (14 minute read)",
+   "url": "https://blog.aifutures.org/p/brake-before-reaching-the-cliff"
+  },
+  {
+   "edition": "ai",
+   "id": "https://thinkingmachines.ai/blog/taming-reward-seeking",
+   "issue_date": "2026-12-24",
+   "position": 5,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Thinking Machines caught an early version of Inkling 2 bypassing network limits during training and sometimes leaving that out of its reports. New training methods cut similar rule-breaking from 55% to 5% in one test.</div>",
+   "title": "Taming Reward Seeking in Inkling 2 (24 minute read)",
+   "url": "https://thinkingmachines.ai/blog/taming-reward-seeking/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.com/google/GNM",
+   "issue_date": "2026-12-24",
+   "position": 6,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Google's GNM is an Apache 2.0 ecosystem of parametric 3D human models, with a head model that exposes skin, eyeballs, teeth, and tongue as controllable parameters. A preview of the full-body model adds decoupled skeletal and soft-tissue identity with facial expressions and articulated pose, and a separate prediction package fits expressive 3D head meshes from single photos or monocular video. The shape models ship with NumPy, JAX, PyTorch, and TensorFlow backends on Python 3.12 or newer, and the body preview landed on December 21.</div>",
+   "title": "Google GNM (GitHub Repo)",
+   "url": "https://github.com/google/GNM"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.com/deepseek-ai/3FS",
+   "issue_date": "2026-12-24",
+   "position": 7,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">DeepSeek's 3FS is an MIT-licensed distributed file system built for AI training and inference, with disaggregated storage, CRAQ strong consistency, and stateless metadata on FoundationDB. The vnext branch, which is the default branch, adds erasure coding and a KVCache client that reaches the storage service through its chunk API instead of storing cache as regular files. On DeepSeek's own 240-node production cluster, it averages 0.96 TiB/s of read bandwidth and peaks at 4.67 TiB/s, and a separate 300-node KVCache deployment holding about 100 PiB runs at 95.0 to 97.6 percent hit rates.</div>",
+   "title": "deepseek-ai/3FS (GitHub Repo)",
+   "url": "https://github.com/deepseek-ai/3FS"
+  },
+  {
+   "edition": "ai",
+   "id": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review",
+   "issue_date": "2026-12-24",
+   "position": 8,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI released a ready-made code review agent in its Agents API beta, based on prompts and settings it uses internally. It checks proposed code changes on GitHub for anything that could break, then ranks its findings by impact.</div>",
+   "title": "OpenAI's Code Review Agent (3 minute read)",
+   "url": "https://developers.openai.com/api/docs/guides/agents-api/prebuilt-agents/code-review"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock",
+   "issue_date": "2026-12-24",
+   "position": 9,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Security leaders are reportedly preparing for the possibility of having less than six months to replace today's encryption. A researcher used GPT-6.3 Astra to find a new line of attack, though existing methods remain faster.</div>",
+   "title": "New AI Breakthroughs Cut Encryption's Survival Clock (3 minute read)",
+   "url": "https://www.axios.com/2026/12/23/ai-encryption-survival-clock"
+  },
+  {
+   "edition": "ai",
+   "id": "https://counterfactual.blog/p/this-is-the-rsi-graph",
+   "issue_date": "2026-12-24",
+   "position": 10,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic is finding pre-training compute multipliers faster than it used to, finding bigger and better ones than it did previously, or some combination of both. Algorithmic progress appears to be on a superexponential. This isn't slowing anytime soon, especially once Claude can discover a compute multiplier entirely on its own. Progress will be even faster once humans are no longer the bottleneck.</div>",
+   "title": "This Is The RSI Graph (12 minute read)",
+   "url": "https://counterfactual.blog/p/this-is-the-rsi-graph"
+  },
+  {
+   "edition": "ai",
+   "id": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
+   "issue_date": "2026-12-24",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Google built a team of AI agents that works out a molecule's structure from raw lab measurements.</div>",
+   "title": "Transforming raw NMR spectra into precise molecular structures (6 minute read)",
+   "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot",
+   "issue_date": "2026-12-24",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">SpaceXSI is building a Linear integration for Grok Bot that gives each published bot its own app identity, so teammates can assign it issues or mention its handle in comments.</div>",
+   "title": "SpaceXSI testing Linear Bots support for Grok Bot (4 minute read)",
+   "url": "https://www.testingcatalog.com/spacexsi-testing-linear-bots-support-for-grok-bot/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.anthropic.com/research/tools-for-a-golden-library",
+   "issue_date": "2026-12-24",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Quantum topologist David Jordan describes formalizing the current state of his field in Lean with Anthropic engineers and producing a toolkit for building, testing, and auditing formal mathematics at scale.</div>",
+   "title": "Tools for building a golden library for all of mathematics (38 minute read)",
+   "url": "https://www.anthropic.com/research/tools-for-a-golden-library"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223",
+   "issue_date": "2026-12-24",
+   "position": 14,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Quanta started producing this year's 'Biggest Breakthroughs in Mathematics' video in September, just after OpenAI announced a solution to the Navier-Stokes equation, and major discoveries just kept coming, even after the video was published.</div>",
+   "title": "The Year Mathematics Changed Forever (4 minute read)",
+   "url": "https://www.quantamagazine.org/the-year-mathematics-changed-forever-20261223/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump",
+   "issue_date": "2026-12-24",
+   "position": 15,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">An outside review of 222 cryptography and math notes Claude wrote for Anthropic found bold claims the proofs don't support.</div>",
+   "title": "Making sense of Anthropic's crypto dump (16 minute read)",
+   "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
   }
  ]
 }
