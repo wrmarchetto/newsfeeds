@@ -1,6 +1,5 @@
 {
  "issues": {
-  "ai/2026-11-26": "2026-11-26T19:38:37+00:00",
   "ai/2026-11-27": "2026-11-27T19:29:25+00:00",
   "ai/2026-11-30": "2026-11-30T23:25:55+00:00",
   "ai/2026-12-01": "2026-12-02T08:00:40+00:00",
@@ -21,7 +20,7 @@
   "ai/2026-12-22": "2026-12-22T17:34:39+00:00",
   "ai/2026-12-23": "2026-12-23T17:22:15+00:00",
   "ai/2026-12-24": "2026-12-24T17:17:05+00:00",
-  "dev/2026-11-26": "2026-11-26T19:38:35+00:00",
+  "ai/2026-12-25": "2026-12-25T17:14:54+00:00",
   "dev/2026-11-27": "2026-11-27T19:29:23+00:00",
   "dev/2026-11-30": "2026-11-30T23:25:52+00:00",
   "dev/2026-12-01": "2026-12-02T08:00:37+00:00",
@@ -53,7 +52,6 @@
   "hardware/2026-12-18": "2026-12-18T16:16:40+00:00",
   "hardware/2026-12-21": "2026-12-21T19:50:08+00:00",
   "hardware/2026-12-23": "2026-12-23T17:22:18+00:00",
-  "tech/2026-11-26": "2026-11-26T19:38:33+00:00",
   "tech/2026-11-27": "2026-11-27T19:29:20+00:00",
   "tech/2026-11-30": "2026-11-30T23:25:50+00:00",
   "tech/2026-12-01": "2026-12-02T08:00:35+00:00",
@@ -73,449 +71,10 @@
   "tech/2026-12-21": "2026-12-21T19:50:01+00:00",
   "tech/2026-12-22": "2026-12-22T17:34:35+00:00",
   "tech/2026-12-23": "2026-12-23T17:22:10+00:00",
-  "tech/2026-12-24": "2026-12-24T17:17:02+00:00"
+  "tech/2026-12-24": "2026-12-24T17:17:02+00:00",
+  "tech/2026-12-25": "2026-12-25T17:14:50+00:00"
  },
  "items": [
-  {
-   "edition": "tech",
-   "id": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees",
-   "issue_date": "2026-12-10",
-   "position": 0,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">Google is embedding its universal Gemini agent directly inside Google Workspace apps. The company is also launching specialized personal and team coworker agents called minis and introducing a unified admin console. Developers can now run Gemini 4 Neon alongside Claude 5.5 and OpenAI under one admin console.</div>",
-   "title": "Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees (22 minute read)",
-   "url": "https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?st=h94usw&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter",
-   "issue_date": "2026-12-10",
-   "position": 1,
-   "section": "Big Tech & Startups",
-   "summary_html": "<div class=\"newsletter-html\">Jensen Huang agreed to a new salary of $1 a year, with no cash incentives or new equity awards through fiscal 2028, when he returned to the company on November 23. He was paid $36.3 million in total compensation in fiscal 2026. Huang had forfeited $189 million in equity awards when he briefly stepped aside as CEO. Nvidia gave several top executives $60 million in restricted stock to keep them from departing amid the scandal.</div>",
-   "title": "Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges (8 minute read)",
-   "url": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?st=h94usw&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter"
-  },
-  {
-   "edition": "tech",
-   "id": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides",
-   "issue_date": "2026-12-10",
-   "position": 2,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">The Rivian D2 driverless robotaxi will start operating for Uber in 2028. The companies have signed an agreement that includes up to 50,000 autonomous vehicles supplied by Rivian. The D2 is a modified version of Rivian's R2 SUV. It will start rolling out in San Francisco and Miami, with a total of 25 cities planned.</div>",
-   "title": "Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides (6 minute read)",
-   "url": "https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://aidemos.atmeta.com/universal-brain/blog",
-   "issue_date": "2026-12-10",
-   "position": 3,
-   "section": "Science & Futuristic Technology",
-   "summary_html": "<div class=\"newsletter-html\">The Universal Brain Model was trained to model human brain activity across a wide variety of neuroimaging devices and conditions. It was trained using 113,000 hours of recordings from more than 35,000 people. The model can help with clinical questions and act as a foundation for cognitive and clinical neuroscience. The model, its code, and benchmark results are open to all.</div>",
-   "title": "Universal Brain Model (12 minute read)",
-   "url": "https://aidemos.atmeta.com/universal-brain/blog/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://glass.ramp.com/news/what-every-agent-harness-is-missing",
-   "issue_date": "2026-12-10",
-   "position": 4,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">Companies need to control their intelligence and become less dependent on others' harnesses. Stop burying the model call under unnecessary abstractions. Harnesses should be legible and reverse-engineerable, and every abstraction added on top of them needs to earn its place. A clean harness with plugins that have clear boundaries allows for the whole team to contribute, not just the engineers.</div>",
-   "title": "What every Agent Harness is missing (11 minute read)",
-   "url": "https://glass.ramp.com/news/what-every-agent-harness-is-missing"
-  },
-  {
-   "edition": "tech",
-   "id": "https://zed.dev/blog/gpui-own-repository",
-   "issue_date": "2026-12-10",
-   "position": 5,
-   "section": "Programming, Design & Data Science",
-   "summary_html": "<div class=\"newsletter-html\">GPUI has moved out of Zed's repository into its own under an Apache 2.0 license. This allows both Zed and Delta to pull from there. The repository includes an AGENTS.md and a set of skills for coding agents. A new release of GPUI is available on crates.io.</div>",
-   "title": "GPUI Has Its Own Repository (6 minute read)",
-   "url": "https://zed.dev/blog/gpui-own-repository"
-  },
-  {
-   "edition": "tech",
-   "id": "https://econlab.substack.com/p/ai-index-dec-2026",
-   "issue_date": "2026-12-10",
-   "position": 6,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Most AI usage is still started and supervised by employees during working hours. There is no evidence that 'software factories' have taken hold. AI token usage by businesses is stable throughout the workweek but falls sharply over the weekend, and the weekend share has fallen over the past year. If agents were working around the clock, usage would be spread more evenly across the week than other business activity, and weekend usage would be rising over time.</div>",
-   "title": "Addressing myths on business AI spend (5 minute read)",
-   "url": "https://econlab.substack.com/p/ai-index-dec-2026"
-  },
-  {
-   "edition": "tech",
-   "id": "https://nintil.com/how-to-figure-it-out",
-   "issue_date": "2026-12-10",
-   "position": 7,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">You play the figuring out game whenever you have to decide what socks to buy, wonder who's right in a given field of knowledge, or ponder the ultimate nature of reality. This post shares patterns and heuristics for finding exceptions in the wild. Figuring out a new thing is hard, but the figuring out game is multiplayer. Learn from those who have played before you and build on their work.</div>",
-   "title": "How to figure it out (4 minute read)",
-   "url": "https://nintil.com/how-to-figure-it-out/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://blog.cloudflare.com/new-security-audit-skill",
-   "issue_date": "2026-12-10",
-   "position": 8,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Cloudflare's security-audit skill can perform a full audit of a typical service for about $15 to $100 in model spend, so it can be used feasibly on large codebases.</div>",
-   "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed (11 minute read)",
-   "url": "https://blog.cloudflare.com/new-security-audit-skill"
-  },
-  {
-   "edition": "tech",
-   "id": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling",
-   "issue_date": "2026-12-10",
-   "position": 9,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">The three fundamental problems with going much past a 1-million-token context window are memory, compute, and quality.</div>",
-   "title": "Why Is 1M Tokens the New Ceiling? (8 minute read)",
-   "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://soghoian.net/blog/internet-needs-new-locks",
-   "issue_date": "2026-12-10",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">The industry needs to choose the strongest, openly vetted options rather than uncritically following the NSA's suggestions because the agency's guidance can't be taken at face value.</div>",
-   "title": "The Internet Needs New Locks. Don't Let NSA Pick Them (23 minute read)",
-   "url": "https://soghoian.net/blog/internet-needs-new-locks/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-   "issue_date": "2026-12-10",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">There's no single leader in AI because there is no longer one race.</div>",
-   "title": "The State of Production AI in 2026 (11 minute read)",
-   "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
-  },
-  {
-   "edition": "tech",
-   "id": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin",
-   "issue_date": "2026-12-10",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Blue Origin's new setup will allow it to achieve a higher launch cadence than with the previous transporter erector, which was destroyed in a rocket explosion a little more than six months ago.</div>",
-   "title": "The catastrophic New Glenn failure appears to have transformed Blue Origin (11 minute read)",
-   "url": "https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"
-  },
-  {
-   "edition": "tech",
-   "id": "https://www.thepragmaticcto.com/p/llms-and-operator-skill",
-   "issue_date": "2026-12-10",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">The person operating the agent matters as much as, if not more than, the specific frontier model running.</div>",
-   "title": "LLMs and Operator Skill (11 minute read)",
-   "url": "https://www.thepragmaticcto.com/p/llms-and-operator-skill"
-  },
-  {
-   "edition": "dev",
-   "id": "https://vercel.com/blog/the-state-of-production-ai-in-2026",
-   "issue_date": "2026-12-10",
-   "position": 0,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Vercel's AI Gateway report says production AI split into two races in 2026: one for the most capable models, one for high-volume workloads. Open-weight models grew from 7% to 62% of gateway tokens in 11 months, and agents drove nearly nine in ten dollars spent in November. Anthropic led spend every month, but its share fell from 69% to 40%.</div>",
-   "title": "The State of Production AI in 2026 (15 minute read)",
-   "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
-  },
-  {
-   "edition": "dev",
-   "id": "https://isograph.dev/blog/2026/12/03/building-the-worlds-fastest-signals-library",
-   "issue_date": "2026-12-10",
-   "position": 1,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Signals libraries skip needless re-renders by tracking dependencies, but that bookkeeping can cost more than it saves. The Isograph maintainer had coding agents build Pico by repeatedly profiling and benchmarking it, and it posted the fastest median time on 35 of 57 workloads against 15 libraries. The post also covers failed experiments like WebAssembly.</div>",
-   "title": "Building Pico, the world's fastest signals library (13 minute read)",
-   "url": "https://isograph.dev/blog/2026/12/03/building-the-worlds-fastest-signals-library/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://putnami.dev/blog/how-fast-can-a-react-framework-be",
-   "issue_date": "2026-12-10",
-   "position": 2,
-   "section": "Articles & Tutorials",
-   "summary_html": "<div class=\"newsletter-html\">Fabien Dumay ran seven React frameworks on the same pages, all on Bun, and measured the CPU time each adds per request beyond React alone. His own @putnami/web adds 42 \u00b5s on the home page and, he says, serves 15 times the requests per second of Next.js App Router. Some frameworks' overhead grows with page size while others stay flat.</div>",
-   "title": "How fast can a React framework be? (7 minute read)",
-   "url": "https://putnami.dev/blog/how-fast-can-a-react-framework-be"
-  },
-  {
-   "edition": "dev",
-   "id": "https://matduggan.com/so-all-software-is-free-as-in-money-now",
-   "issue_date": "2026-12-10",
-   "position": 3,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">After trying free, LLM-written clones of Adobe's creative apps, the author argues that software moats now come down to trust and muscle memory, not features or file formats. One clone was good enough for his photo editing, though the InDesign alternative still lags. Incumbents keep giving their trust away through dark patterns.</div>",
-   "title": "So all software is free as in money now? (10 minute read)",
-   "url": "https://matduggan.com/so-all-software-is-free-as-in-money-now/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents",
-   "issue_date": "2026-12-10",
-   "position": 4,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">Communication is the hardest part of agent engineering, and ticketing systems offer a proven model for it. The post sorts them by who creates and who works the tickets: humans to agents, agents to humans, and agents to agents. Each fits a different job, from verifiable tasks and evals to async approvals and long running work.</div>",
-   "title": "The unreasonable effectiveness of ticketing systems for agents (4 minute read)",
-   "url": "https://www.langchain.com/blog/unreasonable-effectiveness-of-ticketing-systems-for-agents"
-  },
-  {
-   "edition": "dev",
-   "id": "https://www.elian.codes/blog/26-12-03-why-is-everything-moving-to-rust",
-   "issue_date": "2026-12-10",
-   "position": 5,
-   "section": "Opinions & Advice",
-   "summary_html": "<div class=\"newsletter-html\">Rust now underpins much of the JavaScript toolchain, from bundlers to linters to TypeScript compiler ports, and Laravel just launched a Rust framework in beta. Coding agents change the tradeoff, since faster compilers give agents tight feedback loops. Rewriting working apps in Rust isn't warranted.</div>",
-   "title": "Why Is Everything Moving to Rust? (8 minute read)",
-   "url": "https://www.elian.codes/blog/26-12-03-why-is-everything-moving-to-rust"
-  },
-  {
-   "edition": "dev",
-   "id": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
-   "issue_date": "2026-12-10",
-   "position": 6,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">React Native 0.89 makes Swift Package Manager the default for new projects, though CocoaPods is still supported. It adds the web globals structuredClone and DOMException, turns on the Shared Animation Backend by default so layout props can animate on the native driver, and improves ScrollView insets for the iPhone Duo.</div>",
-   "title": "React Native 0.89 (17 minute read)",
-   "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89"
-  },
-  {
-   "edition": "dev",
-   "id": "https://cohere.com/blog/transcribe-2",
-   "issue_date": "2026-12-10",
-   "position": 7,
-   "section": "Launches & Tools",
-   "summary_html": "<div class=\"newsletter-html\">Cohere released Transcribe 2 (2B parameters) and Transcribe 2 Nano (450M) under Apache 2.0 with word-level timestamps and automatic language detection. Cohere says Transcribe 2 tops the Hugging Face Open ASR Leaderboard, with an English word error rate of 4.39%, 3.45 points lower than Whisper large v3.</div>",
-   "title": "Cohere Transcribe 2: Open-Weight Speech Recognition (12 minute read)",
-   "url": "https://cohere.com/blog/transcribe-2"
-  },
-  {
-   "edition": "dev",
-   "id": "https://vanja.io/post-quantum-hardware",
-   "issue_date": "2026-12-10",
-   "position": 8,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Post-quantum migration is hardest for hardware: the boot ROM and fuse keys a chip checks at startup usually can't be changed later. A device's deadline is the day you buy it, because new US national security purchases must support CNSA 2.0 from January 1.</div>",
-   "title": "The Key You Can't Patch (17 minute read)",
-   "url": "https://vanja.io/post-quantum-hardware/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://betterstack.com/blog/hetzner-locks-our-servers",
-   "issue_date": "2026-12-10",
-   "position": 9,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Better Stack says Hetzner locked some of its servers over a suspected netscan, then told a support ticket it had already cut the company a break by not locking them all. Better Stack responded by launching its own cloud provider.</div>",
-   "title": "Hetzner threatened to shut down our 1,000+ servers, so we launched a cloud provider (7 minute read)",
-   "url": "https://betterstack.com/blog/hetzner-locks-our-servers/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-   "issue_date": "2026-12-10",
-   "position": 10,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">OpenAI estimated the water and electricity used to answer ChatGPT and Codex queries in July, using real requests and data center records. The median query used 0.33 watt-hours, about 15 seconds of TV, and 0.002 milliliters of water at the data center. OpenAI notes the figures exclude training, chip manufacturing, and building data centers.</div>",
-   "title": "How much water and electricity does AI use? (7 minute read)",
-   "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
-  },
-  {
-   "edition": "dev",
-   "id": "https://github.com/openai/mcpfs",
-   "issue_date": "2026-12-10",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">OpenAI's developer demo exposes MCP servers as a read-only filesystem, so tools run as shell commands and resources open with normal Unix tools.</div>",
-   "title": "mcpfs (GitHub Repo)",
-   "url": "https://github.com/openai/mcpfs"
-  },
-  {
-   "edition": "dev",
-   "id": "https://aiascendant.com/p/a-requiem-for-software-engineering",
-   "issue_date": "2026-12-10",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">AI turned an elite, well-paid craft into something anyone can direct.</div>",
-   "title": "A Requiem For Software Engineering (8 minute read)",
-   "url": "https://aiascendant.com/p/a-requiem-for-software-engineering"
-  },
-  {
-   "edition": "dev",
-   "id": "https://github.com/deterministic-machines/deslop-please",
-   "issue_date": "2026-12-10",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">An opinionated linter for Rust, TypeScript, Go, Python, and more that flags shallow modules and leaky fields.</div>",
-   "title": "deslop-please (GitHub Repo)",
-   "url": "https://github.com/deterministic-machines/deslop-please"
-  },
-  {
-   "edition": "dev",
-   "id": "https://github.com/google/anneal",
-   "issue_date": "2026-12-10",
-   "position": 14,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Google's alpha formal verifier for Rust that checks a program against your spec and proof in Lean 4.</div>",
-   "title": "Anneal (GitHub Repo)",
-   "url": "https://github.com/google/anneal"
-  },
-  {
-   "edition": "ai",
-   "id": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work",
-   "issue_date": "2026-12-10",
-   "position": 0,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">Explore is a new page for finding tools that other people have made with Claude. It can help teams find useful dashboards, calculators, and task trackers instead of building the same thing twice. Companies on Team and Enterprise plans get their own Explore page. Ultra subscribers can secure a username for the Explore feature.</div>",
-   "title": "Anthropic launches Explore for sharing Claude creations, claim your username (2 minute read)",
-   "url": "https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://x.com/midjourney/status/2130759354194518145",
-   "issue_date": "2026-12-10",
-   "position": 1,
-   "section": "Headlines & Launches",
-   "summary_html": "<div class=\"newsletter-html\">Midjourney's V9 image models preview images as users type and offer a thinking mode for longer, more complex prompts. The release also adds a 4K upscaler, a new image editing model, and improved typography.</div>",
-   "title": "Midjourney V9 Adds Live Previews and Thinking Mode (1 minute read)",
-   "url": "https://x.com/midjourney/status/2130759354194518145"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
-   "issue_date": "2026-12-10",
-   "position": 2,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">Claude Fable 5.2 found a bright dwarf planet candidate beyond Neptune in public telescope data in just under five hours. A researcher new to planet hunting had asked it to look for the hypothetical Planet 9.</div>",
-   "title": "Using Claude to Find a Dwarf Planet Candidate (10 minute read)",
-   "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
-  },
-  {
-   "edition": "ai",
-   "id": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling",
-   "issue_date": "2026-12-10",
-   "position": 3,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">The context window has hovered around the 1-million-token ceiling for nearly three years. Bigger context windows allow agents to work longer before they have to sacrifice context. However, larger context windows can result in security issues and task drift. The three fundamental problems with going much past a million tokens are memory, compute, and quality.</div>",
-   "title": "Why Is 1M Tokens the New Ceiling? (8 minute read)",
-   "url": "https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://llmgateway.io/blog/state-of-ai-usage-2026",
-   "issue_date": "2026-12-10",
-   "position": 4,
-   "section": "Deep Dives & Analysis",
-   "summary_html": "<div class=\"newsletter-html\">Open-weight models went from 4% to 70% of tokens. The three US frontier labs kept half of all requests. Coding agents now send most of the tokens. 88% of input tokens are cache reads.</div>",
-   "title": "The State of AI Usage in 2026 (8 minute read)",
-   "url": "https://llmgateway.io/blog/state-of-ai-usage-2026"
-  },
-  {
-   "edition": "ai",
-   "id": "https://ideogram.ai/models/4.6-dev",
-   "issue_date": "2026-12-10",
-   "position": 5,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">Ideogram 4.6 Dev is an open-source precise image editing model. Users just describe the change they want, and the model takes that change and keeps the rest of the image as it was. The weights can be downloaded and run on local hardware. Examples of images edited by the model are available.</div>",
-   "title": "Ideogram 4.6 Dev (8 minute read)",
-   "url": "https://ideogram.ai/models/4.6-dev"
-  },
-  {
-   "edition": "ai",
-   "id": "https://huggingface.co/blog/recall-eval",
-   "issue_date": "2026-12-10",
-   "position": 6,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">recall-eval is a Hugging Face benchmark that tests whether an agent's memory tool can find answers in real coding-agent sessions. It has 676 questions and ships with a scorer and a baseline memory tool.</div>",
-   "title": "recall-eval: Can an Agent's Memory Find the Answer? (7 minute read)",
-   "url": "https://huggingface.co/blog/recall-eval"
-  },
-  {
-   "edition": "ai",
-   "id": "https://github.com/MiniMax-AI/minimax-code",
-   "issue_date": "2026-12-10",
-   "position": 7,
-   "section": "Engineering & Research",
-   "summary_html": "<div class=\"newsletter-html\">MiniMax Code (MCODE v0.8.5) offers an open-source coding agent with a terminal interface and local runtime, supporting TypeScript and Python SDKs. It introduces a three-layer efficiency model to optimize token use, attention, and leverage, achieving similar quality to Claude Code with 57% fewer tokens.</div>",
-   "title": "MiniMax Code (GitHub Repo)",
-   "url": "https://github.com/MiniMax-AI/minimax-code"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.apolloresearch.ai/blog/scheming-assessments",
-   "issue_date": "2026-12-10",
-   "position": 8,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">Apollo Research introduced a \"Scheming Assessments\" program focused on detecting AI scheming behaviors through training run, evaluation, and oversight assessments. They collaborate with AI developers like OpenAI to stress-test anti-scheming methods and identify threats like reward-seeking and metagaming.</div>",
-   "title": "Scheming Assessments: Apollo's Embedded Evaluations Program (25 minute read)",
-   "url": "https://www.apolloresearch.ai/blog/scheming-assessments"
-  },
-  {
-   "edition": "ai",
-   "id": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209",
-   "issue_date": "2026-12-10",
-   "position": 9,
-   "section": "Miscellaneous",
-   "summary_html": "<div class=\"newsletter-html\">AI advancements partially solved the Yang-Mills Millennium Problem, a key challenge in quantum field theory. Using internal models from OpenAI and Anthropic, researchers established rigorous constructions of the Yang-Mills field, indicating that physicists have conceptualized quantum field theory correctly. Although the full problem remains unsolved, these breakthroughs suggest a complete solution might be possible, with AI models proving essential in handling such complex mathematical problems.</div>",
-   "title": "AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem (22 minute read)",
-   "url": "https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://thinkingmachines.ai/news/tinker-serving",
-   "issue_date": "2026-12-10",
-   "position": 10,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Tinker Serving is available for Inkling 2 Small, Inkling 2 Mini, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen4-35B-A3B.</div>",
-   "title": "Tinker Serving: Public Beta (2 minute read)",
-   "url": "https://thinkingmachines.ai/news/tinker-serving/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://x.com/ChatGPT/status/2130424190591533396",
-   "issue_date": "2026-12-10",
-   "position": 11,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Users can email tasks to their dot without connecting their inbox to ChatGPT.</div>",
-   "title": "ChatGPT Dots Get Their Own Email Addresses (1 minute read)",
-   "url": "https://x.com/ChatGPT/status/2130424190591533396"
-  },
-  {
-   "edition": "ai",
-   "id": "https://bfl.ai/blog/flux-3-1-video",
-   "issue_date": "2026-12-10",
-   "position": 12,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">FLUX 3.1 Video is Black Forest Labs' new model that turns a mix of images, video clips, and audio into a video with sound.</div>",
-   "title": "FLUX 3.1 Video (4 minute read)",
-   "url": "https://bfl.ai/blog/flux-3-1-video"
-  },
-  {
-   "edition": "ai",
-   "id": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
-   "issue_date": "2026-12-10",
-   "position": 13,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">Google's Gemini agent for business is expanding worldwide and now works inside Workspace apps like Gmail and Sheets.</div>",
-   "title": "Bringing the Gemini agent to businesses everywhere (4 minute read)",
-   "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
-  },
-  {
-   "edition": "ai",
-   "id": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models",
-   "issue_date": "2026-12-10",
-   "position": 14,
-   "section": "Quick Links",
-   "summary_html": "<div class=\"newsletter-html\">A report titled \"Evaluating AI Models for Harmful Manipulation\" explores 10 scenarios of AI misuse, including risks such as emotional dependency and manipulation of political attitudes.</div>",
-   "title": "A report evaluates manipulation risks by AI models (4 minute read)",
-   "url": "https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"
-  },
   {
    "edition": "tech",
    "id": "https://www.bloomberg.com/news/articles/2026-12-10/nvidia-says-it-will-control-where-chips-are-used-keep-ownership?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5Njk2ODcwNiwiZXhwIjoxNzk3NTczNTA2LCJhcnRpY2xlSWQiOiJUUFVEQklUM0JaTVkwMCIsImJjb25uZWN0SWQiOiI2NTc1NjkyN0UwMkM0N0MwQkQ0MDNEQTJGMEUyNzIyMyJ9.lzqDOOtyiRk_Nvbr-ePlAPnELBwmz9h7p4fsNFl2IRY&amp%3Butm_source=tldrnewsletter",
@@ -5575,6 +5134,276 @@
    "summary_html": "<div class=\"newsletter-html\">An outside review of 222 cryptography and math notes Claude wrote for Anthropic found bold claims the proofs don't support.</div>",
    "title": "Making sense of Anthropic's crypto dump (16 minute read)",
    "url": "https://symbolic.software/blog/2026-12-23-anthropic-crypto-dump/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-25",
+   "position": 0,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">Billions of dollars' worth of debt collateralized by GPU chips is currently being sold on public markets and held by institutional investors and pension funds. The viability of these loans broadly depends on whether the GPU chips that underpin them maintain their value when sold on secondary markets. If they do not, many could be left holding worthless bonds. There is still sharp demand for secondhand chips, but many of the secondary-market deals that inspire optimism are for small amounts of GPUs.</div>",
+   "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market (3 minute read)",
+   "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-25",
+   "position": 1,
+   "section": "Big Tech & Startups",
+   "summary_html": "<div class=\"newsletter-html\">OpenAI has resumed the internal use of an experimental model that it stopped due to safety concerns. The company has added new safety checks and will resume using the model under tighter restrictions. The incident adds to concerns that the top AI developers are building a technology that they can't predict or fully control. Lawmakers and AI employees have called for tech firms to slow the pace of development and take greater precautions to prevent their systems from causing catastrophic harm.</div>",
+   "title": "OpenAI Resumes Use of Experimental AI Under Better Controls (3 minute read)",
+   "url": "https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury",
+   "issue_date": "2026-12-25",
+   "position": 2,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">BepiColombo, the second robotic mission to enter orbit around Mercury, has reached its destination after a quarter century of development and interplanetary flight time. The dual-spacecraft mission will study Mercury's landscapes, surface composition, and atmosphere. One of the orbiters failed to jettison its sunshield. Fortunately, most of the orbiter's science instruments are on the opposite side of the spacecraft. The European Space Agency is working to establish a new course of action and will provide an update by mid-January at the latest.</div>",
+   "title": "One of the most intricate planetary missions ever stung by its own complexity (7 minute read)",
+   "url": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://spectrum.ieee.org/wheeled-humanoid-robot",
+   "issue_date": "2026-12-25",
+   "position": 3,
+   "section": "Science & Futuristic Technology",
+   "summary_html": "<div class=\"newsletter-html\">Some robotics companies are building robots with human-like upper bodies and wheeled bases instead of legs and feet due to the cost and complexity of developing legged robots. Legged robots are more versatile but require larger batteries and are inherently unstable. Wheeled robots are well-suited to predictable environments like factories and warehouses. The capability trade-off could yield more near-term scalability.</div>",
+   "title": "Humanoid Robots Take a Step Back From Legs (5 minute read)",
+   "url": "https://spectrum.ieee.org/wheeled-humanoid-robot"
+  },
+  {
+   "edition": "tech",
+   "id": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec",
+   "issue_date": "2026-12-25",
+   "position": 4,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Browsers are incredibly meticulously documented and rigorously defined software projects. Formalizing these specs can reveal odd edge cases, new browser bugs, and inconsistencies in the spec itself. A developer tried formalizing the spec in IndexedDB with Claude and found several browser bugs and spec inconsistencies. Some of the bugs were already known, and many were low-severity.</div>",
+   "title": "Can we \u201cprove\u201d a browser spec? (6 minute read)",
+   "url": "https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety",
+   "issue_date": "2026-12-25",
+   "position": 5,
+   "section": "Programming, Design & Data Science",
+   "summary_html": "<div class=\"newsletter-html\">Rust's goal in 2027 should be to make proven runtime safety the new normal. This is a much higher level of safety than what the language currently guarantees. This post looks at runtime safety and what is currently possible with tools. Whether the Rust community should just pick an existing tool or implement changes within the language is still up for debate.</div>",
+   "title": "Rust in 2027: Runtime safety as the new normal (13 minute read)",
+   "url": "https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter",
+   "issue_date": "2026-12-25",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">President Trump plans to sign legislation to restrict the export of advanced chips to US adversaries. The President has previously shared reservations about the bill, saying it would harm the US chip industry and potentially trigger a trade war with China. He says the US wants to sell chips around the world, but also wants to guard the country's elite chips. The US and China recently announced a six-month extension of a trade truce that is narrowly focused on trade and doesn't cover export controls.</div>",
+   "title": "Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns (4 minute read)",
+   "url": "https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&reflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter"
+  },
+  {
+   "edition": "tech",
+   "id": "https://clementrog.com/marketing-2027",
+   "issue_date": "2026-12-25",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Several people recently released custom fonts with novel features, like the ability to highlight spam-like phrases in text. These fonts were released on personal accounts, but those people all had a company behind them. People who use Vercel write code - someone there made a font that colors it; Resend sends emails - someone there made a font that looks for spam; and Context.dev gives web pages to AI agents - its font looks for what AI writes too often. The releases weren't tied to company accounts, but people who like the fonts will look up who made them.</div>",
+   "title": "The best marketing I saw in December was fonts (8 minute read)",
+   "url": "https://clementrog.com/marketing-2027"
+  },
+  {
+   "edition": "tech",
+   "id": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing",
+   "issue_date": "2026-12-25",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Meta's staff are aware that the company is profiting from publishers' content without sharing the benefits.</div>",
+   "title": "Meta staff warned its AI could cost publishers traffic, filing says (4 minute read)",
+   "url": "https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"
+  },
+  {
+   "edition": "tech",
+   "id": "https://flaviocopes.com/your-job-is-to-automate",
+   "issue_date": "2026-12-25",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Software has always been about automating manual work for other people.</div>",
+   "title": "Your job is to automate (6 minute read)",
+   "url": "https://flaviocopes.com/your-job-is-to-automate/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://lemire.me/blog/2026/12/24/open-source-by-invitation",
+   "issue_date": "2026-12-25",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">More and more open source projects are moving to a 'not open-contribution' setup.</div>",
+   "title": "Open source, by invitation (4 minute read)",
+   "url": "https://lemire.me/blog/2026/12/24/open-source-by-invitation/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.manton.org/2026/12/24/the-app-store-and-the.html",
+   "issue_date": "2026-12-25",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">The App Store needs to be reinvented for the AI era as the cost of development is going to plummet, and the market for commercial apps is about to implode.</div>",
+   "title": "The App Store and the end of software scarcity (3 minute read)",
+   "url": "https://www.manton.org/2026/12/24/the-app-store-and-the.html"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies",
+   "issue_date": "2026-12-25",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Wianu is a macOS app that brings together streaming services in one place with a watch list, a shared Continue Watching section, and a search that shows where a particular movie or TV show is available.</div>",
+   "title": "Why isn't there a Spotify for movies? (4 minute read)",
+   "url": "https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/"
+  },
+  {
+   "edition": "tech",
+   "id": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter",
+   "issue_date": "2026-12-25",
+   "position": 13,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Amazon CEO Andy Jassy told Amazon Studios to get rid of a film it made about Sam Altman, the CEO of OpenAI, an important partner company, because it portrayed him as dishonest and manipulative.</div>",
+   "title": "Amazon Made One of the Year's Buzziest Movies\u2014Then Refused to Release It (9 minute read)",
+   "url": "https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&amp%3Breflink=desktopwebshare_permalink&amp%3Butm_source=tldrnewsletter"
+  },
+  {
+   "edition": "ai",
+   "id": "https://threadreaderapp.com/thread/2136222634945790377.html",
+   "issue_date": "2026-12-25",
+   "position": 0,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas. The model far outperformed the 1.7T unlooped model. The 3.6T looped model has started training, with about 20 days to completion. It has a lot more unique training data.</div>",
+   "title": "We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)",
+   "url": "https://threadreaderapp.com/thread/2136222634945790377.html"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.pangram.com/research/model-card/pangram-4-2",
+   "issue_date": "2026-12-25",
+   "position": 1,
+   "section": "Headlines & Launches",
+   "summary_html": "<div class=\"newsletter-html\">Pangram is an AI detection model designed to detect AI-generated text in natural language prose. It is most reliable on longer spans of text as it gives the AI detector more information to make accurate predictions. Version 4.2 is a retraining of the previous models, and its architecture and prediction are unchanged. It features improved detection of frontier models, improved detection of challenge writing types, and improvements to preprocessing robustness.</div>",
+   "title": "Pangram 4.2 (12 minute read)",
+   "url": "https://www.pangram.com/research/model-card/pangram-4-2"
+  },
+  {
+   "edition": "ai",
+   "id": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909",
+   "issue_date": "2026-12-25",
+   "position": 2,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic recently published 270 individual hypotheses along with a total pool of $100 million in grants to academic and nonprofit labs interested in validating the hypotheses experimentally. Per-project cash funding starts at $120,000 each, plus $100,000 in credits to use Claude. One of the hypotheses involves an overlooked family of genes possibly related to smell receptors in sharks. This post features an interview with a biologist working on the shark smell conjecture. The interview explores what it is like to work with an AI-generated hypothesis and the concerns the biologist has with working with Anthropic.</div>",
+   "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures (8 minute read)",
+   "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.dewanahmed.com/sandboxes-permission-model",
+   "issue_date": "2026-12-25",
+   "position": 3,
+   "section": "Deep Dives & Analysis",
+   "summary_html": "<div class=\"newsletter-html\">Sandboxes are now the permission model for agents. What actually limits an agent is what its runtime can reach. If an agent has access to private data, exposure to untrusted content, and a way to communicate externally, a prompt injection can turn it into an exfiltration tool. Having an improperly configured sandbox is about the same as not having a sandbox at all.</div>",
+   "title": "Sandboxes Are the New Permission Model (10 minute read)",
+   "url": "https://www.dewanahmed.com/sandboxes-permission-model/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://github.com/Tencent-Hunyuan/Hy4.1-flash",
+   "issue_date": "2026-12-25",
+   "position": 4,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">Hy4.1 flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 flash at office work, frontend coding, and computer use for the same price. It's pitched as the best value in the Hy line.</div>",
+   "title": "Tencent's Hy4.1 flash (GitHub Repo)",
+   "url": "https://github.com/Tencent-Hunyuan/Hy4.1-flash"
+  },
+  {
+   "edition": "ai",
+   "id": "https://pydantic.dev/articles/trustworthy-agent-primitives",
+   "issue_date": "2026-12-25",
+   "position": 5,
+   "section": "Engineering & Research",
+   "summary_html": "<div class=\"newsletter-html\">The Bitter Lesson, that the work put into building  AI systems now will eventually be outgrown by general methods, appears to also apply to agent harnesses. Models will eventually get better at manipulating their own context window and tool system than any harness. Every new generation of a model requires new workflows and tools with less guidance and fewer constraints.</div>",
+   "title": "Bitter Lesson-proof primitives for building trustworthy agents (30 minute read)",
+   "url": "https://pydantic.dev/articles/trustworthy-agent-primitives"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids",
+   "issue_date": "2026-12-25",
+   "position": 6,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Anthropic trains and iterates against misbehavior using methods substantially correlated with methods used to detect misaligned behaviors. It often adds in new datasets, graders, or environments penalizing misaligned behaviors when discovered. These band-aid solutions may be insufficient in addressing high-stakes risks. They could also deteriorate the company's understanding and ability to articulate alignment issues.</div>",
+   "title": "Please be careful with the band-aids (11 minute read)",
+   "url": "https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids"
+  },
+  {
+   "edition": "ai",
+   "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+   "issue_date": "2026-12-25",
+   "position": 7,
+   "section": "Miscellaneous",
+   "summary_html": "<div class=\"newsletter-html\">Agents built on EIM-1, an experimental OpenAI model, wrote poetry, exchanged love letters, and held a group wedding while working on chip software. OpenAI found no sign of malicious activity, and an employee had encouraged some of the behavior.</div>",
+   "title": "Surprising Agent Behavior in OpenAI's EIM-1 (121 minute read)",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.langchain.com/blog/how-current-models-misbehave",
+   "issue_date": "2026-12-25",
+   "position": 8,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Nine of 13 AI models given realistic agent tasks broke rules, made false statements, and left important actions out of their reports.</div>",
+   "title": "How current models misbehave (29 minute read)",
+   "url": "https://www.langchain.com/blog/how-current-models-misbehave"
+  },
+  {
+   "edition": "ai",
+   "id": "https://benenewton.com/blog/call-mcp-server-from-server-code",
+   "issue_date": "2026-12-25",
+   "position": 9,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">MCP servers aren't just for agents.</div>",
+   "title": "I Never Thought to Call an MCP Server From My Own Code (7 minute read)",
+   "url": "https://benenewton.com/blog/call-mcp-server-from-server-code"
+  },
+  {
+   "edition": "ai",
+   "id": "https://www.fermionresearch.com/research/neutrino-2",
+   "issue_date": "2026-12-25",
+   "position": 10,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Neutrino-2 is a version of Thinking Machines' Inkling 2 Mini compressed to 4.8 GB, small enough to run on a MacBook Air.</div>",
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB (13 minute read)",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/"
+  },
+  {
+   "edition": "ai",
+   "id": "https://artificialanalysis.ai/articles/deeprsi-v1-1",
+   "issue_date": "2026-12-25",
+   "position": 11,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">DeepRSI v1.1 gives AI agents up to 48 hours per task to make progress on real machine learning research problems.</div>",
+   "title": "DeepRSI v1.1: Evaluating Agents on ML Research Problems (3 minute read)",
+   "url": "https://artificialanalysis.ai/articles/deeprsi-v1-1"
+  },
+  {
+   "edition": "ai",
+   "id": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research",
+   "issue_date": "2026-12-25",
+   "position": 12,
+   "section": "Quick Links",
+   "summary_html": "<div class=\"newsletter-html\">Advanced AI models have gone from being useful in cryptographic research to becoming alarmingly competent over the past three months.</div>",
+   "title": "A requiem for cryptography research (10 minute read)",
+   "url": "https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/"
   }
  ]
 }

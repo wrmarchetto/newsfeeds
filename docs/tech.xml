@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/tech.xml</id>
   <title>TLDR</title>
-  <updated>2026-12-24T11:00:00+00:00</updated>
+  <updated>2026-12-25T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,146 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Cancelled Nvidia orders spark glut in secondhand AI chip market (3 minute read)</title>
+    <updated>2026-12-25T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Billions of dollars' worth of debt collateralized by GPU chips is currently being sold on public markets and held by institutional investors and pension funds. The viability of these loans broadly depends on whether the GPU chips that underpin them maintain their value when sold on secondary markets. If they do not, many could be left holding worthless bonds. There is still sharp demand for secondhand chips, but many of the secondary-market deals that inspire optimism are for small amounts of GPUs.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market?CMP=Share_AndroidApp_Other&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-25T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>OpenAI Resumes Use of Experimental AI Under Better Controls (3 minute read)</title>
+    <updated>2026-12-25T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;OpenAI has resumed the internal use of an experimental model that it stopped due to safety concerns. The company has added new safety checks and will resume using the model under tighter restrictions. The incident adds to concerns that the top AI developers are building a technology that they can't predict or fully control. Lawmakers and AI employees have called for tech firms to slow the pace of development and take greater precautions to prevent their systems from causing catastrophic harm.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.bloomberg.com/news/articles/2026-12-24/openai-resumes-use-of-experimental-ai-under-stronger-controls?accessToken=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzb3VyY2UiOiJTdWJzY3JpYmVyR2lmdGVkQXJ0aWNsZSIsImlhdCI6MTc5ODE1OTI1MCwiZXhwIjoxNzk4NzY0MDUwLCJhcnRpY2xlSWQiOiJUUUdIODFLSzNOWUEwMCIsImJjb25uZWN0SWQiOiIwOThFNzNDQTE5QTA0RDkxODEyQzQ4MjcwRDZERTI0QiJ9.icOHuGKwJC5lCR8ilubuUWSf4dwwq2wGNp50P4X750A&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Big Tech &amp; Startups"/>
+    <published>2026-12-25T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury</id>
+    <title>One of the most intricate planetary missions ever stung by its own complexity (7 minute read)</title>
+    <updated>2026-12-25T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;BepiColombo, the second robotic mission to enter orbit around Mercury, has reached its destination after a quarter century of development and interplanetary flight time. The dual-spacecraft mission will study Mercury's landscapes, surface composition, and atmosphere. One of the orbiters failed to jettison its sunshield. Fortunately, most of the orbiter's science instruments are on the opposite side of the spacecraft. The European Space Agency is working to establish a new course of action and will provide an update by mid-January at the latest.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-25T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://spectrum.ieee.org/wheeled-humanoid-robot</id>
+    <title>Humanoid Robots Take a Step Back From Legs (5 minute read)</title>
+    <updated>2026-12-25T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Some robotics companies are building robots with human-like upper bodies and wheeled bases instead of legs and feet due to the cost and complexity of developing legged robots. Legged robots are more versatile but require larger batteries and are inherently unstable. Wheeled robots are well-suited to predictable environments like factories and warehouses. The capability trade-off could yield more near-term scalability.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://spectrum.ieee.org/wheeled-humanoid-robot"/>
+    <category term="TLDR"/>
+    <category term="Science &amp; Futuristic Technology"/>
+    <published>2026-12-25T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec</id>
+    <title>Can we “prove” a browser spec? (6 minute read)</title>
+    <updated>2026-12-25T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Browsers are incredibly meticulously documented and rigorously defined software projects. Formalizing these specs can reveal odd edge cases, new browser bugs, and inconsistencies in the spec itself. A developer tried formalizing the spec in IndexedDB with Claude and found several browser bugs and spec inconsistencies. Some of the bugs were already known, and many were low-severity.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://nolanlawson.com/2026/12/24/can-we-prove-a-browser-spec/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-25T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety</id>
+    <title>Rust in 2027: Runtime safety as the new normal (13 minute read)</title>
+    <updated>2026-12-25T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Rust's goal in 2027 should be to make proven runtime safety the new normal. This is a much higher level of safety than what the language currently guarantees. This post looks at runtime safety and what is currently possible with tools. Whether the Rust community should just pick an existing tool or implement changes within the language is still up for debate.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://smallcultfollowing.com/babysteps/blog/2026/12/24/runtime-safety/"/>
+    <category term="TLDR"/>
+    <category term="Programming, Design &amp; Data Science"/>
+    <published>2026-12-25T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&amp;reflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter</id>
+    <title>Trump to Sign Legislation Restricting Chip Exports to China Despite Concerns (4 minute read)</title>
+    <updated>2026-12-25T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;President Trump plans to sign legislation to restrict the export of advanced chips to US adversaries. The President has previously shared reservations about the bill, saying it would harm the US chip industry and potentially trigger a trade war with China. He says the US wants to sell chips around the world, but also wants to guard the country's elite chips. The US and China recently announced a six-month extension of a trade truce that is narrowly focused on trade and doesn't cover export controls.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/politics/policy/trump-to-sign-legislation-restricting-chip-exports-to-china-despite-concerns-25c82372?st=8Q2V6m&amp;reflink=desktopwebshare_permalink%3Futm_source%3Dtldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-25T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://clementrog.com/marketing-2027</id>
+    <title>The best marketing I saw in December was fonts (8 minute read)</title>
+    <updated>2026-12-25T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Several people recently released custom fonts with novel features, like the ability to highlight spam-like phrases in text. These fonts were released on personal accounts, but those people all had a company behind them. People who use Vercel write code - someone there made a font that colors it; Resend sends emails - someone there made a font that looks for spam; and Context.dev gives web pages to AI agents - its font looks for what AI writes too often. The releases weren't tied to company accounts, but people who like the fonts will look up who made them.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://clementrog.com/marketing-2027"/>
+    <category term="TLDR"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-25T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing</id>
+    <title>Meta staff warned its AI could cost publishers traffic, filing says (4 minute read)</title>
+    <updated>2026-12-25T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Meta's staff are aware that the company is profiting from publishers' content without sharing the benefits.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://thenextweb.com/news/meta-ai-publishers-traffic-entrepreneur-court-filing"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://flaviocopes.com/your-job-is-to-automate</id>
+    <title>Your job is to automate (6 minute read)</title>
+    <updated>2026-12-25T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Software has always been about automating manual work for other people.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://flaviocopes.com/your-job-is-to-automate/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://lemire.me/blog/2026/12/24/open-source-by-invitation</id>
+    <title>Open source, by invitation (4 minute read)</title>
+    <updated>2026-12-25T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;More and more open source projects are moving to a 'not open-contribution' setup.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://lemire.me/blog/2026/12/24/open-source-by-invitation/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.manton.org/2026/12/24/the-app-store-and-the.html</id>
+    <title>The App Store and the end of software scarcity (3 minute read)</title>
+    <updated>2026-12-25T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The App Store needs to be reinvented for the AI era as the cost of development is going to plummet, and the market for commercial apps is about to implode.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.manton.org/2026/12/24/the-app-store-and-the.html"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies</id>
+    <title>Why isn't there a Spotify for movies? (4 minute read)</title>
+    <updated>2026-12-25T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Wianu is a macOS app that brings together streaming services in one place with a watch list, a shared Continue Watching section, and a search that shows where a particular movie or TV show is available.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.timwehrle.de/writing/why-isnt-there-a-spotify-for-movies/"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:48+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
+    <title>Amazon Made One of the Year's Buzziest Movies—Then Refused to Release It (9 minute read)</title>
+    <updated>2026-12-25T10:59:47+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Amazon CEO Andy Jassy told Amazon Studios to get rid of a film it made about Sam Altman, the CEO of OpenAI, an important partner company, because it portrayed him as dishonest and manipulative.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-25"&gt;TLDR · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.wsj.com/business/media/amazon-artificial-openai-sam-altman-andrew-garfield-50f61672?st=uA1vEW&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
+    <category term="TLDR"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:47+00:00</published>
+  </entry>
   <entry>
     <id>https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer</id>
     <title>Tesla delivers its first Cybercab to a private customer (2 minute read)</title>
@@ -1399,145 +1539,5 @@
     <category term="TLDR"/>
     <category term="Quick Links"/>
     <published>2026-12-11T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees</id>
-    <title>Google launches its Gemini Agent for Workspace with support for Anthropic, OpenAI, and new 'Minis' for individual employees (22 minute read)</title>
-    <updated>2026-12-10T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Google is embedding its universal Gemini agent directly inside Google Workspace apps. The company is also launching specialized personal and team coworker agents called minis and introducing a unified admin console. Developers can now run Gemini 4 Neon alongside Claude 5.5 and OpenAI under one admin console.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://venturebeat.com/orchestration/google-launches-its-gemini-agent-for-workspace-with-support-for-anthropic-openai-and-new-minis-for-individual-employees"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-12-10T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?st=h94usw&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter</id>
-    <title>Nvidia Cuts Jensen Huang's Pay to $1 and Discloses New Legal Challenges (8 minute read)</title>
-    <updated>2026-12-10T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Jensen Huang agreed to a new salary of $1 a year, with no cash incentives or new equity awards through fiscal 2028, when he returned to the company on November 23. He was paid $36.3 million in total compensation in fiscal 2026. Huang had forfeited $189 million in equity awards when he briefly stepped aside as CEO. Nvidia gave several top executives $60 million in restricted stock to keep them from departing amid the scandal.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Big Tech &amp;amp; Startups&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?st=h94usw&amp;amp%3Breflink=desktopwebshare_permalink&amp;amp%3Butm_source=tldrnewsletter"/>
-    <category term="TLDR"/>
-    <category term="Big Tech &amp; Startups"/>
-    <published>2026-12-10T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides</id>
-    <title>Rivian Reveals D2, An R2 Purpose-Built For Driverless Uber Rides (6 minute read)</title>
-    <updated>2026-12-10T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The Rivian D2 driverless robotaxi will start operating for Uber in 2028. The companies have signed an agreement that includes up to 50,000 autonomous vehicles supplied by Rivian. The D2 is a modified version of Rivian's R2 SUV. It will start rolling out in San Francisco and Miami, with a total of 25 cities planned.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://insideevs.com/news/818161/rivian-d2-r2-autonomous-uber-rides/"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-12-10T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://aidemos.atmeta.com/universal-brain/blog</id>
-    <title>Universal Brain Model (12 minute read)</title>
-    <updated>2026-12-10T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The Universal Brain Model was trained to model human brain activity across a wide variety of neuroimaging devices and conditions. It was trained using 113,000 hours of recordings from more than 35,000 people. The model can help with clinical questions and act as a foundation for cognitive and clinical neuroscience. The model, its code, and benchmark results are open to all.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Science &amp;amp; Futuristic Technology&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://aidemos.atmeta.com/universal-brain/blog/"/>
-    <category term="TLDR"/>
-    <category term="Science &amp; Futuristic Technology"/>
-    <published>2026-12-10T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://glass.ramp.com/news/what-every-agent-harness-is-missing</id>
-    <title>What every Agent Harness is missing (11 minute read)</title>
-    <updated>2026-12-10T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Companies need to control their intelligence and become less dependent on others' harnesses. Stop burying the model call under unnecessary abstractions. Harnesses should be legible and reverse-engineerable, and every abstraction added on top of them needs to earn its place. A clean harness with plugins that have clear boundaries allows for the whole team to contribute, not just the engineers.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://glass.ramp.com/news/what-every-agent-harness-is-missing"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-12-10T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://zed.dev/blog/gpui-own-repository</id>
-    <title>GPUI Has Its Own Repository (6 minute read)</title>
-    <updated>2026-12-10T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;GPUI has moved out of Zed's repository into its own under an Apache 2.0 license. This allows both Zed and Delta to pull from there. The repository includes an AGENTS.md and a set of skills for coding agents. A new release of GPUI is available on crates.io.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Programming, Design &amp;amp; Data Science&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://zed.dev/blog/gpui-own-repository"/>
-    <category term="TLDR"/>
-    <category term="Programming, Design &amp; Data Science"/>
-    <published>2026-12-10T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://econlab.substack.com/p/ai-index-dec-2026</id>
-    <title>Addressing myths on business AI spend (5 minute read)</title>
-    <updated>2026-12-10T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Most AI usage is still started and supervised by employees during working hours. There is no evidence that 'software factories' have taken hold. AI token usage by businesses is stable throughout the workweek but falls sharply over the weekend, and the weekend share has fallen over the past year. If agents were working around the clock, usage would be spread more evenly across the week than other business activity, and weekend usage would be rising over time.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://econlab.substack.com/p/ai-index-dec-2026"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-10T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://nintil.com/how-to-figure-it-out</id>
-    <title>How to figure it out (4 minute read)</title>
-    <updated>2026-12-10T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;You play the figuring out game whenever you have to decide what socks to buy, wonder who's right in a given field of knowledge, or ponder the ultimate nature of reality. This post shares patterns and heuristics for finding exceptions in the wild. Figuring out a new thing is hard, but the figuring out game is multiplayer. Learn from those who have played before you and build on their work.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://nintil.com/how-to-figure-it-out/"/>
-    <category term="TLDR"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-10T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.cloudflare.com/new-security-audit-skill</id>
-    <title>Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed (11 minute read)</title>
-    <updated>2026-12-10T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Cloudflare's security-audit skill can perform a full audit of a typical service for about $15 to $100 in model spend, so it can be used feasibly on large codebases.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.cloudflare.com/new-security-audit-skill"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://wsvincent.com/why-is-1m-tokens-the-new-ceiling</id>
-    <title>Why Is 1M Tokens the New Ceiling? (8 minute read)</title>
-    <updated>2026-12-10T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The three fundamental problems with going much past a 1-million-token context window are memory, compute, and quality.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://soghoian.net/blog/internet-needs-new-locks</id>
-    <title>The Internet Needs New Locks. Don't Let NSA Pick Them (23 minute read)</title>
-    <updated>2026-12-10T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The industry needs to choose the strongest, openly vetted options rather than uncritically following the NSA's suggestions because the agency's guidance can't be taken at face value.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://soghoian.net/blog/internet-needs-new-locks/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://vercel.com/blog/the-state-of-production-ai-in-2026</id>
-    <title>The State of Production AI in 2026 (11 minute read)</title>
-    <updated>2026-12-10T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;There's no single leader in AI because there is no longer one race.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://vercel.com/blog/the-state-of-production-ai-in-2026"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin</id>
-    <title>The catastrophic New Glenn failure appears to have transformed Blue Origin (11 minute read)</title>
-    <updated>2026-12-10T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Blue Origin's new setup will allow it to achieve a higher launch cadence than with the previous transporter erector, which was destroyed in a rocket explosion a little more than six months ago.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.thepragmaticcto.com/p/llms-and-operator-skill</id>
-    <title>LLMs and Operator Skill (11 minute read)</title>
-    <updated>2026-12-10T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The person operating the agent matters as much as, if not more than, the specific frontier model running.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/tech/2026-12-10"&gt;TLDR · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.thepragmaticcto.com/p/llms-and-operator-skill"/>
-    <category term="TLDR"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:47+00:00</published>
   </entry>
 </feed>

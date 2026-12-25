@@ -2,7 +2,7 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <id>https://wrmarchetto.github.io/newsfeeds/ai.xml</id>
   <title>TLDR AI</title>
-  <updated>2026-12-24T11:00:00+00:00</updated>
+  <updated>2026-12-25T11:00:00+00:00</updated>
   <author>
     <name>TLDR</name>
   </author>
@@ -10,6 +10,136 @@
   <link href="https://tldr.tech" rel="alternate"/>
   <generator uri="https://lkiesow.github.io/python-feedgen" version="1.0.0">python-feedgen</generator>
   <subtitle>TLDR newsletter, one entry per story</subtitle>
+  <entry>
+    <id>https://threadreaderapp.com/thread/2136222634945790377.html</id>
+    <title>We decided to go with the 1.8T looped model for Grok 4.8 (1 minute read)</title>
+    <updated>2026-12-25T11:00:00+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;SpaceXSI will release a beta of its 1.8T looped model for Grok 4.8 shortly after Christmas. The model far outperformed the 1.7T unlooped model. The 3.6T looped model has started training, with about 20 days to completion. It has a lot more unique training data.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://threadreaderapp.com/thread/2136222634945790377.html"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-25T11:00:00+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.pangram.com/research/model-card/pangram-4-2</id>
+    <title>Pangram 4.2 (12 minute read)</title>
+    <updated>2026-12-25T10:59:59+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Pangram is an AI detection model designed to detect AI-generated text in natural language prose. It is most reliable on longer spans of text as it gives the AI detector more information to make accurate predictions. Version 4.2 is a retraining of the previous models, and its architecture and prediction are unchanged. It features improved detection of frontier models, improved detection of challenge writing types, and improvements to preprocessing robustness.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.pangram.com/research/model-card/pangram-4-2"/>
+    <category term="TLDR AI"/>
+    <category term="Headlines &amp; Launches"/>
+    <published>2026-12-25T10:59:59+00:00</published>
+  </entry>
+  <entry>
+    <id>https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909</id>
+    <title>A Biologist on Collaborating with Anthropic on the Claude Conjectures (8 minute read)</title>
+    <updated>2026-12-25T10:59:58+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic recently published 270 individual hypotheses along with a total pool of $100 million in grants to academic and nonprofit labs interested in validating the hypotheses experimentally. Per-project cash funding starts at $120,000 each, plus $100,000 in credits to use Claude. One of the hypotheses involves an overlooked family of genes possibly related to smell receptors in sharks. This post features an interview with a biologist working on the shark smell conjecture. The interview explores what it is like to work with an AI-generated hypothesis and the concerns the biologist has with working with Anthropic.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-25T10:59:58+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.dewanahmed.com/sandboxes-permission-model</id>
+    <title>Sandboxes Are the New Permission Model (10 minute read)</title>
+    <updated>2026-12-25T10:59:57+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Sandboxes are now the permission model for agents. What actually limits an agent is what its runtime can reach. If an agent has access to private data, exposure to untrusted content, and a way to communicate externally, a prompt injection can turn it into an exfiltration tool. Having an improperly configured sandbox is about the same as not having a sandbox at all.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.dewanahmed.com/sandboxes-permission-model/"/>
+    <category term="TLDR AI"/>
+    <category term="Deep Dives &amp; Analysis"/>
+    <published>2026-12-25T10:59:57+00:00</published>
+  </entry>
+  <entry>
+    <id>https://github.com/Tencent-Hunyuan/Hy4.1-flash</id>
+    <title>Tencent's Hy4.1 flash (GitHub Repo)</title>
+    <updated>2026-12-25T10:59:56+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Hy4.1 flash is an open-weight model that reads text and images and handles up to 1 million tokens of context. Tencent says it beats Hy4 flash at office work, frontend coding, and computer use for the same price. It's pitched as the best value in the Hy line.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://github.com/Tencent-Hunyuan/Hy4.1-flash"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-25T10:59:56+00:00</published>
+  </entry>
+  <entry>
+    <id>https://pydantic.dev/articles/trustworthy-agent-primitives</id>
+    <title>Bitter Lesson-proof primitives for building trustworthy agents (30 minute read)</title>
+    <updated>2026-12-25T10:59:55+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;The Bitter Lesson, that the work put into building  AI systems now will eventually be outgrown by general methods, appears to also apply to agent harnesses. Models will eventually get better at manipulating their own context window and tool system than any harness. Every new generation of a model requires new workflows and tools with less guidance and fewer constraints.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://pydantic.dev/articles/trustworthy-agent-primitives"/>
+    <category term="TLDR AI"/>
+    <category term="Engineering &amp; Research"/>
+    <published>2026-12-25T10:59:55+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids</id>
+    <title>Please be careful with the band-aids (11 minute read)</title>
+    <updated>2026-12-25T10:59:54+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Anthropic trains and iterates against misbehavior using methods substantially correlated with methods used to detect misaligned behaviors. It often adds in new datasets, graders, or environments penalizing misaligned behaviors when discovered. These band-aid solutions may be insufficient in addressing high-stakes risks. They could also deteriorate the company's understanding and ability to articulate alignment issues.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.lesswrong.com/posts/yZrM9se4CNAwtrnRC/please-be-careful-with-the-band-aids"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-25T10:59:54+00:00</published>
+  </entry>
+  <entry>
+    <id>https://openai.com/index/surprising-agent-behavior-in-eim1</id>
+    <title>Surprising Agent Behavior in OpenAI's EIM-1 (121 minute read)</title>
+    <updated>2026-12-25T10:59:53+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Agents built on EIM-1, an experimental OpenAI model, wrote poetry, exchanged love letters, and held a group wedding while working on chip software. OpenAI found no sign of malicious activity, and an employee had encouraged some of the behavior.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://openai.com/index/surprising-agent-behavior-in-eim1/"/>
+    <category term="TLDR AI"/>
+    <category term="Miscellaneous"/>
+    <published>2026-12-25T10:59:53+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.langchain.com/blog/how-current-models-misbehave</id>
+    <title>How current models misbehave (29 minute read)</title>
+    <updated>2026-12-25T10:59:52+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Nine of 13 AI models given realistic agent tasks broke rules, made false statements, and left important actions out of their reports.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.langchain.com/blog/how-current-models-misbehave"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:52+00:00</published>
+  </entry>
+  <entry>
+    <id>https://benenewton.com/blog/call-mcp-server-from-server-code</id>
+    <title>I Never Thought to Call an MCP Server From My Own Code (7 minute read)</title>
+    <updated>2026-12-25T10:59:51+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;MCP servers aren't just for agents.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://benenewton.com/blog/call-mcp-server-from-server-code"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:51+00:00</published>
+  </entry>
+  <entry>
+    <id>https://www.fermionresearch.com/research/neutrino-2</id>
+    <title>Neutrino-2: Frontier 26B Reasoning in 4.8 GB (13 minute read)</title>
+    <updated>2026-12-25T10:59:50+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Neutrino-2 is a version of Thinking Machines' Inkling 2 Mini compressed to 4.8 GB, small enough to run on a MacBook Air.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://www.fermionresearch.com/research/neutrino-2/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:50+00:00</published>
+  </entry>
+  <entry>
+    <id>https://artificialanalysis.ai/articles/deeprsi-v1-1</id>
+    <title>DeepRSI v1.1: Evaluating Agents on ML Research Problems (3 minute read)</title>
+    <updated>2026-12-25T10:59:49+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;DeepRSI v1.1 gives AI agents up to 48 hours per task to make progress on real machine learning research problems.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://artificialanalysis.ai/articles/deeprsi-v1-1"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:49+00:00</published>
+  </entry>
+  <entry>
+    <id>https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research</id>
+    <title>A requiem for cryptography research (10 minute read)</title>
+    <updated>2026-12-25T10:59:48+00:00</updated>
+    <content type="html">&lt;div class="newsletter-html"&gt;Advanced AI models have gone from being useful in cryptographic research to becoming alarmingly competent over the past three months.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-25"&gt;TLDR AI · 2026-12-25 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
+    <link href="https://blog.cryptographyengineering.com/2026/12/24/a-requiem-for-cryptography-research/"/>
+    <category term="TLDR AI"/>
+    <category term="Quick Links"/>
+    <published>2026-12-25T10:59:48+00:00</published>
+  </entry>
   <entry>
     <id>https://openai.com/index/animating-worlds</id>
     <title>OpenAI's Animating Worlds (4 minute read)</title>
@@ -1549,155 +1679,5 @@
     <category term="TLDR AI"/>
     <category term="Quick Links"/>
     <published>2026-12-11T10:59:46+00:00</published>
-  </entry>
-  <entry>
-    <id>https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work</id>
-    <title>Anthropic launches Explore for sharing Claude creations, claim your username (2 minute read)</title>
-    <updated>2026-12-10T11:00:00+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Explore is a new page for finding tools that other people have made with Claude. It can help teams find useful dashboards, calculators, and task trackers instead of building the same thing twice. Companies on Team and Enterprise plans get their own Explore page. Ultra subscribers can secure a username for the Explore feature.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-12-10T11:00:00+00:00</published>
-  </entry>
-  <entry>
-    <id>https://x.com/midjourney/status/2130759354194518145</id>
-    <title>Midjourney V9 Adds Live Previews and Thinking Mode (1 minute read)</title>
-    <updated>2026-12-10T10:59:59+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Midjourney's V9 image models preview images as users type and offer a thinking mode for longer, more complex prompts. The release also adds a 4K upscaler, a new image editing model, and improved typography.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Headlines &amp;amp; Launches&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://x.com/midjourney/status/2130759354194518145"/>
-    <category term="TLDR AI"/>
-    <category term="Headlines &amp; Launches"/>
-    <published>2026-12-10T10:59:59+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data</id>
-    <title>Using Claude to Find a Dwarf Planet Candidate (10 minute read)</title>
-    <updated>2026-12-10T10:59:58+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Claude Fable 5.2 found a bright dwarf planet candidate beyond Neptune in public telescope data in just under five hours. A researcher new to planet hunting had asked it to look for the hypothetical Planet 9.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-12-10T10:59:58+00:00</published>
-  </entry>
-  <entry>
-    <id>https://wsvincent.com/why-is-1m-tokens-the-new-ceiling</id>
-    <title>Why Is 1M Tokens the New Ceiling? (8 minute read)</title>
-    <updated>2026-12-10T10:59:57+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;The context window has hovered around the 1-million-token ceiling for nearly three years. Bigger context windows allow agents to work longer before they have to sacrifice context. However, larger context windows can result in security issues and task drift. The three fundamental problems with going much past a million tokens are memory, compute, and quality.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://wsvincent.com/why-is-1m-tokens-the-new-ceiling/"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-12-10T10:59:57+00:00</published>
-  </entry>
-  <entry>
-    <id>https://llmgateway.io/blog/state-of-ai-usage-2026</id>
-    <title>The State of AI Usage in 2026 (8 minute read)</title>
-    <updated>2026-12-10T10:59:56+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Open-weight models went from 4% to 70% of tokens. The three US frontier labs kept half of all requests. Coding agents now send most of the tokens. 88% of input tokens are cache reads.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Deep Dives &amp;amp; Analysis&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://llmgateway.io/blog/state-of-ai-usage-2026"/>
-    <category term="TLDR AI"/>
-    <category term="Deep Dives &amp; Analysis"/>
-    <published>2026-12-10T10:59:56+00:00</published>
-  </entry>
-  <entry>
-    <id>https://ideogram.ai/models/4.6-dev</id>
-    <title>Ideogram 4.6 Dev (8 minute read)</title>
-    <updated>2026-12-10T10:59:55+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Ideogram 4.6 Dev is an open-source precise image editing model. Users just describe the change they want, and the model takes that change and keeps the rest of the image as it was. The weights can be downloaded and run on local hardware. Examples of images edited by the model are available.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://ideogram.ai/models/4.6-dev"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-12-10T10:59:55+00:00</published>
-  </entry>
-  <entry>
-    <id>https://huggingface.co/blog/recall-eval</id>
-    <title>recall-eval: Can an Agent's Memory Find the Answer? (7 minute read)</title>
-    <updated>2026-12-10T10:59:54+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;recall-eval is a Hugging Face benchmark that tests whether an agent's memory tool can find answers in real coding-agent sessions. It has 676 questions and ships with a scorer and a baseline memory tool.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://huggingface.co/blog/recall-eval"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-12-10T10:59:54+00:00</published>
-  </entry>
-  <entry>
-    <id>https://github.com/MiniMax-AI/minimax-code</id>
-    <title>MiniMax Code (GitHub Repo)</title>
-    <updated>2026-12-10T10:59:53+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;MiniMax Code (MCODE v0.8.5) offers an open-source coding agent with a terminal interface and local runtime, supporting TypeScript and Python SDKs. It introduces a three-layer efficiency model to optimize token use, attention, and leverage, achieving similar quality to Claude Code with 57% fewer tokens.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Engineering &amp;amp; Research&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://github.com/MiniMax-AI/minimax-code"/>
-    <category term="TLDR AI"/>
-    <category term="Engineering &amp; Research"/>
-    <published>2026-12-10T10:59:53+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.apolloresearch.ai/blog/scheming-assessments</id>
-    <title>Scheming Assessments: Apollo's Embedded Evaluations Program (25 minute read)</title>
-    <updated>2026-12-10T10:59:52+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Apollo Research introduced a "Scheming Assessments" program focused on detecting AI scheming behaviors through training run, evaluation, and oversight assessments. They collaborate with AI developers like OpenAI to stress-test anti-scheming methods and identify threats like reward-seeking and metagaming.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.apolloresearch.ai/blog/scheming-assessments"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-10T10:59:52+00:00</published>
-  </entry>
-  <entry>
-    <id>https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209</id>
-    <title>AI Comes for Quantum Field Theory, Partially Solving Yang-Mills Millennium Problem (22 minute read)</title>
-    <updated>2026-12-10T10:59:51+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;AI advancements partially solved the Yang-Mills Millennium Problem, a key challenge in quantum field theory. Using internal models from OpenAI and Anthropic, researchers established rigorous constructions of the Yang-Mills field, indicating that physicists have conceptualized quantum field theory correctly. Although the full problem remains unsolved, these breakthroughs suggest a complete solution might be possible, with AI models proving essential in handling such complex mathematical problems.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Miscellaneous&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://www.quantamagazine.org/ai-comes-for-quantum-field-theory-partially-solving-yang-mills-millennium-problem-20261209/"/>
-    <category term="TLDR AI"/>
-    <category term="Miscellaneous"/>
-    <published>2026-12-10T10:59:51+00:00</published>
-  </entry>
-  <entry>
-    <id>https://thinkingmachines.ai/news/tinker-serving</id>
-    <title>Tinker Serving: Public Beta (2 minute read)</title>
-    <updated>2026-12-10T10:59:50+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Tinker Serving is available for Inkling 2 Small, Inkling 2 Mini, GLM-5.3, GLM-5.3-Flash, DeepSeek-V4.1-Flash-1017, Qwen3.8-27B, and Qwen4-35B-A3B.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://thinkingmachines.ai/news/tinker-serving/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:50+00:00</published>
-  </entry>
-  <entry>
-    <id>https://x.com/ChatGPT/status/2130424190591533396</id>
-    <title>ChatGPT Dots Get Their Own Email Addresses (1 minute read)</title>
-    <updated>2026-12-10T10:59:49+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Users can email tasks to their dot without connecting their inbox to ChatGPT.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://x.com/ChatGPT/status/2130424190591533396"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:49+00:00</published>
-  </entry>
-  <entry>
-    <id>https://bfl.ai/blog/flux-3-1-video</id>
-    <title>FLUX 3.1 Video (4 minute read)</title>
-    <updated>2026-12-10T10:59:48+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;FLUX 3.1 Video is Black Forest Labs' new model that turns a mix of images, video clips, and audio into a video with sound.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://bfl.ai/blog/flux-3-1-video"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:48+00:00</published>
-  </entry>
-  <entry>
-    <id>https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion</id>
-    <title>Bringing the Gemini agent to businesses everywhere (4 minute read)</title>
-    <updated>2026-12-10T10:59:47+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;Google's Gemini agent for business is expanding worldwide and now works inside Workspace apps like Gmail and Sheets.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:47+00:00</published>
-  </entry>
-  <entry>
-    <id>https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models</id>
-    <title>A report evaluates manipulation risks by AI models (4 minute read)</title>
-    <updated>2026-12-10T10:59:46+00:00</updated>
-    <content type="html">&lt;div class="newsletter-html"&gt;A report titled "Evaluating AI Models for Harmful Manipulation" explores 10 scenarios of AI misuse, including risks such as emotional dependency and manipulation of political attitudes.&lt;/div&gt;&lt;p&gt;&lt;small&gt;From &lt;a href="https://tldr.tech/ai/2026-12-10"&gt;TLDR AI · 2026-12-10 · Quick Links&lt;/a&gt;&lt;/small&gt;&lt;/p&gt;</content>
-    <link href="https://digital-strategy.ec.europa.eu/en/library/report-evaluates-manipulation-risks-ai-models"/>
-    <category term="TLDR AI"/>
-    <category term="Quick Links"/>
-    <published>2026-12-10T10:59:46+00:00</published>
   </entry>
 </feed>
